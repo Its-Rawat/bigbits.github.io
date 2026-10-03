@@ -1,0 +1,1268 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mysql on </title>
+    <link>https://its-rawat.github.io/bigbits.github.io/tags/mysql/</link>
+    <description>Recent content in Mysql on </description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en</language><atom:link href="https://its-rawat.github.io/bigbits.github.io/tags/mysql/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>my-projects</title>
+      <link>https://its-rawat.github.io/bigbits.github.io/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://its-rawat.github.io/bigbits.github.io/</guid>
+      <description>&lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;
+&lt;p&gt;Welcome to my Project Space, It&amp;rsquo;s hard to update this, as I don&amp;rsquo;t usually public what I have developed or developing, but here are the things which you might check.&lt;/p&gt;
+&lt;h2 id=&#34;easy-access&#34;&gt;Easy Access&lt;/h2&gt;
+&lt;p&gt;To Easily navigate through my notes use tags&amp;hellip;..&lt;/p&gt;
+&lt;h3 id=&#34;-quick-tag-index&#34;&gt;📌 Quick Tag Index&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/agile/&#34;&gt;#Agile&lt;/a&gt; &lt;code&gt;(6)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blender/&#34;&gt;#blender&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blog/&#34;&gt;#blog&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/c/&#34;&gt;#C&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/cheatsheet/&#34;&gt;#cheatsheet&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/chennai/&#34;&gt;#Chennai&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/coa/&#34;&gt;#COA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/code/&#34;&gt;#Code&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/course/&#34;&gt;#COURSE&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/custom/&#34;&gt;#custom&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/database/&#34;&gt;#database&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/dbms/&#34;&gt;#DBMS&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/devops/&#34;&gt;#devops&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/elite_tech_park/&#34;&gt;#Elite_Tech_Park&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/gate/&#34;&gt;#GATE&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands/&#34;&gt;#Hands&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands_on/&#34;&gt;#Hands_On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hibernate/&#34;&gt;#hibernate&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/incubator/&#34;&gt;#incubator&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/interview-prep/&#34;&gt;#interview-prep&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/java/&#34;&gt;#java&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/joins/&#34;&gt;#joins&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/js/&#34;&gt;#js&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/linkedin/&#34;&gt;#linkedin&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/loadtesting/&#34;&gt;#loadtesting&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mca/&#34;&gt;#MCA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mysql/&#34;&gt;#mysql&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/on/&#34;&gt;#On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/plsql/&#34;&gt;#PL/SQL&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/post/&#34;&gt;#post&lt;/a&gt; &lt;code&gt;(9)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/practical/&#34;&gt;#Practical&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/python/&#34;&gt;#python&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/react/&#34;&gt;#react&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sastra/&#34;&gt;#SASTRA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/security/&#34;&gt;#security&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/selenium/&#34;&gt;#selenium&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/shortcuts/&#34;&gt;#shortcuts&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/spring/&#34;&gt;#spring&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/springboot/&#34;&gt;#springboot&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sql/&#34;&gt;#SQL&lt;/a&gt; &lt;code&gt;(4)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tcs/&#34;&gt;#TCS&lt;/a&gt; &lt;code&gt;(8)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/testing/&#34;&gt;#testing&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theory/&#34;&gt;#Theory&lt;/a&gt; &lt;code&gt;(7)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theorycode/&#34;&gt;#Theory/code&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tricks/&#34;&gt;#tricks&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/udemy/&#34;&gt;#UDEMY&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/visit/&#34;&gt;#Visit&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/webtech/&#34;&gt;#webtech&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/welcome/&#34;&gt;#welcome&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/zoho/&#34;&gt;#Zoho&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt;&lt;/p&gt;</description>
+      <content>&lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;
+&lt;p&gt;Welcome to my Project Space, It&amp;rsquo;s hard to update this, as I don&amp;rsquo;t usually public what I have developed or developing, but here are the things which you might check.&lt;/p&gt;
+&lt;h2 id=&#34;easy-access&#34;&gt;Easy Access&lt;/h2&gt;
+&lt;p&gt;To Easily navigate through my notes use tags&amp;hellip;..&lt;/p&gt;
+&lt;h3 id=&#34;-quick-tag-index&#34;&gt;📌 Quick Tag Index&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/agile/&#34;&gt;#Agile&lt;/a&gt; &lt;code&gt;(6)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blender/&#34;&gt;#blender&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blog/&#34;&gt;#blog&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/c/&#34;&gt;#C&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/cheatsheet/&#34;&gt;#cheatsheet&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/chennai/&#34;&gt;#Chennai&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/coa/&#34;&gt;#COA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/code/&#34;&gt;#Code&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/course/&#34;&gt;#COURSE&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/custom/&#34;&gt;#custom&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/database/&#34;&gt;#database&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/dbms/&#34;&gt;#DBMS&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/devops/&#34;&gt;#devops&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/elite_tech_park/&#34;&gt;#Elite_Tech_Park&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/gate/&#34;&gt;#GATE&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands/&#34;&gt;#Hands&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands_on/&#34;&gt;#Hands_On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hibernate/&#34;&gt;#hibernate&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/incubator/&#34;&gt;#incubator&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/interview-prep/&#34;&gt;#interview-prep&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/java/&#34;&gt;#java&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/joins/&#34;&gt;#joins&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/js/&#34;&gt;#js&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/linkedin/&#34;&gt;#linkedin&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/loadtesting/&#34;&gt;#loadtesting&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mca/&#34;&gt;#MCA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mysql/&#34;&gt;#mysql&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/on/&#34;&gt;#On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/plsql/&#34;&gt;#PL/SQL&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/post/&#34;&gt;#post&lt;/a&gt; &lt;code&gt;(9)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/practical/&#34;&gt;#Practical&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/python/&#34;&gt;#python&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/react/&#34;&gt;#react&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sastra/&#34;&gt;#SASTRA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/security/&#34;&gt;#security&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/selenium/&#34;&gt;#selenium&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/shortcuts/&#34;&gt;#shortcuts&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/spring/&#34;&gt;#spring&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/springboot/&#34;&gt;#springboot&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sql/&#34;&gt;#SQL&lt;/a&gt; &lt;code&gt;(4)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tcs/&#34;&gt;#TCS&lt;/a&gt; &lt;code&gt;(8)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/testing/&#34;&gt;#testing&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theory/&#34;&gt;#Theory&lt;/a&gt; &lt;code&gt;(7)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theorycode/&#34;&gt;#Theory/code&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tricks/&#34;&gt;#tricks&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/udemy/&#34;&gt;#UDEMY&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/visit/&#34;&gt;#Visit&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/webtech/&#34;&gt;#webtech&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/welcome/&#34;&gt;#welcome&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/zoho/&#34;&gt;#Zoho&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-notes-by-topic&#34;&gt;📚 Notes by Topic&lt;/h3&gt;
+&lt;h3 id=&#34;-agile-6&#34;&gt;🏷️ Agile &lt;code&gt;(6)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-blender-1&#34;&gt;🏷️ blender &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-blog-2&#34;&gt;🏷️ blog &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/namaste/&#34;&gt;bigbits&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/spring-security-introduction/&#34;&gt;spring-security&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-c-1&#34;&gt;🏷️ C &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-cheatsheet-1&#34;&gt;🏷️ cheatsheet &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-chennai-1&#34;&gt;🏷️ Chennai &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/chennai-in-bits/&#34;&gt;First Immpression of CHENNAI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-coa-1&#34;&gt;🏷️ COA &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-code-1&#34;&gt;🏷️ Code &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-course-1&#34;&gt;🏷️ COURSE &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-custom-1&#34;&gt;🏷️ custom &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-database-1&#34;&gt;🏷️ database &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-dbms-2&#34;&gt;🏷️ DBMS &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-devops-1&#34;&gt;🏷️ devops &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-elite_tech_park-1&#34;&gt;🏷️ Elite_Tech_Park &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/elite-tech-park-zoho-creator-assessment/&#34;&gt;Zoho Library System App&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-gate-3&#34;&gt;🏷️ GATE &lt;code&gt;(3)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-hands-1&#34;&gt;🏷️ Hands &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-hands_on-1&#34;&gt;🏷️ Hands_On &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-hibernate-1&#34;&gt;🏷️ hibernate &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-incubator-1&#34;&gt;🏷️ incubator &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-interview-prep-1&#34;&gt;🏷️ interview-prep &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-java-1&#34;&gt;🏷️ java &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-joins-1&#34;&gt;🏷️ joins &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-js-1&#34;&gt;🏷️ js &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-linkedin-3&#34;&gt;🏷️ linkedin &lt;code&gt;(3)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-loadtesting-1&#34;&gt;🏷️ loadtesting &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-mca-1&#34;&gt;🏷️ MCA &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-mysql-1&#34;&gt;🏷️ mysql &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-on-1&#34;&gt;🏷️ On &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-plsql-1&#34;&gt;🏷️ PL/SQL &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-post-9&#34;&gt;🏷️ post &lt;code&gt;(9)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/chennai-in-bits/&#34;&gt;First Immpression of CHENNAI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/elite-tech-park-zoho-creator-assessment/&#34;&gt;Zoho Library System App&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-practical-1&#34;&gt;🏷️ Practical &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-python-1&#34;&gt;🏷️ python &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-react-1&#34;&gt;🏷️ react &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-sastra-1&#34;&gt;🏷️ SASTRA &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-security-1&#34;&gt;🏷️ security &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/spring-security-introduction/&#34;&gt;spring-security&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-selenium-1&#34;&gt;🏷️ selenium &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-shortcuts-1&#34;&gt;🏷️ shortcuts &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-spring-1&#34;&gt;🏷️ spring &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/spring-security-introduction/&#34;&gt;spring-security&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-springboot-2&#34;&gt;🏷️ springboot &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-sql-4&#34;&gt;🏷️ SQL &lt;code&gt;(4)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-tcs-8&#34;&gt;🏷️ TCS &lt;code&gt;(8)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-testing-2&#34;&gt;🏷️ testing &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-theory-7&#34;&gt;🏷️ Theory &lt;code&gt;(7)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-theorycode-3&#34;&gt;🏷️ Theory/code &lt;code&gt;(3)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-tricks-1&#34;&gt;🏷️ tricks &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-udemy-1&#34;&gt;🏷️ UDEMY &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-visit-1&#34;&gt;🏷️ Visit &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/chennai-in-bits/&#34;&gt;First Immpression of CHENNAI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-webtech-1&#34;&gt;🏷️ webtech &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-welcome-1&#34;&gt;🏷️ welcome &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/namaste/&#34;&gt;bigbits&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-zoho-1&#34;&gt;🏷️ Zoho &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/elite-tech-park-zoho-creator-assessment/&#34;&gt;Zoho Library System App&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+    </item>
+    
+    <item>
+      <title>my-projects</title>
+      <link>https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/</guid>
+      <description>&lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;
+&lt;p&gt;Welcome to my Project Space, It&amp;rsquo;s hard to update this, as I don&amp;rsquo;t usually public what I have developed or developing, but here are the things which you might check.&lt;/p&gt;
+&lt;h2 id=&#34;easy-access&#34;&gt;Easy Access&lt;/h2&gt;
+&lt;p&gt;To Easily navigate through my notes use tags&amp;hellip;..&lt;/p&gt;
+&lt;h3 id=&#34;-quick-tag-index&#34;&gt;📌 Quick Tag Index&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/agile/&#34;&gt;#Agile&lt;/a&gt; &lt;code&gt;(6)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blender/&#34;&gt;#blender&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blog/&#34;&gt;#blog&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/c/&#34;&gt;#C&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/cheatsheet/&#34;&gt;#cheatsheet&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/chennai/&#34;&gt;#Chennai&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/coa/&#34;&gt;#COA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/code/&#34;&gt;#Code&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/course/&#34;&gt;#COURSE&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/custom/&#34;&gt;#custom&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/database/&#34;&gt;#database&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/dbms/&#34;&gt;#DBMS&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/devops/&#34;&gt;#devops&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/elite_tech_park/&#34;&gt;#Elite_Tech_Park&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/gate/&#34;&gt;#GATE&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands/&#34;&gt;#Hands&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands_on/&#34;&gt;#Hands_On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hibernate/&#34;&gt;#hibernate&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/incubator/&#34;&gt;#incubator&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/interview-prep/&#34;&gt;#interview-prep&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/java/&#34;&gt;#java&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/joins/&#34;&gt;#joins&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/js/&#34;&gt;#js&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/linkedin/&#34;&gt;#linkedin&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/loadtesting/&#34;&gt;#loadtesting&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mca/&#34;&gt;#MCA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mysql/&#34;&gt;#mysql&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/on/&#34;&gt;#On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/plsql/&#34;&gt;#PL/SQL&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/post/&#34;&gt;#post&lt;/a&gt; &lt;code&gt;(9)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/practical/&#34;&gt;#Practical&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/python/&#34;&gt;#python&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/react/&#34;&gt;#react&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sastra/&#34;&gt;#SASTRA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/security/&#34;&gt;#security&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/selenium/&#34;&gt;#selenium&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/shortcuts/&#34;&gt;#shortcuts&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/spring/&#34;&gt;#spring&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/springboot/&#34;&gt;#springboot&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sql/&#34;&gt;#SQL&lt;/a&gt; &lt;code&gt;(4)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tcs/&#34;&gt;#TCS&lt;/a&gt; &lt;code&gt;(8)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/testing/&#34;&gt;#testing&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theory/&#34;&gt;#Theory&lt;/a&gt; &lt;code&gt;(7)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theorycode/&#34;&gt;#Theory/code&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tricks/&#34;&gt;#tricks&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/udemy/&#34;&gt;#UDEMY&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/visit/&#34;&gt;#Visit&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/webtech/&#34;&gt;#webtech&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/welcome/&#34;&gt;#welcome&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/zoho/&#34;&gt;#Zoho&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt;&lt;/p&gt;</description>
+      <content>&lt;h1 id=&#34;introduction&#34;&gt;Introduction&lt;/h1&gt;
+&lt;p&gt;Welcome to my Project Space, It&amp;rsquo;s hard to update this, as I don&amp;rsquo;t usually public what I have developed or developing, but here are the things which you might check.&lt;/p&gt;
+&lt;h2 id=&#34;easy-access&#34;&gt;Easy Access&lt;/h2&gt;
+&lt;p&gt;To Easily navigate through my notes use tags&amp;hellip;..&lt;/p&gt;
+&lt;h3 id=&#34;-quick-tag-index&#34;&gt;📌 Quick Tag Index&lt;/h3&gt;
+&lt;p&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/agile/&#34;&gt;#Agile&lt;/a&gt; &lt;code&gt;(6)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blender/&#34;&gt;#blender&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/blog/&#34;&gt;#blog&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/c/&#34;&gt;#C&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/cheatsheet/&#34;&gt;#cheatsheet&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/chennai/&#34;&gt;#Chennai&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/coa/&#34;&gt;#COA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/code/&#34;&gt;#Code&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/course/&#34;&gt;#COURSE&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/custom/&#34;&gt;#custom&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/database/&#34;&gt;#database&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/dbms/&#34;&gt;#DBMS&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/devops/&#34;&gt;#devops&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/elite_tech_park/&#34;&gt;#Elite_Tech_Park&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/gate/&#34;&gt;#GATE&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands/&#34;&gt;#Hands&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hands_on/&#34;&gt;#Hands_On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/hibernate/&#34;&gt;#hibernate&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/incubator/&#34;&gt;#incubator&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/interview-prep/&#34;&gt;#interview-prep&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/java/&#34;&gt;#java&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/joins/&#34;&gt;#joins&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/js/&#34;&gt;#js&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/linkedin/&#34;&gt;#linkedin&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/loadtesting/&#34;&gt;#loadtesting&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mca/&#34;&gt;#MCA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/mysql/&#34;&gt;#mysql&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/on/&#34;&gt;#On&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/plsql/&#34;&gt;#PL/SQL&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/post/&#34;&gt;#post&lt;/a&gt; &lt;code&gt;(9)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/practical/&#34;&gt;#Practical&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/python/&#34;&gt;#python&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/react/&#34;&gt;#react&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sastra/&#34;&gt;#SASTRA&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/security/&#34;&gt;#security&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/selenium/&#34;&gt;#selenium&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/shortcuts/&#34;&gt;#shortcuts&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/spring/&#34;&gt;#spring&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/springboot/&#34;&gt;#springboot&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/sql/&#34;&gt;#SQL&lt;/a&gt; &lt;code&gt;(4)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tcs/&#34;&gt;#TCS&lt;/a&gt; &lt;code&gt;(8)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/testing/&#34;&gt;#testing&lt;/a&gt; &lt;code&gt;(2)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theory/&#34;&gt;#Theory&lt;/a&gt; &lt;code&gt;(7)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/theorycode/&#34;&gt;#Theory/code&lt;/a&gt; &lt;code&gt;(3)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/tricks/&#34;&gt;#tricks&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/udemy/&#34;&gt;#UDEMY&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/visit/&#34;&gt;#Visit&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/webtech/&#34;&gt;#webtech&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/welcome/&#34;&gt;#welcome&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt; • &lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/tags/zoho/&#34;&gt;#Zoho&lt;/a&gt; &lt;code&gt;(1)&lt;/code&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;-notes-by-topic&#34;&gt;📚 Notes by Topic&lt;/h3&gt;
+&lt;h3 id=&#34;-agile-6&#34;&gt;🏷️ Agile &lt;code&gt;(6)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-blender-1&#34;&gt;🏷️ blender &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-blog-2&#34;&gt;🏷️ blog &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/namaste/&#34;&gt;bigbits&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/spring-security-introduction/&#34;&gt;spring-security&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-c-1&#34;&gt;🏷️ C &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-cheatsheet-1&#34;&gt;🏷️ cheatsheet &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-chennai-1&#34;&gt;🏷️ Chennai &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/chennai-in-bits/&#34;&gt;First Immpression of CHENNAI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-coa-1&#34;&gt;🏷️ COA &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-code-1&#34;&gt;🏷️ Code &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-course-1&#34;&gt;🏷️ COURSE &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-custom-1&#34;&gt;🏷️ custom &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-database-1&#34;&gt;🏷️ database &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-dbms-2&#34;&gt;🏷️ DBMS &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-devops-1&#34;&gt;🏷️ devops &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-elite_tech_park-1&#34;&gt;🏷️ Elite_Tech_Park &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/elite-tech-park-zoho-creator-assessment/&#34;&gt;Zoho Library System App&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-gate-3&#34;&gt;🏷️ GATE &lt;code&gt;(3)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-hands-1&#34;&gt;🏷️ Hands &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-hands_on-1&#34;&gt;🏷️ Hands_On &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-hibernate-1&#34;&gt;🏷️ hibernate &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-incubator-1&#34;&gt;🏷️ incubator &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-interview-prep-1&#34;&gt;🏷️ interview-prep &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-java-1&#34;&gt;🏷️ java &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-joins-1&#34;&gt;🏷️ joins &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-js-1&#34;&gt;🏷️ js &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-linkedin-3&#34;&gt;🏷️ linkedin &lt;code&gt;(3)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-loadtesting-1&#34;&gt;🏷️ loadtesting &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-mca-1&#34;&gt;🏷️ MCA &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-mysql-1&#34;&gt;🏷️ mysql &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-on-1&#34;&gt;🏷️ On &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-plsql-1&#34;&gt;🏷️ PL/SQL &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-post-9&#34;&gt;🏷️ post &lt;code&gt;(9)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/chennai-in-bits/&#34;&gt;First Immpression of CHENNAI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/elite-tech-park-zoho-creator-assessment/&#34;&gt;Zoho Library System App&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-practical-1&#34;&gt;🏷️ Practical &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-python-1&#34;&gt;🏷️ python &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-react-1&#34;&gt;🏷️ react &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-sastra-1&#34;&gt;🏷️ SASTRA &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-security-1&#34;&gt;🏷️ security &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/spring-security-introduction/&#34;&gt;spring-security&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-selenium-1&#34;&gt;🏷️ selenium &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-shortcuts-1&#34;&gt;🏷️ shortcuts &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-spring-1&#34;&gt;🏷️ spring &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/spring-security-introduction/&#34;&gt;spring-security&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-springboot-2&#34;&gt;🏷️ springboot &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-sql-4&#34;&gt;🏷️ SQL &lt;code&gt;(4)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--file-structure/&#34;&gt;dbms- file_structure&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/dbms--transactions/&#34;&gt;dbms- transaction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/&#34;&gt;MySQL JOINs Practice Guide - 30 Questions (ClassicModels)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-tcs-8&#34;&gt;🏷️ TCS &lt;code&gt;(8)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-testing-2&#34;&gt;🏷️ testing &lt;code&gt;(2)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-theory-7&#34;&gt;🏷️ Theory &lt;code&gt;(7)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/&#34;&gt;Blender Keymappings&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/c-programming/&#34;&gt;C-Programming (Full Notes For GATE)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/course-id-65172-agile-ci-cd-pipeline-and-devops/&#34;&gt;CI/CD Pipeline and Devops Introduction&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/docker/&#34;&gt;Docker Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/jmeter-testing/&#34;&gt;Jmeter Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/pl-sql/&#34;&gt;PL/SQL Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/computer-organization--architect/&#34;&gt;Sastra Computer Organization and Architect Full Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-theorycode-3&#34;&gt;🏷️ Theory/code &lt;code&gt;(3)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/hibernate-in-springboot/&#34;&gt;Hibernate Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/selenium-v4.29/&#34;&gt;Selenium Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-tricks-1&#34;&gt;🏷️ tricks &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/custom-banners-for-spring-boot/&#34;&gt;Custom Spring Boot Banners&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-udemy-1&#34;&gt;🏷️ UDEMY &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/agile-crash-course/&#34;&gt;AGILE CRASH COURSE UDEMY&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-visit-1&#34;&gt;🏷️ Visit &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/chennai-in-bits/&#34;&gt;First Immpression of CHENNAI&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-webtech-1&#34;&gt;🏷️ webtech &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/react-js/&#34;&gt;React Notes&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-welcome-1&#34;&gt;🏷️ welcome &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/namaste/&#34;&gt;bigbits&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;-zoho-1&#34;&gt;🏷️ Zoho &lt;code&gt;(1)&lt;/code&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/elite-tech-park-zoho-creator-assessment/&#34;&gt;Zoho Library System App&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+    </item>
+    
+    <item>
+      <title>MySQL JOINs Practice Guide - 30 Questions (ClassicModels)</title>
+      <link>https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      
+      <guid>https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/</guid>
+      <description>&lt;h1 id=&#34;mysql-joins-mastery-30-real-world-practice-questions&#34;&gt;MySQL JOINs Mastery: 30 Real-World Practice Questions&lt;/h1&gt;
+&lt;p&gt;A comprehensive set of &lt;strong&gt;30 practical SQL JOIN questions&lt;/strong&gt; (10 Easy, 10 Medium, 10 Hard) built on the official MySQL &lt;code&gt;classicmodels&lt;/code&gt; relational database.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-database-setup-instructions&#34;&gt;🛠️ Database Setup Instructions&lt;/h2&gt;
+&lt;p&gt;Run this once in your MySQL command prompt:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;-- 1. Load the database script
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SOURCE&lt;/span&gt; E:&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;Java&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;SpringCourse&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;Database&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;Outputs&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;Dataset&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;SQLSampleDatabase&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;mysqlsampledatabase&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;mysqlsampledatabase.&lt;span style=&#34;color:#66d9ef&#34;&gt;sql&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;-- 2. Switch to classicmodels
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&lt;/span&gt;USE classicmodels;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;-- 3. Verify tables
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SHOW&lt;/span&gt; TABLES;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;schema-relationship-cheat-sheet&#34;&gt;Schema Relationship Cheat Sheet&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;offices (officeCode)&lt;/code&gt; ──&amp;lt; &lt;code&gt;employees (officeCode)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;employees (employeeNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;employees (reportsTo)&lt;/code&gt; &lt;em&gt;(Self Join)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;employees (employeeNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;customers (salesRepEmployeeNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;customers (customerNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;payments (customerNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;customers (customerNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;orders (customerNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;orders (orderNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;orderdetails (orderNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;products (productCode)&lt;/code&gt; ──&amp;lt; &lt;code&gt;orderdetails (productCode)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;productlines (productLine)&lt;/code&gt; ──&amp;lt; &lt;code&gt;products (productLine)&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h1 id=&#34;-part-1-easy-questions-1--10&#34;&gt;🟢 Part 1: Easy Questions (1 – 10)&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Focus: Basic 2-table &lt;code&gt;INNER JOIN&lt;/code&gt;, direct Primary/Foreign Keys, basic &lt;code&gt;LEFT JOIN&lt;/code&gt;.&lt;/p&gt;</description>
+      <content>&lt;h1 id=&#34;mysql-joins-mastery-30-real-world-practice-questions&#34;&gt;MySQL JOINs Mastery: 30 Real-World Practice Questions&lt;/h1&gt;
+&lt;p&gt;A comprehensive set of &lt;strong&gt;30 practical SQL JOIN questions&lt;/strong&gt; (10 Easy, 10 Medium, 10 Hard) built on the official MySQL &lt;code&gt;classicmodels&lt;/code&gt; relational database.&lt;/p&gt;
+&lt;hr&gt;
+&lt;h2 id=&#34;-database-setup-instructions&#34;&gt;🛠️ Database Setup Instructions&lt;/h2&gt;
+&lt;p&gt;Run this once in your MySQL command prompt:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;-- 1. Load the database script
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SOURCE&lt;/span&gt; E:&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;Java&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;SpringCourse&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;Database&lt;/span&gt;&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;Outputs&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;Dataset&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;SQLSampleDatabase&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;mysqlsampledatabase&lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt;mysqlsampledatabase.&lt;span style=&#34;color:#66d9ef&#34;&gt;sql&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;-- 2. Switch to classicmodels
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&lt;/span&gt;USE classicmodels;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;-- 3. Verify tables
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;&lt;/span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SHOW&lt;/span&gt; TABLES;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h3 id=&#34;schema-relationship-cheat-sheet&#34;&gt;Schema Relationship Cheat Sheet&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;offices (officeCode)&lt;/code&gt; ──&amp;lt; &lt;code&gt;employees (officeCode)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;employees (employeeNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;employees (reportsTo)&lt;/code&gt; &lt;em&gt;(Self Join)&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;employees (employeeNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;customers (salesRepEmployeeNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;customers (customerNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;payments (customerNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;customers (customerNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;orders (customerNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;orders (orderNumber)&lt;/code&gt; ──&amp;lt; &lt;code&gt;orderdetails (orderNumber)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;products (productCode)&lt;/code&gt; ──&amp;lt; &lt;code&gt;orderdetails (productCode)&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;productlines (productLine)&lt;/code&gt; ──&amp;lt; &lt;code&gt;products (productLine)&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h1 id=&#34;-part-1-easy-questions-1--10&#34;&gt;🟢 Part 1: Easy Questions (1 – 10)&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Focus: Basic 2-table &lt;code&gt;INNER JOIN&lt;/code&gt;, direct Primary/Foreign Keys, basic &lt;code&gt;LEFT JOIN&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;q1-products--product-line-description&#34;&gt;Q1. Products &amp;amp; Product Line Description&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Display each product&amp;rsquo;s &lt;code&gt;productName&lt;/code&gt;, its &lt;code&gt;productLine&lt;/code&gt;, and the &lt;code&gt;textDescription&lt;/code&gt; of that product line.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Standard &lt;code&gt;INNER JOIN&lt;/code&gt; between &lt;code&gt;products&lt;/code&gt; and &lt;code&gt;productlines&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productLine, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    pl.textDescription
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; products p
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; productlines pl 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; p.productLine &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; pl.productLine;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q2-employees-and-office-city&#34;&gt;Q2. Employees and Office City&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Retrieve each employee&amp;rsquo;s first name, last name, job title, and the city where their office is located.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; between &lt;code&gt;employees&lt;/code&gt; and &lt;code&gt;offices&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    e.firstName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    e.lastName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    e.jobTitle, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.city &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; officeCity
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; employees e
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; offices o 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o.officeCode;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q3-customers-and-assigned-sales-representative&#34;&gt;Q3. Customers and Assigned Sales Representative&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Display customer names along with the full name (first + last) of their assigned sales representative.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; with &lt;code&gt;CONCAT()&lt;/code&gt; alias.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(e.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, e.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; salesRepName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees e 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.salesRepEmployeeNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; e.employeeNumber;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q4-orders-with-customer-name&#34;&gt;Q4. Orders with Customer Name&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Display each order&amp;rsquo;s &lt;code&gt;orderNumber&lt;/code&gt;, &lt;code&gt;orderDate&lt;/code&gt;, &lt;code&gt;status&lt;/code&gt;, and the &lt;code&gt;customerName&lt;/code&gt; who placed it.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; between &lt;code&gt;orders&lt;/code&gt; and &lt;code&gt;customers&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.orderNumber, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.orderDate, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.status, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orders o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q5-customers-with-or-without-a-sales-rep&#34;&gt;Q5. Customers With or Without a Sales Rep&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+List all customer names and their sales representative&amp;rsquo;s email. Customers without an assigned sales rep must still appear with a &lt;code&gt;NULL&lt;/code&gt; email.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;LEFT JOIN&lt;/code&gt; (preserving unmatched rows from the left table).&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.country, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    e.email &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; salesRepEmail
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees e 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.salesRepEmployeeNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; e.employeeNumber;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q6-payments-with-customer-names&#34;&gt;Q6. Payments with Customer Names&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+List every payment&amp;rsquo;s &lt;code&gt;checkNumber&lt;/code&gt;, &lt;code&gt;paymentDate&lt;/code&gt;, &lt;code&gt;amount&lt;/code&gt;, and the corresponding &lt;code&gt;customerName&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; between &lt;code&gt;payments&lt;/code&gt; and &lt;code&gt;customers&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.checkNumber, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.paymentDate, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.amount, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; payments p
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; p.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q7-order-items-with-product-names&#34;&gt;Q7. Order Items with Product Names&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Display &lt;code&gt;orderNumber&lt;/code&gt;, &lt;code&gt;productName&lt;/code&gt;, &lt;code&gt;quantityOrdered&lt;/code&gt;, and &lt;code&gt;priceEach&lt;/code&gt; for all ordered items.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; between &lt;code&gt;orderdetails&lt;/code&gt; and &lt;code&gt;products&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    od.orderNumber, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    od.quantityOrdered, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    od.priceEach
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orderdetails od
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.productCode;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q8-employee-office-phone-and-territory&#34;&gt;Q8. Employee Office Phone and Territory&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+List employee full names, their office phone numbers, and territories.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; between &lt;code&gt;employees&lt;/code&gt; and &lt;code&gt;offices&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(e.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, e.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; employeeName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.phone &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; officePhone,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.territory
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; employees e
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; offices o 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o.officeCode;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q9-shipped-orders-in-france&#34;&gt;Q9. Shipped Orders in France&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find &lt;code&gt;orderNumber&lt;/code&gt;, &lt;code&gt;shippedDate&lt;/code&gt;, &lt;code&gt;customerName&lt;/code&gt;, and &lt;code&gt;city&lt;/code&gt; for all orders with status &lt;code&gt;&#39;Shipped&#39;&lt;/code&gt; made by customers in &lt;code&gt;&#39;France&#39;&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; combined with &lt;code&gt;WHERE&lt;/code&gt; filtering.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.orderNumber, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.shippedDate, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.city
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orders o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; o.status &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Shipped&amp;#39;&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;AND&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.country &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;France&amp;#39;&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q10-all-products-and-associated-order-numbers&#34;&gt;Q10. All Products and Associated Order Numbers&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+List all product codes and names alongside any order number where they appear. Unordered products must still be displayed.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;LEFT JOIN&lt;/code&gt; on &lt;code&gt;products&lt;/code&gt; and &lt;code&gt;orderdetails&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productCode, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; products p
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; p.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.productCode;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h1 id=&#34;-part-2-medium-questions-11--20&#34;&gt;🟡 Part 2: Medium Questions (11 – 20)&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Focus: Self-Joins, 3+ table joins, Anti-Joins (&lt;code&gt;IS NULL&lt;/code&gt;), and &lt;code&gt;GROUP BY&lt;/code&gt; aggregations over joins.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;q11-employee-manager-hierarchy-self-join&#34;&gt;Q11. Employee-Manager Hierarchy (Self-Join)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Display every employee&amp;rsquo;s full name alongside their direct manager&amp;rsquo;s full name. If an employee reports to nobody (e.g., President), output &lt;code&gt;&#39;No Manager&#39;&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;SELF JOIN&lt;/code&gt; using &lt;code&gt;LEFT JOIN&lt;/code&gt; on &lt;code&gt;employees.reportsTo = employees.employeeNumber&lt;/code&gt; with &lt;code&gt;IFNULL()&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(e.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, e.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; employeeName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    e.jobTitle,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    IFNULL(CONCAT(m.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, m.lastName), &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;No Manager&amp;#39;&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; managerName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; employees e
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees m 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.reportsTo &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; m.employeeNumber;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q12-full-order-details-for-order-10100-4-table-join&#34;&gt;Q12. Full Order Details for Order 10100 (4-Table Join)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+For order number &lt;code&gt;10100&lt;/code&gt;, list customer name, order date, product name, quantity ordered, and line total (&lt;code&gt;quantityOrdered * priceEach&lt;/code&gt;).&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+4-table join: &lt;code&gt;customers&lt;/code&gt; ➔ &lt;code&gt;orders&lt;/code&gt; ➔ &lt;code&gt;orderdetails&lt;/code&gt; ➔ &lt;code&gt;products&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.orderDate,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    od.quantityOrdered,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    od.priceEach,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    (od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; lineTotal
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orders o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; o.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;10100&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q13-customers-who-never-placed-an-order-anti-join&#34;&gt;Q13. Customers Who Never Placed an Order (Anti-Join)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find all customers who have registered in the database but have never placed an order.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Anti-join pattern: &lt;code&gt;LEFT JOIN&lt;/code&gt; with &lt;code&gt;WHERE ... IS NULL&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.country
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders o 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; o.orderNumber &lt;span style=&#34;color:#66d9ef&#34;&gt;IS&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;NULL&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q14-products-that-have-never-been-ordered&#34;&gt;Q14. Products That Have Never Been Ordered&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find all products that have never been purchased by any customer.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;LEFT JOIN&lt;/code&gt; on &lt;code&gt;products&lt;/code&gt; and &lt;code&gt;orderdetails&lt;/code&gt; filtering for &lt;code&gt;NULL&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productCode, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productName, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productLine
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; products p
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; p.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; od.orderNumber &lt;span style=&#34;color:#66d9ef&#34;&gt;IS&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;NULL&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q15-total-calculated-value-per-order&#34;&gt;Q15. Total Calculated Value per Order&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+For each order, display &lt;code&gt;orderNumber&lt;/code&gt;, &lt;code&gt;orderDate&lt;/code&gt;, &lt;code&gt;customerName&lt;/code&gt;, and calculate the total order value. Sort by highest value.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Multi-table join with &lt;code&gt;SUM()&lt;/code&gt; and &lt;code&gt;GROUP BY&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.orderNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.orderDate,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalOrderValue
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orders o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; o.orderNumber, o.orderDate, &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; totalOrderValue &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q16-total-sales-quantity-per-product-line&#34;&gt;Q16. Total Sales Quantity per Product Line&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find the total units sold (&lt;code&gt;SUM(quantityOrdered)&lt;/code&gt;) for each product line, sorted from highest to lowest.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Join across &lt;code&gt;productlines&lt;/code&gt; ➔ &lt;code&gt;products&lt;/code&gt; ➔ &lt;code&gt;orderdetails&lt;/code&gt; with grouping.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    pl.productLine,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(od.quantityOrdered) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalUnitsSold
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; productlines pl
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; pl.productLine &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.productLine
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; p.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; pl.productLine
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; totalUnitsSold &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q17-sales-rep-customer-count-and-office-city&#34;&gt;Q17. Sales Rep Customer Count and Office City&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+For each sales rep (&lt;code&gt;jobTitle = &#39;Sales Rep&#39;&lt;/code&gt;), list their full name, office city, and total count of customers assigned to them. Include sales reps with 0 customers.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; + &lt;code&gt;LEFT JOIN&lt;/code&gt; + &lt;code&gt;COUNT(c.customerNumber)&lt;/code&gt; + &lt;code&gt;GROUP BY&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(e.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, e.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; salesRep,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.city &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; officeCity,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalCustomers
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; employees e
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; offices o 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o.officeCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.employeeNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.salesRepEmployeeNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; e.jobTitle &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Sales Rep&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; e.employeeNumber, e.firstName, e.lastName, o.city
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; totalCustomers &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q18-check-for-offices-with-no-employees&#34;&gt;Q18. Check for Offices with No Employees&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Write a query to check if there are any offices in the system that currently do not have any employees assigned.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;LEFT JOIN&lt;/code&gt; on &lt;code&gt;offices&lt;/code&gt; and &lt;code&gt;employees&lt;/code&gt; with &lt;code&gt;WHERE employeeNumber IS NULL&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.officeCode, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.city, 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.country
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; offices o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees e 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; e.officeCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; e.employeeNumber &lt;span style=&#34;color:#66d9ef&#34;&gt;IS&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;NULL&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q19-total-payments-collected-per-country--100k&#34;&gt;Q19. Total Payments Collected per Country (&amp;gt; $100k)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Calculate total payments received from customers in each country. Only show countries with over $100,000 in total payments.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt;, &lt;code&gt;GROUP BY&lt;/code&gt;, and &lt;code&gt;HAVING SUM() &amp;gt; 100000&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.country,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(p.checkNumber) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalTransactions,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(p.amount) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalPaid
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; payments p 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.country
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;HAVING&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(p.amount) &lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;100000&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; totalPaid &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q20-orders-shipped-later-than-required-date&#34;&gt;Q20. Orders Shipped Later Than Required Date&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Retrieve &lt;code&gt;orderNumber&lt;/code&gt;, &lt;code&gt;customerName&lt;/code&gt;, &lt;code&gt;requiredDate&lt;/code&gt;, &lt;code&gt;shippedDate&lt;/code&gt;, and calculate how many days late the delivery was (&lt;code&gt;DATEDIFF&lt;/code&gt;).&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;INNER JOIN&lt;/code&gt; with date comparison logic.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.orderNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.requiredDate,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.shippedDate,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    DATEDIFF(o.shippedDate, o.requiredDate) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; daysLate
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orders o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; o.shippedDate &lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; o.requiredDate;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h1 id=&#34;-part-3-hard-questions-21--30&#34;&gt;🔴 Part 3: Hard Questions (21 – 30)&lt;/h1&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Focus: Two-tier Self-Joins, Cartesian traps, Window functions with Joins, Relational Division, and Year-over-Year calculations.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;h3 id=&#34;q21-multi-level-management-chain-two-tier-self-join&#34;&gt;Q21. Multi-Level Management Chain (Two-Tier Self-Join)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Produce an organization hierarchy showing each employee&amp;rsquo;s name, their direct manager&amp;rsquo;s name, and their manager&amp;rsquo;s manager (&amp;ldquo;Grand Manager&amp;rdquo;).&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Multiple &lt;code&gt;LEFT JOIN&lt;/code&gt;s on the same &lt;code&gt;employees&lt;/code&gt; table.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(e.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, e.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; employee,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(m.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, m.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; directManager,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    IFNULL(CONCAT(gm.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, gm.lastName), &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Top Level&amp;#39;&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; grandManager
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; employees e
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees m 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.reportsTo &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; m.employeeNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees gm 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; m.reportsTo &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; gm.employeeNumber;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q22-total-profit-generated-per-office-6-table-join&#34;&gt;Q22. Total Profit Generated per Office (6-Table Join)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Calculate total gross profit (&lt;code&gt;(priceEach - buyPrice) * quantityOrdered&lt;/code&gt;) generated by sales reps belonging to each office. Exclude cancelled orders.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Full schema traversal: &lt;code&gt;offices&lt;/code&gt; ➔ &lt;code&gt;employees&lt;/code&gt; ➔ &lt;code&gt;customers&lt;/code&gt; ➔ &lt;code&gt;orders&lt;/code&gt; ➔ &lt;code&gt;orderdetails&lt;/code&gt; ➔ &lt;code&gt;products&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.officeCode,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.city,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o.country,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;((od.priceEach &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt; p.buyPrice) &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.quantityOrdered) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalProfit
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; offices o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees e 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; e.officeCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.employeeNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.salesRepEmployeeNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders ord 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; ord.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; ord.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; ord.status &lt;span style=&#34;color:#f92672&#34;&gt;!=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Cancelled&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; o.officeCode, o.city, o.country
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; totalProfit &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q23-diverse-buyers-bought-from--4-product-lines&#34;&gt;Q23. Diverse Buyers (Bought from ≥ 4 Product Lines)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find customers who have purchased products belonging to 4 or more distinct product lines.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+4-table join with &lt;code&gt;COUNT(DISTINCT p.productLine)&lt;/code&gt; in &lt;code&gt;HAVING&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;DISTINCT&lt;/span&gt; p.productLine) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; distinctProductLinesBought
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders o 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber, &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;HAVING&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;DISTINCT&lt;/span&gt; p.productLine) &lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;4&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; distinctProductLinesBought &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q24-frequently-bought-together-product-cross-sell-self-join&#34;&gt;Q24. Frequently Bought Together (Product Cross-Sell Self-Join)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find pairs of products that were bought together within the same order. Display both product names and the frequency of co-occurrence (top 10).&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;SELF JOIN&lt;/code&gt; on &lt;code&gt;orderdetails&lt;/code&gt; with inequality filter &lt;code&gt;&amp;lt;&lt;/code&gt; to eliminate reverse duplicates &lt;code&gt;(A, B) vs (B, A)&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p1.productName &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; product1,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p2.productName &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; product2,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(&lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; timesOrderedTogether
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orderdetails od1
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od2 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od1.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od2.orderNumber 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;   &lt;span style=&#34;color:#66d9ef&#34;&gt;AND&lt;/span&gt; od1.productCode &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&lt;/span&gt; od2.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p1 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od1.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p1.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p2 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od2.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p2.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; p1.productName, p2.productName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; timesOrderedTogether &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LIMIT&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;10&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q25-employees-working-in-a-different-office-than-manager&#34;&gt;Q25. Employees Working in a Different Office Than Manager&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find all employees whose assigned office is in a different city than their manager&amp;rsquo;s office.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Multi-table &lt;code&gt;SELF JOIN&lt;/code&gt; joining &lt;code&gt;employees&lt;/code&gt; to &lt;code&gt;offices&lt;/code&gt; twice.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(e.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, e.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; employeeName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    oe.city &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; employeeOfficeCity,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    CONCAT(m.firstName, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39; &amp;#39;&lt;/span&gt;, m.lastName) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; managerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    om.city &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; managerOfficeCity
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; employees e
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees m 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.reportsTo &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; m.employeeNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; offices oe 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; oe.officeCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; offices om 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; m.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; om.officeCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; e.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;&amp;lt;&amp;gt;&lt;/span&gt; m.officeCode;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q26-avoid-cartesian-product-invoiced-vs-paid-balance&#34;&gt;Q26. Avoid Cartesian Product: Invoiced vs Paid Balance&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Compare total invoiced order amount against total payments made for each customer.
+&lt;em&gt;(Caution: Joining &lt;code&gt;orders&lt;/code&gt; and &lt;code&gt;payments&lt;/code&gt; directly to &lt;code&gt;customers&lt;/code&gt; triggers an M×N Cartesian product and invalid sums).&lt;/em&gt;&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Pre-aggregating in derived tables before executing the &lt;code&gt;LEFT JOIN&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    IFNULL(ord.totalOrderValue, &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalOrders,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    IFNULL(pay.totalPaid, &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalPayments,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    (IFNULL(ord.totalOrderValue, &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;) &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt; IFNULL(pay.totalPaid, &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;)) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; outstandingBalance
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; (
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; o.customerNumber, &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalOrderValue
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; orders o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; o.status &lt;span style=&#34;color:#f92672&#34;&gt;!=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Cancelled&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; o.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;) ord &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; ord.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;LEFT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; (
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; customerNumber, &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(amount) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalPaid
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; payments
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;) pay &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; pay.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; (IFNULL(ord.totalOrderValue, &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;) &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt; IFNULL(pay.totalPaid, &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;)) &lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; outstandingBalance &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q27-top-selling-product-in-each-territory-window-function--joins&#34;&gt;Q27. Top Selling Product in Each Territory (Window Function + Joins)&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+For each office territory (&lt;code&gt;&#39;NA&#39;&lt;/code&gt;, &lt;code&gt;&#39;EMEA&#39;&lt;/code&gt;, &lt;code&gt;&#39;APAC&#39;&lt;/code&gt;), find the #1 best-selling product by total units sold.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+CTE + Joins + &lt;code&gt;DENSE_RANK() OVER (PARTITION BY ... ORDER BY ...)&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WITH&lt;/span&gt; TerritoryProductSales &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; (
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        o.territory,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        p.productName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(od.quantityOrdered) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; totalUnitsSold,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        DENSE_RANK() OVER (
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            PARTITION &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; o.territory 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(od.quantityOrdered) &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        ) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; salesRank
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; offices o
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; employees e &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.officeCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; e.officeCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; e.employeeNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.salesRepEmployeeNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders ord &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; ord.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; ord.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; o.territory, p.productName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; territory, productName, totalUnitsSold
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; TerritoryProductSales
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; salesRank &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;1&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q28-relational-division-bought-all-products-in-a-category&#34;&gt;Q28. Relational Division: Bought All Products in a Category&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find any customer who has purchased &lt;strong&gt;every single product&lt;/strong&gt; that has &lt;code&gt;productScale = &#39;1:10&#39;&lt;/code&gt; and &lt;code&gt;productLine = &#39;Motorcycles&#39;&lt;/code&gt;.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Relational division: &lt;code&gt;JOIN&lt;/code&gt; + &lt;code&gt;GROUP BY&lt;/code&gt; matching count of distinct items to an exact subquery count.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders o &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o.customerNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; o.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; products p &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; p.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; p.productScale &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;1:10&amp;#39;&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  &lt;span style=&#34;color:#66d9ef&#34;&gt;AND&lt;/span&gt; p.productLine &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Motorcycles&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber, &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;HAVING&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;DISTINCT&lt;/span&gt; p.productCode) &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; (
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;COUNT&lt;/span&gt;(&lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt;) 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; products 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; productScale &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;1:10&amp;#39;&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      &lt;span style=&#34;color:#66d9ef&#34;&gt;AND&lt;/span&gt; productLine &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Motorcycles&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q29-customers-with-conflicting-order-statuses&#34;&gt;Q29. Customers with Conflicting Order Statuses&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Find customers who have at least one &lt;code&gt;&#39;Cancelled&#39;&lt;/code&gt; order AND at least one &lt;code&gt;&#39;Resolved&#39;&lt;/code&gt; or &lt;code&gt;&#39;Disputed&#39;&lt;/code&gt; order.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+&lt;code&gt;SELF JOIN&lt;/code&gt; on &lt;code&gt;orders&lt;/code&gt; filtering on mutually exclusive status conditions.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;DISTINCT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerName,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o1.orderNumber &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; cancelledOrderNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o2.orderNumber &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; otherOrderNumber,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    o2.status &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; otherStatus
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; customers &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders o1 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o1.customerNumber &lt;span style=&#34;color:#66d9ef&#34;&gt;AND&lt;/span&gt; o1.status &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Cancelled&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;INNER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders o2 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;c&lt;/span&gt;.customerNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o2.customerNumber &lt;span style=&#34;color:#66d9ef&#34;&gt;AND&lt;/span&gt; o2.status &lt;span style=&#34;color:#66d9ef&#34;&gt;IN&lt;/span&gt; (&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Resolved&amp;#39;&lt;/span&gt;, &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Disputed&amp;#39;&lt;/span&gt;);
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;q30-year-over-year-sales-growth-by-product-vendor&#34;&gt;Q30. Year-Over-Year Sales Growth by Product Vendor&lt;/h3&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!question] Problem Statement
+Compare total sales revenue generated by each &lt;code&gt;productVendor&lt;/code&gt; between &lt;strong&gt;2003&lt;/strong&gt; and &lt;strong&gt;2004&lt;/strong&gt;, along with the YoY growth percentage.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] Concepts Tested
+Multi-table join with conditional aggregation (&lt;code&gt;CASE WHEN&lt;/code&gt;) over date functions.&lt;/p&gt;&lt;/blockquote&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!success]- Reveal SQL Solution&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-sql&#34; data-lang=&#34;sql&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;SELECT&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    p.productVendor,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ROUND(&lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;CASE&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;WHEN&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;YEAR&lt;/span&gt;(o.orderDate) &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;2003&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;THEN&lt;/span&gt; od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach &lt;span style=&#34;color:#66d9ef&#34;&gt;ELSE&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;END&lt;/span&gt;), &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; sales2003,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ROUND(&lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;CASE&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;WHEN&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;YEAR&lt;/span&gt;(o.orderDate) &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;2004&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;THEN&lt;/span&gt; od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach &lt;span style=&#34;color:#66d9ef&#34;&gt;ELSE&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;END&lt;/span&gt;), &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; sales2004,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ROUND(
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        (
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;CASE&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;WHEN&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;YEAR&lt;/span&gt;(o.orderDate) &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;2004&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;THEN&lt;/span&gt; od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach &lt;span style=&#34;color:#66d9ef&#34;&gt;ELSE&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;END&lt;/span&gt;) &lt;span style=&#34;color:#f92672&#34;&gt;-&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;            &lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;CASE&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;WHEN&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;YEAR&lt;/span&gt;(o.orderDate) &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;2003&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;THEN&lt;/span&gt; od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach &lt;span style=&#34;color:#66d9ef&#34;&gt;ELSE&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;END&lt;/span&gt;)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        ) &lt;span style=&#34;color:#f92672&#34;&gt;/&lt;/span&gt; 
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#66d9ef&#34;&gt;NULLIF&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;SUM&lt;/span&gt;(&lt;span style=&#34;color:#66d9ef&#34;&gt;CASE&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;WHEN&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;YEAR&lt;/span&gt;(o.orderDate) &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;2003&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;THEN&lt;/span&gt; od.quantityOrdered &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; od.priceEach &lt;span style=&#34;color:#66d9ef&#34;&gt;ELSE&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;END&lt;/span&gt;), &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;) &lt;span style=&#34;color:#f92672&#34;&gt;*&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;100&lt;/span&gt;,
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;        &lt;span style=&#34;color:#ae81ff&#34;&gt;2&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    ) &lt;span style=&#34;color:#66d9ef&#34;&gt;AS&lt;/span&gt; growthPercentage
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;FROM&lt;/span&gt; products p
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orderdetails od &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; p.productCode &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; od.productCode
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;JOIN&lt;/span&gt; orders o &lt;span style=&#34;color:#66d9ef&#34;&gt;ON&lt;/span&gt; od.orderNumber &lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt; o.orderNumber
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;WHERE&lt;/span&gt; o.status &lt;span style=&#34;color:#f92672&#34;&gt;!=&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#39;Cancelled&amp;#39;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;GROUP&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; p.productVendor
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;HAVING&lt;/span&gt; sales2003 &lt;span style=&#34;color:#f92672&#34;&gt;&amp;gt;&lt;/span&gt; &lt;span style=&#34;color:#ae81ff&#34;&gt;0&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;ORDER&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;BY&lt;/span&gt; growthPercentage &lt;span style=&#34;color:#66d9ef&#34;&gt;DESC&lt;/span&gt;;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+</content>
+    </item>
+    
+  </channel>
+</rss>

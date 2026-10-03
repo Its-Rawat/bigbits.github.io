@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>MySQL JOINs Practice Guide - 30 Questions (ClassicModels) :: </title>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MySQL JOINs Mastery: 30 Real-World Practice Questions A comprehensive set of 30 practical SQL JOIN questions (10 Easy, 10 Medium, 10 Hard) built on the official MySQL classicmodels relational database.
+🛠️ Database Setup Instructions Run this once in your MySQL command prompt:
+-- 1. Load the database script SOURCE E:/Java/SpringCourse/Database/Outputs/Dataset/SQLSampleDatabase/mysqlsampledatabase/mysqlsampledatabase.sql; -- 2. Switch to classicmodels USE classicmodels; -- 3. Verify tables SHOW TABLES; Schema Relationship Cheat Sheet offices (officeCode) ──&lt; employees (officeCode) employees (employeeNumber) ──&lt; employees (reportsTo) (Self Join) employees (employeeNumber) ──&lt; customers (salesRepEmployeeNumber) customers (customerNumber) ──&lt; payments (customerNumber) customers (customerNumber) ──&lt; orders (customerNumber) orders (orderNumber) ──&lt; orderdetails (orderNumber) products (productCode) ──&lt; orderdetails (productCode) productlines (productLine) ──&lt; products (productLine) 🟢 Part 1: Easy Questions (1 – 10) Focus: Basic 2-table INNER JOIN, direct Primary/Foreign Keys, basic LEFT JOIN.
+" />
+<meta name="keywords" content="" />
+
+  <meta name="robots" content="noodp" />
+
+<link rel="canonical" href="https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/" />
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="https://its-rawat.github.io/bigbits.github.io/styles.css">
+
+
+
+
+
+
+
+  <link rel="shortcut icon" href="https://its-rawat.github.io/bigbits.github.io/img/theme-colors/orange.png">
+  <link rel="apple-touch-icon" href="https://its-rawat.github.io/bigbits.github.io/img/theme-colors/orange.png">
+
+
+
+<meta name="twitter:card" content="summary" />
+
+
+
+<meta property="og:locale" content="en" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="MySQL JOINs Practice Guide - 30 Questions (ClassicModels)">
+<meta property="og:description" content="MySQL JOINs Mastery: 30 Real-World Practice Questions A comprehensive set of 30 practical SQL JOIN questions (10 Easy, 10 Medium, 10 Hard) built on the official MySQL classicmodels relational database.
+🛠️ Database Setup Instructions Run this once in your MySQL command prompt:
+-- 1. Load the database script SOURCE E:/Java/SpringCourse/Database/Outputs/Dataset/SQLSampleDatabase/mysqlsampledatabase/mysqlsampledatabase.sql; -- 2. Switch to classicmodels USE classicmodels; -- 3. Verify tables SHOW TABLES; Schema Relationship Cheat Sheet offices (officeCode) ──&lt; employees (officeCode) employees (employeeNumber) ──&lt; employees (reportsTo) (Self Join) employees (employeeNumber) ──&lt; customers (salesRepEmployeeNumber) customers (customerNumber) ──&lt; payments (customerNumber) customers (customerNumber) ──&lt; orders (customerNumber) orders (orderNumber) ──&lt; orderdetails (orderNumber) products (productCode) ──&lt; orderdetails (productCode) productlines (productLine) ──&lt; products (productLine) 🟢 Part 1: Easy Questions (1 – 10) Focus: Basic 2-table INNER JOIN, direct Primary/Foreign Keys, basic LEFT JOIN.
+" />
+<meta property="og:url" content="https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/" />
+<meta property="og:site_name" content="" />
+
+  
+    <meta property="og:image" content="https://its-rawat.github.io/bigbits.github.io/img/favicon/orange.png">
+  
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+</head>
+<body class="orange">
+
+  
+    <div id="banner">
+      <span>
+        
+          <a href="https://github.com/Its-Rawat">Also Check My GitHub</a>
+        
+      </span>
+      
+        <button type="button">x</button>
+      
+    </div>
+  
+
+
+
+
+<div class="container center headings--one-size">
+
+  <header class="header">
+  <div class="header__inner">
+    <div class="header__logo">
+      <a href="https://its-rawat.github.io/bigbits.github.io/">
+  <div class="logo">
+    re-Terminal
+  </div>
+</a>
+
+    </div>
+    
+      <ul class="menu menu--mobile">
+  <li class="menu__trigger">Menu&nbsp;▾</li>
+  <li>
+    <ul class="menu__dropdown">
+      
+        
+          <li><a href="https://its-rawat.github.io/Rawat-Portfolio/">About</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/RESUME_PROJECTS/">Showcase</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/">Topics</a></li>
+        
+      
+      
+    </ul>
+  </li>
+</ul>
+
+    
+    
+  </div>
+  
+    <nav class="navigation-menu">
+  <ul class="navigation-menu__inner menu--desktop">
+    
+      
+      
+        
+          <li><a href="https://its-rawat.github.io/Rawat-Portfolio/" >About</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/RESUME_PROJECTS/" >Showcase</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/" >Topics</a></li>
+        
+      
+      
+    
+  </ul>
+</nav>
+
+  
+</header>
+
+
+  <div class="content">
+    
+<article class="post">
+  <h1 class="post-title">
+    <a href="https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/">MySQL JOINs Practice Guide - 30 Questions (ClassicModels)</a>
+  </h1>
+  <div class="post-meta">
+    
+<span class="post-reading-time">13 min read (2559 words)</span></div>
+
+  
+    <span class="post-tags">
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/sql/">sql</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/mysql/">mysql</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/database/">database</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/joins/">joins</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/interview-prep/">interview-prep</a>&nbsp;
+      
+    </span>
+  
+  
+
+
+
+  
+    <div class="table-of-contents">
+      <h2>
+        Table of Contents
+      </h2>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#-database-setup-instructions">🛠️ Database Setup Instructions</a>
+      <ul>
+        <li><a href="#schema-relationship-cheat-sheet">Schema Relationship Cheat Sheet</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#q1-products--product-line-description">Q1. Products &amp; Product Line Description</a></li>
+        <li><a href="#q2-employees-and-office-city">Q2. Employees and Office City</a></li>
+        <li><a href="#q3-customers-and-assigned-sales-representative">Q3. Customers and Assigned Sales Representative</a></li>
+        <li><a href="#q4-orders-with-customer-name">Q4. Orders with Customer Name</a></li>
+        <li><a href="#q5-customers-with-or-without-a-sales-rep">Q5. Customers With or Without a Sales Rep</a></li>
+        <li><a href="#q6-payments-with-customer-names">Q6. Payments with Customer Names</a></li>
+        <li><a href="#q7-order-items-with-product-names">Q7. Order Items with Product Names</a></li>
+        <li><a href="#q8-employee-office-phone-and-territory">Q8. Employee Office Phone and Territory</a></li>
+        <li><a href="#q9-shipped-orders-in-france">Q9. Shipped Orders in France</a></li>
+        <li><a href="#q10-all-products-and-associated-order-numbers">Q10. All Products and Associated Order Numbers</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#q11-employee-manager-hierarchy-self-join">Q11. Employee-Manager Hierarchy (Self-Join)</a></li>
+        <li><a href="#q12-full-order-details-for-order-10100-4-table-join">Q12. Full Order Details for Order 10100 (4-Table Join)</a></li>
+        <li><a href="#q13-customers-who-never-placed-an-order-anti-join">Q13. Customers Who Never Placed an Order (Anti-Join)</a></li>
+        <li><a href="#q14-products-that-have-never-been-ordered">Q14. Products That Have Never Been Ordered</a></li>
+        <li><a href="#q15-total-calculated-value-per-order">Q15. Total Calculated Value per Order</a></li>
+        <li><a href="#q16-total-sales-quantity-per-product-line">Q16. Total Sales Quantity per Product Line</a></li>
+        <li><a href="#q17-sales-rep-customer-count-and-office-city">Q17. Sales Rep Customer Count and Office City</a></li>
+        <li><a href="#q18-check-for-offices-with-no-employees">Q18. Check for Offices with No Employees</a></li>
+        <li><a href="#q19-total-payments-collected-per-country--100k">Q19. Total Payments Collected per Country (&gt; $100k)</a></li>
+        <li><a href="#q20-orders-shipped-later-than-required-date">Q20. Orders Shipped Later Than Required Date</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#q21-multi-level-management-chain-two-tier-self-join">Q21. Multi-Level Management Chain (Two-Tier Self-Join)</a></li>
+        <li><a href="#q22-total-profit-generated-per-office-6-table-join">Q22. Total Profit Generated per Office (6-Table Join)</a></li>
+        <li><a href="#q23-diverse-buyers-bought-from--4-product-lines">Q23. Diverse Buyers (Bought from ≥ 4 Product Lines)</a></li>
+        <li><a href="#q24-frequently-bought-together-product-cross-sell-self-join">Q24. Frequently Bought Together (Product Cross-Sell Self-Join)</a></li>
+        <li><a href="#q25-employees-working-in-a-different-office-than-manager">Q25. Employees Working in a Different Office Than Manager</a></li>
+        <li><a href="#q26-avoid-cartesian-product-invoiced-vs-paid-balance">Q26. Avoid Cartesian Product: Invoiced vs Paid Balance</a></li>
+        <li><a href="#q27-top-selling-product-in-each-territory-window-function--joins">Q27. Top Selling Product in Each Territory (Window Function + Joins)</a></li>
+        <li><a href="#q28-relational-division-bought-all-products-in-a-category">Q28. Relational Division: Bought All Products in a Category</a></li>
+        <li><a href="#q29-customers-with-conflicting-order-statuses">Q29. Customers with Conflicting Order Statuses</a></li>
+        <li><a href="#q30-year-over-year-sales-growth-by-product-vendor">Q30. Year-Over-Year Sales Growth by Product Vendor</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    </div>
+  
+
+  <div class="post-content"><div>
+        <h1 id="mysql-joins-mastery-30-real-world-practice-questions">MySQL JOINs Mastery: 30 Real-World Practice Questions<a href="#mysql-joins-mastery-30-real-world-practice-questions" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h1>
+<p>A comprehensive set of <strong>30 practical SQL JOIN questions</strong> (10 Easy, 10 Medium, 10 Hard) built on the official MySQL <code>classicmodels</code> relational database.</p>
+<hr>
+<h2 id="-database-setup-instructions">🛠️ Database Setup Instructions<a href="#-database-setup-instructions" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+<p>Run this once in your MySQL command prompt:</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#75715e">-- 1. Load the database script
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">SOURCE</span> E:<span style="color:#f92672">/</span>Java<span style="color:#f92672">/</span>SpringCourse<span style="color:#f92672">/</span><span style="color:#66d9ef">Database</span><span style="color:#f92672">/</span>Outputs<span style="color:#f92672">/</span>Dataset<span style="color:#f92672">/</span>SQLSampleDatabase<span style="color:#f92672">/</span>mysqlsampledatabase<span style="color:#f92672">/</span>mysqlsampledatabase.<span style="color:#66d9ef">sql</span>;
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">-- 2. Switch to classicmodels
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span>USE classicmodels;
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e">-- 3. Verify tables
+</span></span></span><span style="display:flex;"><span><span style="color:#75715e"></span><span style="color:#66d9ef">SHOW</span> TABLES;
+</span></span></code></pre></div><h3 id="schema-relationship-cheat-sheet">Schema Relationship Cheat Sheet<a href="#schema-relationship-cheat-sheet" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<ul>
+<li><code>offices (officeCode)</code> ──&lt; <code>employees (officeCode)</code></li>
+<li><code>employees (employeeNumber)</code> ──&lt; <code>employees (reportsTo)</code> <em>(Self Join)</em></li>
+<li><code>employees (employeeNumber)</code> ──&lt; <code>customers (salesRepEmployeeNumber)</code></li>
+<li><code>customers (customerNumber)</code> ──&lt; <code>payments (customerNumber)</code></li>
+<li><code>customers (customerNumber)</code> ──&lt; <code>orders (customerNumber)</code></li>
+<li><code>orders (orderNumber)</code> ──&lt; <code>orderdetails (orderNumber)</code></li>
+<li><code>products (productCode)</code> ──&lt; <code>orderdetails (productCode)</code></li>
+<li><code>productlines (productLine)</code> ──&lt; <code>products (productLine)</code></li>
+</ul>
+<hr>
+<h1 id="-part-1-easy-questions-1--10">🟢 Part 1: Easy Questions (1 – 10)<a href="#-part-1-easy-questions-1--10" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h1>
+<blockquote>
+<p>Focus: Basic 2-table <code>INNER JOIN</code>, direct Primary/Foreign Keys, basic <code>LEFT JOIN</code>.</p></blockquote>
+<h3 id="q1-products--product-line-description">Q1. Products &amp; Product Line Description<a href="#q1-products--product-line-description" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Display each product&rsquo;s <code>productName</code>, its <code>productLine</code>, and the <code>textDescription</code> of that product line.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Standard <code>INNER JOIN</code> between <code>products</code> and <code>productlines</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    p.productName, 
+</span></span><span style="display:flex;"><span>    p.productLine, 
+</span></span><span style="display:flex;"><span>    pl.textDescription
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> products p
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> productlines pl 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> p.productLine <span style="color:#f92672">=</span> pl.productLine;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q2-employees-and-office-city">Q2. Employees and Office City<a href="#q2-employees-and-office-city" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Retrieve each employee&rsquo;s first name, last name, job title, and the city where their office is located.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> between <code>employees</code> and <code>offices</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    e.firstName, 
+</span></span><span style="display:flex;"><span>    e.lastName, 
+</span></span><span style="display:flex;"><span>    e.jobTitle, 
+</span></span><span style="display:flex;"><span>    o.city <span style="color:#66d9ef">AS</span> officeCity
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> employees e
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> offices o 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.officeCode <span style="color:#f92672">=</span> o.officeCode;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q3-customers-and-assigned-sales-representative">Q3. Customers and Assigned Sales Representative<a href="#q3-customers-and-assigned-sales-representative" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Display customer names along with the full name (first + last) of their assigned sales representative.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> with <code>CONCAT()</code> alias.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName,
+</span></span><span style="display:flex;"><span>    CONCAT(e.firstName, <span style="color:#e6db74">&#39; &#39;</span>, e.lastName) <span style="color:#66d9ef">AS</span> salesRepName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> employees e 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.salesRepEmployeeNumber <span style="color:#f92672">=</span> e.employeeNumber;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q4-orders-with-customer-name">Q4. Orders with Customer Name<a href="#q4-orders-with-customer-name" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Display each order&rsquo;s <code>orderNumber</code>, <code>orderDate</code>, <code>status</code>, and the <code>customerName</code> who placed it.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> between <code>orders</code> and <code>customers</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    o.orderNumber, 
+</span></span><span style="display:flex;"><span>    o.orderDate, 
+</span></span><span style="display:flex;"><span>    o.status, 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> orders o
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.customerNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.customerNumber;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q5-customers-with-or-without-a-sales-rep">Q5. Customers With or Without a Sales Rep<a href="#q5-customers-with-or-without-a-sales-rep" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+List all customer names and their sales representative&rsquo;s email. Customers without an assigned sales rep must still appear with a <code>NULL</code> email.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>LEFT JOIN</code> (preserving unmatched rows from the left table).</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName, 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.country, 
+</span></span><span style="display:flex;"><span>    e.email <span style="color:#66d9ef">AS</span> salesRepEmail
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> employees e 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.salesRepEmployeeNumber <span style="color:#f92672">=</span> e.employeeNumber;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q6-payments-with-customer-names">Q6. Payments with Customer Names<a href="#q6-payments-with-customer-names" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+List every payment&rsquo;s <code>checkNumber</code>, <code>paymentDate</code>, <code>amount</code>, and the corresponding <code>customerName</code>.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> between <code>payments</code> and <code>customers</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    p.checkNumber, 
+</span></span><span style="display:flex;"><span>    p.paymentDate, 
+</span></span><span style="display:flex;"><span>    p.amount, 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> payments p
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> p.customerNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.customerNumber;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q7-order-items-with-product-names">Q7. Order Items with Product Names<a href="#q7-order-items-with-product-names" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Display <code>orderNumber</code>, <code>productName</code>, <code>quantityOrdered</code>, and <code>priceEach</code> for all ordered items.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> between <code>orderdetails</code> and <code>products</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    od.orderNumber, 
+</span></span><span style="display:flex;"><span>    p.productName, 
+</span></span><span style="display:flex;"><span>    od.quantityOrdered, 
+</span></span><span style="display:flex;"><span>    od.priceEach
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> orderdetails od
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> products p 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> od.productCode <span style="color:#f92672">=</span> p.productCode;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q8-employee-office-phone-and-territory">Q8. Employee Office Phone and Territory<a href="#q8-employee-office-phone-and-territory" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+List employee full names, their office phone numbers, and territories.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> between <code>employees</code> and <code>offices</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    CONCAT(e.firstName, <span style="color:#e6db74">&#39; &#39;</span>, e.lastName) <span style="color:#66d9ef">AS</span> employeeName,
+</span></span><span style="display:flex;"><span>    o.phone <span style="color:#66d9ef">AS</span> officePhone,
+</span></span><span style="display:flex;"><span>    o.territory
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> employees e
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> offices o 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.officeCode <span style="color:#f92672">=</span> o.officeCode;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q9-shipped-orders-in-france">Q9. Shipped Orders in France<a href="#q9-shipped-orders-in-france" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find <code>orderNumber</code>, <code>shippedDate</code>, <code>customerName</code>, and <code>city</code> for all orders with status <code>'Shipped'</code> made by customers in <code>'France'</code>.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> combined with <code>WHERE</code> filtering.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    o.orderNumber, 
+</span></span><span style="display:flex;"><span>    o.shippedDate, 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName, 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.city
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> orders o
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.customerNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> o.status <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;Shipped&#39;</span> 
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">AND</span> <span style="color:#66d9ef">c</span>.country <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;France&#39;</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q10-all-products-and-associated-order-numbers">Q10. All Products and Associated Order Numbers<a href="#q10-all-products-and-associated-order-numbers" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+List all product codes and names alongside any order number where they appear. Unordered products must still be displayed.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>LEFT JOIN</code> on <code>products</code> and <code>orderdetails</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    p.productCode, 
+</span></span><span style="display:flex;"><span>    p.productName, 
+</span></span><span style="display:flex;"><span>    od.orderNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> products p
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> orderdetails od 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> p.productCode <span style="color:#f92672">=</span> od.productCode;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h1 id="-part-2-medium-questions-11--20">🟡 Part 2: Medium Questions (11 – 20)<a href="#-part-2-medium-questions-11--20" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h1>
+<blockquote>
+<p>Focus: Self-Joins, 3+ table joins, Anti-Joins (<code>IS NULL</code>), and <code>GROUP BY</code> aggregations over joins.</p></blockquote>
+<h3 id="q11-employee-manager-hierarchy-self-join">Q11. Employee-Manager Hierarchy (Self-Join)<a href="#q11-employee-manager-hierarchy-self-join" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Display every employee&rsquo;s full name alongside their direct manager&rsquo;s full name. If an employee reports to nobody (e.g., President), output <code>'No Manager'</code>.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>SELF JOIN</code> using <code>LEFT JOIN</code> on <code>employees.reportsTo = employees.employeeNumber</code> with <code>IFNULL()</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    CONCAT(e.firstName, <span style="color:#e6db74">&#39; &#39;</span>, e.lastName) <span style="color:#66d9ef">AS</span> employeeName,
+</span></span><span style="display:flex;"><span>    e.jobTitle,
+</span></span><span style="display:flex;"><span>    IFNULL(CONCAT(m.firstName, <span style="color:#e6db74">&#39; &#39;</span>, m.lastName), <span style="color:#e6db74">&#39;No Manager&#39;</span>) <span style="color:#66d9ef">AS</span> managerName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> employees e
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> employees m 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.reportsTo <span style="color:#f92672">=</span> m.employeeNumber;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q12-full-order-details-for-order-10100-4-table-join">Q12. Full Order Details for Order 10100 (4-Table Join)<a href="#q12-full-order-details-for-order-10100-4-table-join" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+For order number <code>10100</code>, list customer name, order date, product name, quantity ordered, and line total (<code>quantityOrdered * priceEach</code>).</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+4-table join: <code>customers</code> ➔ <code>orders</code> ➔ <code>orderdetails</code> ➔ <code>products</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName,
+</span></span><span style="display:flex;"><span>    o.orderDate,
+</span></span><span style="display:flex;"><span>    p.productName,
+</span></span><span style="display:flex;"><span>    od.quantityOrdered,
+</span></span><span style="display:flex;"><span>    od.priceEach,
+</span></span><span style="display:flex;"><span>    (od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach) <span style="color:#66d9ef">AS</span> lineTotal
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> orders o
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.customerNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orderdetails od 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.orderNumber <span style="color:#f92672">=</span> od.orderNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> products p 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> od.productCode <span style="color:#f92672">=</span> p.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> o.orderNumber <span style="color:#f92672">=</span> <span style="color:#ae81ff">10100</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q13-customers-who-never-placed-an-order-anti-join">Q13. Customers Who Never Placed an Order (Anti-Join)<a href="#q13-customers-who-never-placed-an-order-anti-join" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find all customers who have registered in the database but have never placed an order.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Anti-join pattern: <code>LEFT JOIN</code> with <code>WHERE ... IS NULL</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerNumber, 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName, 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.country
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> orders o 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> o.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> o.orderNumber <span style="color:#66d9ef">IS</span> <span style="color:#66d9ef">NULL</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q14-products-that-have-never-been-ordered">Q14. Products That Have Never Been Ordered<a href="#q14-products-that-have-never-been-ordered" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find all products that have never been purchased by any customer.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>LEFT JOIN</code> on <code>products</code> and <code>orderdetails</code> filtering for <code>NULL</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    p.productCode, 
+</span></span><span style="display:flex;"><span>    p.productName, 
+</span></span><span style="display:flex;"><span>    p.productLine
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> products p
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> orderdetails od 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> p.productCode <span style="color:#f92672">=</span> od.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> od.orderNumber <span style="color:#66d9ef">IS</span> <span style="color:#66d9ef">NULL</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q15-total-calculated-value-per-order">Q15. Total Calculated Value per Order<a href="#q15-total-calculated-value-per-order" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+For each order, display <code>orderNumber</code>, <code>orderDate</code>, <code>customerName</code>, and calculate the total order value. Sort by highest value.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Multi-table join with <code>SUM()</code> and <code>GROUP BY</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    o.orderNumber,
+</span></span><span style="display:flex;"><span>    o.orderDate,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SUM</span>(od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach) <span style="color:#66d9ef">AS</span> totalOrderValue
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> orders o
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.customerNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orderdetails od 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.orderNumber <span style="color:#f92672">=</span> od.orderNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> o.orderNumber, o.orderDate, <span style="color:#66d9ef">c</span>.customerName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> totalOrderValue <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q16-total-sales-quantity-per-product-line">Q16. Total Sales Quantity per Product Line<a href="#q16-total-sales-quantity-per-product-line" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find the total units sold (<code>SUM(quantityOrdered)</code>) for each product line, sorted from highest to lowest.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Join across <code>productlines</code> ➔ <code>products</code> ➔ <code>orderdetails</code> with grouping.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    pl.productLine,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SUM</span>(od.quantityOrdered) <span style="color:#66d9ef">AS</span> totalUnitsSold
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> productlines pl
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> products p 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> pl.productLine <span style="color:#f92672">=</span> p.productLine
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orderdetails od 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> p.productCode <span style="color:#f92672">=</span> od.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> pl.productLine
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> totalUnitsSold <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q17-sales-rep-customer-count-and-office-city">Q17. Sales Rep Customer Count and Office City<a href="#q17-sales-rep-customer-count-and-office-city" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+For each sales rep (<code>jobTitle = 'Sales Rep'</code>), list their full name, office city, and total count of customers assigned to them. Include sales reps with 0 customers.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> + <code>LEFT JOIN</code> + <code>COUNT(c.customerNumber)</code> + <code>GROUP BY</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    CONCAT(e.firstName, <span style="color:#e6db74">&#39; &#39;</span>, e.lastName) <span style="color:#66d9ef">AS</span> salesRep,
+</span></span><span style="display:flex;"><span>    o.city <span style="color:#66d9ef">AS</span> officeCity,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">COUNT</span>(<span style="color:#66d9ef">c</span>.customerNumber) <span style="color:#66d9ef">AS</span> totalCustomers
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> employees e
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> offices o 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.officeCode <span style="color:#f92672">=</span> o.officeCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.employeeNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.salesRepEmployeeNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> e.jobTitle <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;Sales Rep&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> e.employeeNumber, e.firstName, e.lastName, o.city
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> totalCustomers <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q18-check-for-offices-with-no-employees">Q18. Check for Offices with No Employees<a href="#q18-check-for-offices-with-no-employees" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Write a query to check if there are any offices in the system that currently do not have any employees assigned.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>LEFT JOIN</code> on <code>offices</code> and <code>employees</code> with <code>WHERE employeeNumber IS NULL</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    o.officeCode, 
+</span></span><span style="display:flex;"><span>    o.city, 
+</span></span><span style="display:flex;"><span>    o.country
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> offices o
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> employees e 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.officeCode <span style="color:#f92672">=</span> e.officeCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> e.employeeNumber <span style="color:#66d9ef">IS</span> <span style="color:#66d9ef">NULL</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q19-total-payments-collected-per-country--100k">Q19. Total Payments Collected per Country (&gt; $100k)<a href="#q19-total-payments-collected-per-country--100k" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Calculate total payments received from customers in each country. Only show countries with over $100,000 in total payments.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code>, <code>GROUP BY</code>, and <code>HAVING SUM() &gt; 100000</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.country,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">COUNT</span>(p.checkNumber) <span style="color:#66d9ef">AS</span> totalTransactions,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SUM</span>(p.amount) <span style="color:#66d9ef">AS</span> totalPaid
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> payments p 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> p.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> <span style="color:#66d9ef">c</span>.country
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">HAVING</span> <span style="color:#66d9ef">SUM</span>(p.amount) <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">100000</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> totalPaid <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q20-orders-shipped-later-than-required-date">Q20. Orders Shipped Later Than Required Date<a href="#q20-orders-shipped-later-than-required-date" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Retrieve <code>orderNumber</code>, <code>customerName</code>, <code>requiredDate</code>, <code>shippedDate</code>, and calculate how many days late the delivery was (<code>DATEDIFF</code>).</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>INNER JOIN</code> with date comparison logic.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    o.orderNumber,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName,
+</span></span><span style="display:flex;"><span>    o.requiredDate,
+</span></span><span style="display:flex;"><span>    o.shippedDate,
+</span></span><span style="display:flex;"><span>    DATEDIFF(o.shippedDate, o.requiredDate) <span style="color:#66d9ef">AS</span> daysLate
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> orders o
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.customerNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> o.shippedDate <span style="color:#f92672">&gt;</span> o.requiredDate;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h1 id="-part-3-hard-questions-21--30">🔴 Part 3: Hard Questions (21 – 30)<a href="#-part-3-hard-questions-21--30" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h1>
+<blockquote>
+<p>Focus: Two-tier Self-Joins, Cartesian traps, Window functions with Joins, Relational Division, and Year-over-Year calculations.</p></blockquote>
+<h3 id="q21-multi-level-management-chain-two-tier-self-join">Q21. Multi-Level Management Chain (Two-Tier Self-Join)<a href="#q21-multi-level-management-chain-two-tier-self-join" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Produce an organization hierarchy showing each employee&rsquo;s name, their direct manager&rsquo;s name, and their manager&rsquo;s manager (&ldquo;Grand Manager&rdquo;).</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Multiple <code>LEFT JOIN</code>s on the same <code>employees</code> table.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    CONCAT(e.firstName, <span style="color:#e6db74">&#39; &#39;</span>, e.lastName) <span style="color:#66d9ef">AS</span> employee,
+</span></span><span style="display:flex;"><span>    CONCAT(m.firstName, <span style="color:#e6db74">&#39; &#39;</span>, m.lastName) <span style="color:#66d9ef">AS</span> directManager,
+</span></span><span style="display:flex;"><span>    IFNULL(CONCAT(gm.firstName, <span style="color:#e6db74">&#39; &#39;</span>, gm.lastName), <span style="color:#e6db74">&#39;Top Level&#39;</span>) <span style="color:#66d9ef">AS</span> grandManager
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> employees e
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> employees m 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.reportsTo <span style="color:#f92672">=</span> m.employeeNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> employees gm 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> m.reportsTo <span style="color:#f92672">=</span> gm.employeeNumber;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q22-total-profit-generated-per-office-6-table-join">Q22. Total Profit Generated per Office (6-Table Join)<a href="#q22-total-profit-generated-per-office-6-table-join" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Calculate total gross profit (<code>(priceEach - buyPrice) * quantityOrdered</code>) generated by sales reps belonging to each office. Exclude cancelled orders.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Full schema traversal: <code>offices</code> ➔ <code>employees</code> ➔ <code>customers</code> ➔ <code>orders</code> ➔ <code>orderdetails</code> ➔ <code>products</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    o.officeCode,
+</span></span><span style="display:flex;"><span>    o.city,
+</span></span><span style="display:flex;"><span>    o.country,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SUM</span>((od.priceEach <span style="color:#f92672">-</span> p.buyPrice) <span style="color:#f92672">*</span> od.quantityOrdered) <span style="color:#66d9ef">AS</span> totalProfit
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> offices o
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> employees e 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.officeCode <span style="color:#f92672">=</span> e.officeCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.employeeNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.salesRepEmployeeNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orders ord 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> ord.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orderdetails od 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> ord.orderNumber <span style="color:#f92672">=</span> od.orderNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> products p 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> od.productCode <span style="color:#f92672">=</span> p.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> ord.status <span style="color:#f92672">!=</span> <span style="color:#e6db74">&#39;Cancelled&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> o.officeCode, o.city, o.country
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> totalProfit <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q23-diverse-buyers-bought-from--4-product-lines">Q23. Diverse Buyers (Bought from ≥ 4 Product Lines)<a href="#q23-diverse-buyers-bought-from--4-product-lines" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find customers who have purchased products belonging to 4 or more distinct product lines.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+4-table join with <code>COUNT(DISTINCT p.productLine)</code> in <code>HAVING</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerNumber,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">COUNT</span>(<span style="color:#66d9ef">DISTINCT</span> p.productLine) <span style="color:#66d9ef">AS</span> distinctProductLinesBought
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orders o 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> o.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orderdetails od 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> o.orderNumber <span style="color:#f92672">=</span> od.orderNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> products p 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> od.productCode <span style="color:#f92672">=</span> p.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> <span style="color:#66d9ef">c</span>.customerNumber, <span style="color:#66d9ef">c</span>.customerName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">HAVING</span> <span style="color:#66d9ef">COUNT</span>(<span style="color:#66d9ef">DISTINCT</span> p.productLine) <span style="color:#f92672">&gt;=</span> <span style="color:#ae81ff">4</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> distinctProductLinesBought <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q24-frequently-bought-together-product-cross-sell-self-join">Q24. Frequently Bought Together (Product Cross-Sell Self-Join)<a href="#q24-frequently-bought-together-product-cross-sell-self-join" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find pairs of products that were bought together within the same order. Display both product names and the frequency of co-occurrence (top 10).</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>SELF JOIN</code> on <code>orderdetails</code> with inequality filter <code>&lt;</code> to eliminate reverse duplicates <code>(A, B) vs (B, A)</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    p1.productName <span style="color:#66d9ef">AS</span> product1,
+</span></span><span style="display:flex;"><span>    p2.productName <span style="color:#66d9ef">AS</span> product2,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">COUNT</span>(<span style="color:#f92672">*</span>) <span style="color:#66d9ef">AS</span> timesOrderedTogether
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> orderdetails od1
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orderdetails od2 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> od1.orderNumber <span style="color:#f92672">=</span> od2.orderNumber 
+</span></span><span style="display:flex;"><span>   <span style="color:#66d9ef">AND</span> od1.productCode <span style="color:#f92672">&lt;</span> od2.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> products p1 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> od1.productCode <span style="color:#f92672">=</span> p1.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> products p2 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> od2.productCode <span style="color:#f92672">=</span> p2.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> p1.productName, p2.productName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> timesOrderedTogether <span style="color:#66d9ef">DESC</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LIMIT</span> <span style="color:#ae81ff">10</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q25-employees-working-in-a-different-office-than-manager">Q25. Employees Working in a Different Office Than Manager<a href="#q25-employees-working-in-a-different-office-than-manager" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find all employees whose assigned office is in a different city than their manager&rsquo;s office.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Multi-table <code>SELF JOIN</code> joining <code>employees</code> to <code>offices</code> twice.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    CONCAT(e.firstName, <span style="color:#e6db74">&#39; &#39;</span>, e.lastName) <span style="color:#66d9ef">AS</span> employeeName,
+</span></span><span style="display:flex;"><span>    oe.city <span style="color:#66d9ef">AS</span> employeeOfficeCity,
+</span></span><span style="display:flex;"><span>    CONCAT(m.firstName, <span style="color:#e6db74">&#39; &#39;</span>, m.lastName) <span style="color:#66d9ef">AS</span> managerName,
+</span></span><span style="display:flex;"><span>    om.city <span style="color:#66d9ef">AS</span> managerOfficeCity
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> employees e
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> employees m 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.reportsTo <span style="color:#f92672">=</span> m.employeeNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> offices oe 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> e.officeCode <span style="color:#f92672">=</span> oe.officeCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> offices om 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> m.officeCode <span style="color:#f92672">=</span> om.officeCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> e.officeCode <span style="color:#f92672">&lt;&gt;</span> m.officeCode;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q26-avoid-cartesian-product-invoiced-vs-paid-balance">Q26. Avoid Cartesian Product: Invoiced vs Paid Balance<a href="#q26-avoid-cartesian-product-invoiced-vs-paid-balance" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Compare total invoiced order amount against total payments made for each customer.
+<em>(Caution: Joining <code>orders</code> and <code>payments</code> directly to <code>customers</code> triggers an M×N Cartesian product and invalid sums).</em></p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Pre-aggregating in derived tables before executing the <code>LEFT JOIN</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerNumber,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName,
+</span></span><span style="display:flex;"><span>    IFNULL(ord.totalOrderValue, <span style="color:#ae81ff">0</span>) <span style="color:#66d9ef">AS</span> totalOrders,
+</span></span><span style="display:flex;"><span>    IFNULL(pay.totalPaid, <span style="color:#ae81ff">0</span>) <span style="color:#66d9ef">AS</span> totalPayments,
+</span></span><span style="display:flex;"><span>    (IFNULL(ord.totalOrderValue, <span style="color:#ae81ff">0</span>) <span style="color:#f92672">-</span> IFNULL(pay.totalPaid, <span style="color:#ae81ff">0</span>)) <span style="color:#66d9ef">AS</span> outstandingBalance
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> (
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SELECT</span> o.customerNumber, <span style="color:#66d9ef">SUM</span>(od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach) <span style="color:#66d9ef">AS</span> totalOrderValue
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">FROM</span> orders o
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">JOIN</span> orderdetails od <span style="color:#66d9ef">ON</span> o.orderNumber <span style="color:#f92672">=</span> od.orderNumber
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">WHERE</span> o.status <span style="color:#f92672">!=</span> <span style="color:#e6db74">&#39;Cancelled&#39;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> o.customerNumber
+</span></span><span style="display:flex;"><span>) ord <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> ord.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">LEFT</span> <span style="color:#66d9ef">JOIN</span> (
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SELECT</span> customerNumber, <span style="color:#66d9ef">SUM</span>(amount) <span style="color:#66d9ef">AS</span> totalPaid
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">FROM</span> payments
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> customerNumber
+</span></span><span style="display:flex;"><span>) pay <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> pay.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> (IFNULL(ord.totalOrderValue, <span style="color:#ae81ff">0</span>) <span style="color:#f92672">-</span> IFNULL(pay.totalPaid, <span style="color:#ae81ff">0</span>)) <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> outstandingBalance <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q27-top-selling-product-in-each-territory-window-function--joins">Q27. Top Selling Product in Each Territory (Window Function + Joins)<a href="#q27-top-selling-product-in-each-territory-window-function--joins" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+For each office territory (<code>'NA'</code>, <code>'EMEA'</code>, <code>'APAC'</code>), find the #1 best-selling product by total units sold.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+CTE + Joins + <code>DENSE_RANK() OVER (PARTITION BY ... ORDER BY ...)</code>.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">WITH</span> TerritoryProductSales <span style="color:#66d9ef">AS</span> (
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>        o.territory,
+</span></span><span style="display:flex;"><span>        p.productName,
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">SUM</span>(od.quantityOrdered) <span style="color:#66d9ef">AS</span> totalUnitsSold,
+</span></span><span style="display:flex;"><span>        DENSE_RANK() OVER (
+</span></span><span style="display:flex;"><span>            PARTITION <span style="color:#66d9ef">BY</span> o.territory 
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> <span style="color:#66d9ef">SUM</span>(od.quantityOrdered) <span style="color:#66d9ef">DESC</span>
+</span></span><span style="display:flex;"><span>        ) <span style="color:#66d9ef">AS</span> salesRank
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">FROM</span> offices o
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">JOIN</span> employees e <span style="color:#66d9ef">ON</span> o.officeCode <span style="color:#f92672">=</span> e.officeCode
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">JOIN</span> customers <span style="color:#66d9ef">c</span> <span style="color:#66d9ef">ON</span> e.employeeNumber <span style="color:#f92672">=</span> <span style="color:#66d9ef">c</span>.salesRepEmployeeNumber
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">JOIN</span> orders ord <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> ord.customerNumber
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">JOIN</span> orderdetails od <span style="color:#66d9ef">ON</span> ord.orderNumber <span style="color:#f92672">=</span> od.orderNumber
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">JOIN</span> products p <span style="color:#66d9ef">ON</span> od.productCode <span style="color:#f92672">=</span> p.productCode
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> o.territory, p.productName
+</span></span><span style="display:flex;"><span>)
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> territory, productName, totalUnitsSold
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> TerritoryProductSales
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> salesRank <span style="color:#f92672">=</span> <span style="color:#ae81ff">1</span>;
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q28-relational-division-bought-all-products-in-a-category">Q28. Relational Division: Bought All Products in a Category<a href="#q28-relational-division-bought-all-products-in-a-category" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find any customer who has purchased <strong>every single product</strong> that has <code>productScale = '1:10'</code> and <code>productLine = 'Motorcycles'</code>.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Relational division: <code>JOIN</code> + <code>GROUP BY</code> matching count of distinct items to an exact subquery count.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerNumber,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">JOIN</span> orders o <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> o.customerNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">JOIN</span> orderdetails od <span style="color:#66d9ef">ON</span> o.orderNumber <span style="color:#f92672">=</span> od.orderNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">JOIN</span> products p <span style="color:#66d9ef">ON</span> od.productCode <span style="color:#f92672">=</span> p.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> p.productScale <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;1:10&#39;</span> 
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">AND</span> p.productLine <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;Motorcycles&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> <span style="color:#66d9ef">c</span>.customerNumber, <span style="color:#66d9ef">c</span>.customerName
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">HAVING</span> <span style="color:#66d9ef">COUNT</span>(<span style="color:#66d9ef">DISTINCT</span> p.productCode) <span style="color:#f92672">=</span> (
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">SELECT</span> <span style="color:#66d9ef">COUNT</span>(<span style="color:#f92672">*</span>) 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">FROM</span> products 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">WHERE</span> productScale <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;1:10&#39;</span> 
+</span></span><span style="display:flex;"><span>      <span style="color:#66d9ef">AND</span> productLine <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;Motorcycles&#39;</span>
+</span></span><span style="display:flex;"><span>);
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q29-customers-with-conflicting-order-statuses">Q29. Customers with Conflicting Order Statuses<a href="#q29-customers-with-conflicting-order-statuses" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Find customers who have at least one <code>'Cancelled'</code> order AND at least one <code>'Resolved'</code> or <code>'Disputed'</code> order.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+<code>SELF JOIN</code> on <code>orders</code> filtering on mutually exclusive status conditions.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> <span style="color:#66d9ef">DISTINCT</span> 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerNumber,
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">c</span>.customerName,
+</span></span><span style="display:flex;"><span>    o1.orderNumber <span style="color:#66d9ef">AS</span> cancelledOrderNumber,
+</span></span><span style="display:flex;"><span>    o2.orderNumber <span style="color:#66d9ef">AS</span> otherOrderNumber,
+</span></span><span style="display:flex;"><span>    o2.status <span style="color:#66d9ef">AS</span> otherStatus
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> customers <span style="color:#66d9ef">c</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orders o1 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> o1.customerNumber <span style="color:#66d9ef">AND</span> o1.status <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;Cancelled&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">INNER</span> <span style="color:#66d9ef">JOIN</span> orders o2 
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">ON</span> <span style="color:#66d9ef">c</span>.customerNumber <span style="color:#f92672">=</span> o2.customerNumber <span style="color:#66d9ef">AND</span> o2.status <span style="color:#66d9ef">IN</span> (<span style="color:#e6db74">&#39;Resolved&#39;</span>, <span style="color:#e6db74">&#39;Disputed&#39;</span>);
+</span></span></code></pre></div></blockquote>
+<hr>
+<h3 id="q30-year-over-year-sales-growth-by-product-vendor">Q30. Year-Over-Year Sales Growth by Product Vendor<a href="#q30-year-over-year-sales-growth-by-product-vendor" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<blockquote>
+<p>[!question] Problem Statement
+Compare total sales revenue generated by each <code>productVendor</code> between <strong>2003</strong> and <strong>2004</strong>, along with the YoY growth percentage.</p></blockquote>
+<blockquote>
+<p>[!tip] Concepts Tested
+Multi-table join with conditional aggregation (<code>CASE WHEN</code>) over date functions.</p></blockquote>
+<blockquote>
+<p>[!success]- Reveal SQL Solution</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">SELECT</span> 
+</span></span><span style="display:flex;"><span>    p.productVendor,
+</span></span><span style="display:flex;"><span>    ROUND(<span style="color:#66d9ef">SUM</span>(<span style="color:#66d9ef">CASE</span> <span style="color:#66d9ef">WHEN</span> <span style="color:#66d9ef">YEAR</span>(o.orderDate) <span style="color:#f92672">=</span> <span style="color:#ae81ff">2003</span> <span style="color:#66d9ef">THEN</span> od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach <span style="color:#66d9ef">ELSE</span> <span style="color:#ae81ff">0</span> <span style="color:#66d9ef">END</span>), <span style="color:#ae81ff">2</span>) <span style="color:#66d9ef">AS</span> sales2003,
+</span></span><span style="display:flex;"><span>    ROUND(<span style="color:#66d9ef">SUM</span>(<span style="color:#66d9ef">CASE</span> <span style="color:#66d9ef">WHEN</span> <span style="color:#66d9ef">YEAR</span>(o.orderDate) <span style="color:#f92672">=</span> <span style="color:#ae81ff">2004</span> <span style="color:#66d9ef">THEN</span> od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach <span style="color:#66d9ef">ELSE</span> <span style="color:#ae81ff">0</span> <span style="color:#66d9ef">END</span>), <span style="color:#ae81ff">2</span>) <span style="color:#66d9ef">AS</span> sales2004,
+</span></span><span style="display:flex;"><span>    ROUND(
+</span></span><span style="display:flex;"><span>        (
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">SUM</span>(<span style="color:#66d9ef">CASE</span> <span style="color:#66d9ef">WHEN</span> <span style="color:#66d9ef">YEAR</span>(o.orderDate) <span style="color:#f92672">=</span> <span style="color:#ae81ff">2004</span> <span style="color:#66d9ef">THEN</span> od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach <span style="color:#66d9ef">ELSE</span> <span style="color:#ae81ff">0</span> <span style="color:#66d9ef">END</span>) <span style="color:#f92672">-</span>
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">SUM</span>(<span style="color:#66d9ef">CASE</span> <span style="color:#66d9ef">WHEN</span> <span style="color:#66d9ef">YEAR</span>(o.orderDate) <span style="color:#f92672">=</span> <span style="color:#ae81ff">2003</span> <span style="color:#66d9ef">THEN</span> od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach <span style="color:#66d9ef">ELSE</span> <span style="color:#ae81ff">0</span> <span style="color:#66d9ef">END</span>)
+</span></span><span style="display:flex;"><span>        ) <span style="color:#f92672">/</span> 
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">NULLIF</span>(<span style="color:#66d9ef">SUM</span>(<span style="color:#66d9ef">CASE</span> <span style="color:#66d9ef">WHEN</span> <span style="color:#66d9ef">YEAR</span>(o.orderDate) <span style="color:#f92672">=</span> <span style="color:#ae81ff">2003</span> <span style="color:#66d9ef">THEN</span> od.quantityOrdered <span style="color:#f92672">*</span> od.priceEach <span style="color:#66d9ef">ELSE</span> <span style="color:#ae81ff">0</span> <span style="color:#66d9ef">END</span>), <span style="color:#ae81ff">0</span>) <span style="color:#f92672">*</span> <span style="color:#ae81ff">100</span>,
+</span></span><span style="display:flex;"><span>        <span style="color:#ae81ff">2</span>
+</span></span><span style="display:flex;"><span>    ) <span style="color:#66d9ef">AS</span> growthPercentage
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">FROM</span> products p
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">JOIN</span> orderdetails od <span style="color:#66d9ef">ON</span> p.productCode <span style="color:#f92672">=</span> od.productCode
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">JOIN</span> orders o <span style="color:#66d9ef">ON</span> od.orderNumber <span style="color:#f92672">=</span> o.orderNumber
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> o.status <span style="color:#f92672">!=</span> <span style="color:#e6db74">&#39;Cancelled&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">GROUP</span> <span style="color:#66d9ef">BY</span> p.productVendor
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">HAVING</span> sales2003 <span style="color:#f92672">&gt;</span> <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">ORDER</span> <span style="color:#66d9ef">BY</span> growthPercentage <span style="color:#66d9ef">DESC</span>;
+</span></span></code></pre></div></blockquote>
+
+      </div></div>
+
+  
+    
+<div class="pagination">
+    <div class="pagination__title">
+        <span class="pagination__title-h">Read other posts</span>
+        <hr />
+    </div>
+    <div class="pagination__buttons">
+        
+        <span class="button previous">
+            <a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/">
+                <span class="button__icon">←</span>
+                <span class="button__text">my-projects</span>
+            </a>
+        </span>
+        
+        
+        <span class="button next">
+            <a href="https://its-rawat.github.io/bigbits.github.io/posts/spring-random-concepts/">
+                <span class="button__text">Need of DTOs when working with APIs</span>
+                <span class="button__icon">→</span>
+            </a>
+        </span>
+        
+    </div>
+</div>
+
+  
+
+  
+    
+
+  
+</article>
+
+  </div>
+
+  
+    <footer class="footer">
+  <div class="footer__inner">
+    
+      <div class="copyright">
+        <span>© 2026 Powered by <a href="https://gohugo.io">Hugo</a></span>
+    
+      <span>:: <a href="https://github.com/Its-Rawat" target="_blank">Theme</a> made by <a href="https://github.com/Its-Rawat" target="_blank">Its_Rawat</a></span>
+      </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<script type="text/javascript" src="/bigbits.github.io/bundle.min.js"></script>
+
+
+
+  
+
+  <script type="text/javascript" src="/bigbits.github.io/js/banner.min.js"></script>
+
+
+
+
+
+
+  
+</div>
+
+</body>
+</html>
