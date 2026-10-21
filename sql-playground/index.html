@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SQL Practice Playground • Employees Dataset</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐬</text></svg>">
+</head>
+<body class="dark-theme">
+
+  <!-- App Header -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="logo-badge">
+        <span class="logo-icon">🐬</span>
+        <span class="logo-text">SQL Playground</span>
+      </div>
+      <div class="dataset-selector-box">
+        <label for="datasetSelect">Database:</label>
+        <select id="datasetSelect">
+          <option value="employees.db" selected>Employees Database (Default)</option>
+          <option value="classicmodels.db">ClassicModels Database</option>
+        </select>
+      </div>
+      <div class="safety-badge" title="Safety enforcement active: Destructive queries are blocked">
+        <span class="lock-icon">🔒</span>
+        <span>SELECT Queries Only</span>
+      </div>
+    </div>
+
+    <div class="header-right">
+      <div id="engineStatus" class="engine-badge loading">
+        <span class="pulse-dot"></span>
+        <span id="engineStatusText">Loading SQLite WebAssembly Engine...</span>
+      </div>
+      <a href="https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/" class="nav-btn" target="_blank" title="View 100 Interview Questions Blog Post">
+        📖 Blog Guide
+      </a>
+      <a href="https://its-rawat.github.io/bigbits.github.io/" class="nav-btn home-btn">
+        🏠 Home
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <div class="main-layout">
+    
+    <!-- Left Sidebar: Schema & Questions -->
+    <aside class="sidebar">
+      <div class="sidebar-tabs">
+        <button id="tabSchema" class="tab-btn active">📊 Schema Explorer</button>
+        <button id="tabQuestions" class="tab-btn">🎯 100 Questions</button>
+        <button id="tabHistory" class="tab-btn">📜 History</button>
+      </div>
+
+      <!-- Tab 1: Schema View -->
+      <div id="paneSchema" class="tab-pane active">
+        <div class="sidebar-search-box">
+          <input type="text" id="schemaSearch" placeholder="Filter tables & columns...">
+        </div>
+        <div id="tablesContainer" class="tables-list">
+          <div class="loading-spinner">Loading database schema...</div>
+        </div>
+      </div>
+
+      <!-- Tab 2: 100 Questions View -->
+      <div id="paneQuestions" class="tab-pane">
+        <div class="questions-filter-bar">
+          <select id="categorySelect">
+            <option value="ALL">All Categories (100 Questions)</option>
+            <option value="Part 1">Part 1: Basic SELECT & Filtering (1-15)</option>
+            <option value="Part 2">Part 2: String & Date Functions (16-30)</option>
+            <option value="Part 3">Part 3: Aggregations & GROUP BY (31-45)</option>
+            <option value="Part 4">Part 4: Relational Joins Mastery (46-60)</option>
+            <option value="Part 5">Part 5: Subqueries & CTEs (61-75)</option>
+            <option value="Part 6">Part 6: Window Functions (76-90)</option>
+            <option value="Part 7">Part 7: Advanced Business Logic (91-100)</option>
+          </select>
+          <input type="text" id="questionSearch" placeholder="Search questions...">
+        </div>
+        <div id="questionsContainer" class="questions-list">
+          <!-- Populated by JavaScript -->
+        </div>
+      </div>
+
+      <!-- Tab 3: History View -->
+      <div id="paneHistory" class="tab-pane">
+        <div class="history-actions">
+          <span>Executed Queries (This Session)</span>
+          <button id="clearHistoryBtn" class="link-btn">Clear</button>
+        </div>
+        <div id="historyContainer" class="history-list">
+          <div class="empty-hint">No queries executed yet.</div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Workspace: Editor & Results -->
+    <main class="workspace">
+      
+      <!-- Editor Top Toolbar -->
+      <div class="editor-toolbar">
+        <div class="toolbar-left">
+          <button id="runQueryBtn" class="btn btn-primary" title="Execute Query (Ctrl + Enter)">
+            <span class="btn-icon">▶</span> Run Query
+            <span class="shortcut-pill">Ctrl+Enter</span>
+          </button>
+          <button id="clearEditorBtn" class="btn btn-secondary" title="Clear SQL Editor">
+            🧹 Clear
+          </button>
+          <button id="formatSqlBtn" class="btn btn-secondary" title="Quick Format SQL">
+            ✨ Format
+          </button>
+          <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle">
+              ⚡ Snippets ▾
+            </button>
+            <div class="dropdown-menu" id="snippetsMenu">
+              <a href="#" data-snippet="SELECT * FROM employees LIMIT 10;">SELECT * FROM employees</a>
+              <a href="#" data-snippet="SELECT d.dept_name, COUNT(*) AS total\nFROM dept_emp de\nJOIN departments d ON de.dept_no = d.dept_no\nWHERE de.to_date = '9999-01-01'\nGROUP BY d.dept_name;">Employees per Department</a>
+              <a href="#" data-snippet="SELECT e.emp_no, e.first_name, e.last_name, s.salary, t.title\nFROM employees e\nJOIN salaries s ON e.emp_no = s.emp_no\nJOIN titles t ON e.emp_no = t.emp_no\nWHERE s.to_date = '9999-01-01' AND t.to_date = '9999-01-01'\nORDER BY s.salary DESC\nLIMIT 15;">Top 15 Highest Earners</a>
+              <a href="#" data-snippet="SELECT de.dept_no, s.emp_no, s.salary,\n       DENSE_RANK() OVER (PARTITION BY de.dept_no ORDER BY s.salary DESC) AS dept_rank\nFROM dept_emp de\nJOIN salaries s ON de.emp_no = s.emp_no\nWHERE de.to_date = '9999-01-01' AND s.to_date = '9999-01-01'\nLIMIT 25;">Department Salary Ranking (Window Func)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="toolbar-right">
+          <button id="copySqlBtn" class="btn btn-secondary" title="Copy SQL to Clipboard">
+            📋 Copy SQL
+          </button>
+          <button id="exportCsvBtn" class="btn btn-secondary" title="Download Results as CSV" disabled>
+            📥 Export CSV
+          </button>
+        </div>
+      </div>
+
+      <!-- SQL Editor Area -->
+      <div class="editor-container">
+        <textarea id="sqlInput" spellcheck="false" placeholder="Write your SELECT query here... (e.g. SELECT * FROM employees LIMIT 10;)">SELECT * FROM employees LIMIT 10;</textarea>
+      </div>
+
+      <!-- Safety Alert Box (Shown if user tries non-SELECT queries) -->
+      <div id="safetyWarning" class="safety-warning-banner" style="display:none;">
+        <span class="warning-icon">🔒</span>
+        <div class="warning-text">
+          <strong>Read-Only Safety Guard:</strong> To preserve the database integrity for everyone practicing on GitHub Pages, only <code>SELECT</code>, <code>WITH</code>, <code>EXPLAIN</code>, and <code>DESCRIBE</code> queries are permitted.
+        </div>
+      </div>
+
+      <!-- Results Stats Bar -->
+      <div class="results-header">
+        <div class="results-title">Query Results</div>
+        <div class="results-meta">
+          <span id="resStatusBadge" class="meta-pill status-ready">Ready</span>
+          <span id="resRowsBadge" class="meta-pill" style="display:none;">0 rows</span>
+          <span id="resTimeBadge" class="meta-pill" style="display:none;">0 ms</span>
+        </div>
+      </div>
+
+      <!-- Results Grid Container -->
+      <div class="results-container" id="resultsContainer">
+        <div class="empty-results-placeholder">
+          <div class="empty-icon">🐬</div>
+          <div class="empty-title">Database is Ready</div>
+          <p>Press <strong>Run Query (Ctrl + Enter)</strong> or pick one of the 100 questions from the sidebar.</p>
+        </div>
+      </div>
+
+      <!-- Results Pagination Bar -->
+      <div class="pagination-bar" id="paginationBar" style="display:none;">
+        <div class="pagination-info" id="paginationInfo">Showing 1 - 25 of 100 rows</div>
+        <div class="pagination-controls">
+          <button id="prevPageBtn" class="page-nav-btn" disabled>&larr; Previous</button>
+          <span id="currentPageIndicator" class="page-num">Page 1</span>
+          <button id="nextPageBtn" class="page-nav-btn">Next &rarr;</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- sql.js WebAssembly Library (Local bundle for 100% offline & corporate laptop compatibility) -->
+  <script src="sql-wasm.js"></script>
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>

@@ -7,8 +7,7 @@
   <meta http-equiv="content-type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="100 MySQL Practice Questions &amp; Answers A comprehensive, production-grade collection of 100 real-world SQL interview questions and battle-tested solutions built directly on the official MySQL employees relational database.
-[!info] Quick Navigation
-Part 1: Basic SELECT, Filtering &amp; Sorting (Q1 – Q15) Part 2: String &amp; Date Functions (Q16 – Q30) Part 3: Aggregations, GROUP BY &amp; HAVING (Q31 – Q45) Part 4: Relational Joins Mastery (Q46 – Q60) Part 5: Subqueries, CTEs &amp; Set Operations (Q61 – Q75) Part 6: Window Functions &amp; Analytical SQL (Q76 – Q90) Part 7: Advanced Business Logic &amp; Edge Cases (Q91 – Q100) 🛠️ Schema Relationship Cheat Sheet employees (emp_no) │ ├──&lt; dept_emp (emp_no, dept_no) &gt;── departments (dept_no) │ ├──&lt; dept_manager (emp_no, dept_no) &gt;── departments (dept_no) │ ├──&lt; salaries (emp_no, salary, from_date, to_date) │ └──&lt; titles (emp_no, title, from_date, to_date) [!tip] Active Records Rule in Employees Dataset Active department assignments, titles, and salaries are marked by to_date = &#39;9999-01-01&#39;.
+[!tip] 🚀 Practice Online in Your Browser (No Setup / Installation Required) Practicing on a work/restricted laptop without MySQL installed? You can run and practice all these queries live with the preloaded dataset right in your browser: 👉 Open the Web SQL Playground (Runs 100% in-browser, preloaded with Employees &amp; ClassicModels data).
 " />
 <meta name="keywords" content="" />
 
@@ -47,8 +46,7 @@ Part 1: Basic SELECT, Filtering &amp; Sorting (Q1 – Q15) Part 2: String &amp; 
 <meta property="og:type" content="article" />
 <meta property="og:title" content="100 Must-Know MySQL Interview Questions &amp; Solutions (Employees Dataset)">
 <meta property="og:description" content="100 MySQL Practice Questions &amp; Answers A comprehensive, production-grade collection of 100 real-world SQL interview questions and battle-tested solutions built directly on the official MySQL employees relational database.
-[!info] Quick Navigation
-Part 1: Basic SELECT, Filtering &amp; Sorting (Q1 – Q15) Part 2: String &amp; Date Functions (Q16 – Q30) Part 3: Aggregations, GROUP BY &amp; HAVING (Q31 – Q45) Part 4: Relational Joins Mastery (Q46 – Q60) Part 5: Subqueries, CTEs &amp; Set Operations (Q61 – Q75) Part 6: Window Functions &amp; Analytical SQL (Q76 – Q90) Part 7: Advanced Business Logic &amp; Edge Cases (Q91 – Q100) 🛠️ Schema Relationship Cheat Sheet employees (emp_no) │ ├──&lt; dept_emp (emp_no, dept_no) &gt;── departments (dept_no) │ ├──&lt; dept_manager (emp_no, dept_no) &gt;── departments (dept_no) │ ├──&lt; salaries (emp_no, salary, from_date, to_date) │ └──&lt; titles (emp_no, title, from_date, to_date) [!tip] Active Records Rule in Employees Dataset Active department assignments, titles, and salaries are marked by to_date = &#39;9999-01-01&#39;.
+[!tip] 🚀 Practice Online in Your Browser (No Setup / Installation Required) Practicing on a work/restricted laptop without MySQL installed? You can run and practice all these queries live with the preloaded dataset right in your browser: 👉 Open the Web SQL Playground (Runs 100% in-browser, preloaded with Employees &amp; ClassicModels data).
 " />
 <meta property="og:url" content="https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/" />
 <meta property="og:site_name" content="" />
@@ -122,6 +120,10 @@ Part 1: Basic SELECT, Filtering &amp; Sorting (Q1 – Q15) Part 2: String &amp; 
         
       
         
+          <li><a href="https://its-rawat.github.io/bigbits.github.io/sql-playground/">SQL Playground</a></li>
+        
+      
+        
           <li><a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/">Topics</a></li>
         
       
@@ -148,9 +150,24 @@ Part 1: Basic SELECT, Filtering &amp; Sorting (Q1 – Q15) Part 2: String &amp; 
         
       
         
-          <li><a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/" >Topics</a></li>
+          <li><a href="https://its-rawat.github.io/bigbits.github.io/sql-playground/" >SQL Playground</a></li>
         
       
+      
+        <li>
+          <ul class="menu">
+            <li class="menu__trigger">Show more&nbsp;▾</li>
+            <li>
+              <ul class="menu__dropdown">
+                
+                  
+                    <li><a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/" >Topics</a></li>
+                  
+                
+              </ul>
+            </li>
+          </ul>
+        </li>
       
     
   </ul>
@@ -168,7 +185,7 @@ Part 1: Basic SELECT, Filtering &amp; Sorting (Q1 – Q15) Part 2: String &amp; 
   </h1>
   <div class="post-meta">
     
-<span class="post-reading-time">41 min read (8614 words)</span></div>
+<span class="post-reading-time">41 min read (8666 words)</span></div>
 
   
     <span class="post-tags">
@@ -358,6 +375,11 @@ Part 1: Basic SELECT, Filtering &amp; Sorting (Q1 – Q15) Part 2: String &amp; 
   <div class="post-content"><div>
         <h1 id="100-mysql-practice-questions--answers">100 MySQL Practice Questions &amp; Answers<a href="#100-mysql-practice-questions--answers" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h1>
 <p>A comprehensive, production-grade collection of <strong>100 real-world SQL interview questions and battle-tested solutions</strong> built directly on the official MySQL <code>employees</code> relational database.</p>
+<blockquote>
+<p>[!tip] 🚀 Practice Online in Your Browser (No Setup / Installation Required)
+Practicing on a work/restricted laptop without MySQL installed?
+You can run and practice all these queries live with the preloaded dataset right in your browser:
+👉 <strong><a href="https://its-rawat.github.io/bigbits.github.io/sql-playground/">Open the Web SQL Playground</a></strong> <em>(Runs 100% in-browser, preloaded with Employees &amp; ClassicModels data)</em>.</p></blockquote>
 <blockquote>
 <p>[!info] Quick Navigation</p>
 <ul>

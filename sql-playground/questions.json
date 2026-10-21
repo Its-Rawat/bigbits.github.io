@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "title": "Employees Hired After 1990",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Select all columns for the first 10 employees hired after January 1, 1990, ordered by hire date ascending.",
+    "concepts": "`WHERE`, Date Comparison, `ORDER BY`, `LIMIT`",
+    "sql": "SELECT * \nFROM employees \nWHERE hire_date > '1990-01-01' \nORDER BY hire_date ASC \nLIMIT 10;",
+    "explanation": "Filters rows using `WHERE hire_date > '1990-01-01'`, sorts the dataset chronologically with `ORDER BY hire_date ASC`, and limits the output to the first 10 records."
+  },
+  {
+    "id": 2,
+    "title": "All Distinct Historical Job Titles",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Retrieve all unique job titles ever held by employees across the entire organization.",
+    "concepts": "`SELECT DISTINCT`, Column Projection",
+    "sql": "SELECT DISTINCT title \nFROM titles \nORDER BY title ASC;",
+    "explanation": "Uses `DISTINCT` to eliminate duplicate title entries across historical employment records, returning each distinct job position."
+  },
+  {
+    "id": 3,
+    "title": "Pattern Matching on First and Last Names",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Find all employees whose first name starts with 'B' and whose last name ends with 's'.",
+    "concepts": "`LIKE` Wildcard Matching (`%`), Logical `AND`",
+    "sql": "SELECT emp_no, first_name, last_name, gender, hire_date \nFROM employees \nWHERE first_name LIKE 'B%' \n  AND last_name LIKE '%s';",
+    "explanation": "`'B%'` matches any string beginning with uppercase 'B', while `'%s'` matches any string ending in 's'."
+  },
+  {
+    "id": 4,
+    "title": "Female Employees Hired in Late 80s",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "List all female employees (`gender = 'F'`) hired between January 1, 1985 and December 31, 1989.",
+    "concepts": "`BETWEEN ... AND ...`, Equality Filter",
+    "sql": "SELECT emp_no, first_name, last_name, gender, hire_date \nFROM employees \nWHERE gender = 'F' \n  AND hire_date BETWEEN '1985-01-01' AND '1989-12-31' \nORDER BY hire_date ASC;",
+    "explanation": "`BETWEEN` is inclusive on both boundaries (`1985-01-01` and `1989-12-31`)."
+  },
+  {
+    "id": 5,
+    "title": "Substring Search in First Names",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Find all employees whose `first_name` contains the substring 'ar' anywhere within the name.",
+    "concepts": "`LIKE '%ar%'` (Case-Insensitive in default collation)",
+    "sql": "SELECT emp_no, first_name, last_name \nFROM employees \nWHERE first_name LIKE '%ar%' \nORDER BY first_name ASC;",
+    "explanation": "The surrounding `%` wildcards allow any characters before and after 'ar'."
+  },
+  {
+    "id": 6,
+    "title": "Top 5 Highest Salaries Ever Recorded",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Retrieve the top 5 highest distinct salary values recorded in company history.",
+    "concepts": "`DISTINCT`, `ORDER BY DESC`, `LIMIT`",
+    "sql": "SELECT DISTINCT salary \nFROM salaries \nORDER BY salary DESC \nLIMIT 5;",
+    "explanation": "Orders the `salaries` table in descending order and returns the 5 highest historical compensation levels."
+  },
+  {
+    "id": 7,
+    "title": "Long Department Names",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Find all departments that have a `dept_name` longer than 15 characters.",
+    "concepts": "`CHAR_LENGTH()` vs `LENGTH()`",
+    "sql": "SELECT dept_no, dept_name, CHAR_LENGTH(dept_name) AS name_length \nFROM departments \nWHERE CHAR_LENGTH(dept_name) > 15;",
+    "explanation": "`CHAR_LENGTH()` counts characters rather than bytes, making it safe for multi-byte Unicode strings."
+  },
+  {
+    "id": 8,
+    "title": "Active Employees Outside Department d005",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Select all currently assigned employees who do not belong to department 'd005'.",
+    "concepts": "`!=` or `<>`, Active Record Filtering (`to_date = '9999-01-01'`)",
+    "sql": "SELECT emp_no, dept_no, from_date, to_date \nFROM dept_emp \nWHERE dept_no <> 'd005' \n  AND to_date = '9999-01-01';",
+    "explanation": "In the MySQL employees sample database, active status is represented by `to_date = '9999-01-01'`. `<>` denotes inequality."
+  },
+  {
+    "id": 9,
+    "title": "Current Salaries in 60k to 70k Range",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Retrieve all active salary records where the compensation is between $60,000 and $70,000 inclusive.",
+    "concepts": "`BETWEEN`, Active Record Filter",
+    "sql": "SELECT emp_no, salary, from_date, to_date \nFROM salaries \nWHERE salary BETWEEN 60000 AND 70000 \n  AND to_date = '9999-01-01' \nORDER BY salary DESC;",
+    "explanation": "Combines active date filtering (`to_date = '9999-01-01'`) with an inclusive numeric range check."
+  },
+  {
+    "id": 10,
+    "title": "Employees Born in February",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Find all employees who were born in the month of February, regardless of year.",
+    "concepts": "`MONTH()` or `EXTRACT(MONTH FROM ...)`",
+    "sql": "SELECT emp_no, first_name, last_name, birth_date \nFROM employees \nWHERE MONTH(birth_date) = 2;",
+    "explanation": "`MONTH(birth_date)` extracts the 1-indexed calendar month (1=Jan, 2=Feb)."
+  },
+  {
+    "id": 11,
+    "title": "Engineering and Management Titles",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "List all unique job titles that include the words 'Engineer' or 'Manager'.",
+    "concepts": "`LIKE`, Logical `OR`",
+    "sql": "SELECT DISTINCT title \nFROM titles \nWHERE title LIKE '%Engineer%' \n   OR title LIKE '%Manager%' \nORDER BY title ASC;",
+    "explanation": "Searches title variations like 'Senior Engineer', 'Assistant Engineer', and 'Manager'."
+  },
+  {
+    "id": 12,
+    "title": "Round Number Salaries",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Find all distinct historical salary amounts that are exact multiples of 1,000 (e.g., 65000, 72000).",
+    "concepts": "Modulo Operator `MOD()` or `%`",
+    "sql": "SELECT DISTINCT salary \nFROM salaries \nWHERE salary % 1000 = 0 \nORDER BY salary DESC;",
+    "explanation": "`salary % 1000 = 0` checks that the salary has zero remainder when divided by 1,000."
+  },
+  {
+    "id": 13,
+    "title": "The 10 Oldest Employees",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Retrieve the 10 oldest employees in the database based on their birth date.",
+    "concepts": "`ORDER BY birth_date ASC`, `LIMIT`",
+    "sql": "SELECT emp_no, first_name, last_name, birth_date, hire_date \nFROM employees \nORDER BY birth_date ASC \nLIMIT 10;",
+    "explanation": "Ascending sort on birth date places earlier dates (older individuals) at the top."
+  },
+  {
+    "id": 14,
+    "title": "Currently Active Department Managers",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "Find all department managers who are currently active.",
+    "concepts": "Equality check on open-ended date literal",
+    "sql": "SELECT emp_no, dept_no, from_date, to_date \nFROM dept_manager \nWHERE to_date = '9999-01-01';",
+    "explanation": "In this schema, `dept_manager` records with `to_date = '9999-01-01'` signify active assignments."
+  },
+  {
+    "id": 15,
+    "title": "Equal Length First and Last Names",
+    "category": "Part 1: Basic SELECT & Filtering",
+    "problem": "List all employees whose first name and last name have the exact same character count.",
+    "concepts": "`CHAR_LENGTH()`, Column-to-Column Comparison",
+    "sql": "SELECT emp_no, first_name, last_name, CHAR_LENGTH(first_name) AS name_len \nFROM employees \nWHERE CHAR_LENGTH(first_name) = CHAR_LENGTH(last_name) \nLIMIT 20;",
+    "explanation": "Compares the character lengths of two distinct columns on each row."
+  },
+  {
+    "id": 16,
+    "title": "Formatted Full Name (LASTNAME, Firstname)",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Display each employee's full name in the format: 'LASTNAME, Firstname' (e.g. 'SMITH, John').",
+    "concepts": "`CONCAT()`, `UPPER()`",
+    "sql": "SELECT emp_no, \n       CONCAT(UPPER(last_name), ', ', first_name) AS formal_name \nFROM employees \nLIMIT 15;",
+    "explanation": "Converts `last_name` to uppercase and concatenates it with a comma, space, and the capitalized first name."
+  },
+  {
+    "id": 17,
+    "title": "Current Employee Age",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Calculate the current age in complete years for every employee as of today.",
+    "concepts": "`TIMESTAMPDIFF()`, `CURDATE()`",
+    "sql": "SELECT emp_no, first_name, last_name, birth_date, \n       TIMESTAMPDIFF(YEAR, birth_date, CURDATE()) AS current_age \nFROM employees \nLIMIT 15;",
+    "explanation": "`TIMESTAMPDIFF(YEAR, d1, d2)` accurately calculates whole elapsed calendar years between two dates without leap-year rounding errors."
+  },
+  {
+    "id": 18,
+    "title": "Hire Age in Years",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Calculate how old each employee was when they were hired.",
+    "concepts": "`TIMESTAMPDIFF()` with two date columns",
+    "sql": "SELECT emp_no, first_name, last_name, birth_date, hire_date, \n       TIMESTAMPDIFF(YEAR, birth_date, hire_date) AS age_at_hire \nFROM employees \nLIMIT 15;",
+    "explanation": "Calculates elapsed years between `birth_date` and `hire_date`."
+  },
+  {
+    "id": 19,
+    "title": "Employees Hired on Mondays",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Find all employees who were hired on a Monday.",
+    "concepts": "`DAYNAME()` or `WEEKDAY()`",
+    "sql": "SELECT emp_no, first_name, last_name, hire_date, \n       DAYNAME(hire_date) AS day_of_week \nFROM employees \nWHERE DAYNAME(hire_date) = 'Monday' \nLIMIT 15;",
+    "explanation": "`DAYNAME(hire_date)` returns the full English name of the day (e.g., 'Monday')."
+  },
+  {
+    "id": 20,
+    "title": "Custom Date Formatting",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Format each employee's hire date as 'Mon DD, YYYY' (e.g., 'Jan 15, 1990').",
+    "concepts": "`DATE_FORMAT()` specifiers (`%b`, `%d`, `%Y`)",
+    "sql": "SELECT emp_no, first_name, last_name, \n       DATE_FORMAT(hire_date, '%b %d, %Y') AS formatted_hire_date \nFROM employees \nLIMIT 15;",
+    "explanation": "`%b` gives 3-letter month abbreviation, `%d` gives 2-digit day, and `%Y` gives 4-digit year."
+  },
+  {
+    "id": 21,
+    "title": "Employees with Over 30 Years of Service",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Find all employees whose tenure exceeds 30 years from their hire date.",
+    "concepts": "`DATE_SUB()` or `INTERVAL` Date Arithmetic",
+    "sql": "SELECT emp_no, first_name, last_name, hire_date \nFROM employees \nWHERE hire_date <= DATE_SUB(CURDATE(), INTERVAL 30 YEAR) \nORDER BY hire_date ASC \nLIMIT 15;",
+    "explanation": "`DATE_SUB(CURDATE(), INTERVAL 30 YEAR)` calculates the cutoff date 30 years prior to today."
+  },
+  {
+    "id": 22,
+    "title": "Generate Corporate Email Addresses",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Generate a standardized corporate email address in all lowercase: `firstname.lastname@company.com`.",
+    "concepts": "`LOWER()`, `CONCAT()`",
+    "sql": "SELECT emp_no, \n       LOWER(CONCAT(first_name, '.', last_name, '@company.com')) AS corporate_email \nFROM employees \nLIMIT 15;",
+    "explanation": "`LOWER()` converts all characters to lowercase after string concatenation."
+  },
+  {
+    "id": 23,
+    "title": "First Names with Odd Character Counts",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Find all employees whose first name contains an odd number of characters.",
+    "concepts": "`CHAR_LENGTH()`, `MOD()`",
+    "sql": "SELECT emp_no, first_name, CHAR_LENGTH(first_name) AS name_len \nFROM employees \nWHERE MOD(CHAR_LENGTH(first_name), 2) = 1 \nLIMIT 15;",
+    "explanation": "`MOD(val, 2) = 1` checks for odd integers."
+  },
+  {
+    "id": 24,
+    "title": "Birth Decade Distribution",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Count the total number of employees born in each decade (1950s, 1960s).",
+    "concepts": "`FLOOR()`, `YEAR()`, `GROUP BY`",
+    "sql": "SELECT FLOOR(YEAR(birth_date) / 10) * 10 AS birth_decade, \n       COUNT(*) AS total_employees \nFROM employees \nGROUP BY birth_decade \nORDER BY birth_decade ASC;",
+    "explanation": "Dividing by 10, applying `FLOOR()`, and multiplying by 10 groups years into round 10-year decade buckets."
+  },
+  {
+    "id": 25,
+    "title": "First and Last Day of Hire Month",
+    "category": "Part 2: String & Date Functions",
+    "problem": "For each employee, compute the first calendar day and last calendar day of the month they were hired.",
+    "concepts": "`DATE_FORMAT()`, `LAST_DAY()`",
+    "sql": "SELECT emp_no, hire_date, \n       DATE_FORMAT(hire_date, '%Y-%m-01') AS first_of_month, \n       LAST_DAY(hire_date) AS last_of_month \nFROM employees \nLIMIT 15;",
+    "explanation": "`DATE_FORMAT(date, '%Y-%m-01')` forces the first day of the month, while `LAST_DAY(date)` calculates the month's final day."
+  },
+  {
+    "id": 26,
+    "title": "Masking Employee IDs",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Mask employee numbers showing only the last 3 digits prefixed by asterisks (e.g. '***123').",
+    "concepts": "`RIGHT()`, `CONCAT()`",
+    "sql": "SELECT emp_no, \n       CONCAT('***', RIGHT(emp_no, 3)) AS masked_id, \n       first_name, last_name \nFROM employees \nLIMIT 15;",
+    "explanation": "`RIGHT(emp_no, 3)` extracts the trailing 3 digits."
+  },
+  {
+    "id": 27,
+    "title": "Job Title Tenure in Days",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Calculate the tenure (in days) between `from_date` and `to_date` for past title assignments.",
+    "concepts": "`DATEDIFF()`",
+    "sql": "SELECT emp_no, title, from_date, to_date, \n       DATEDIFF(to_date, from_date) AS tenure_in_days \nFROM titles \nWHERE to_date <> '9999-01-01' \nORDER BY tenure_in_days DESC \nLIMIT 15;",
+    "explanation": "`DATEDIFF(d1, d2)` computes `d1 - d2` in whole calendar days."
+  },
+  {
+    "id": 28,
+    "title": "Shared Birthday Analysis",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Find which calendar days (month and day) have the highest count of employee birthdays.",
+    "concepts": "`MONTH()`, `DAY()`, `GROUP BY`, `HAVING`",
+    "sql": "SELECT MONTH(birth_date) AS b_month, \n       DAY(birth_date) AS b_day, \n       COUNT(*) AS employee_count \nFROM employees \nGROUP BY b_month, b_day \nHAVING employee_count > 1 \nORDER BY employee_count DESC \nLIMIT 10;",
+    "explanation": "Groups by month and day together, ignoring birth year."
+  },
+  {
+    "id": 29,
+    "title": "Employees Hired on Their Birthday",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Identify employees who were hired on the exact anniversary of their birthday.",
+    "concepts": "Comparing `MONTH()` and `DAY()` across two columns",
+    "sql": "SELECT emp_no, first_name, last_name, birth_date, hire_date \nFROM employees \nWHERE MONTH(birth_date) = MONTH(hire_date) \n  AND DAY(birth_date) = DAY(hire_date) \nLIMIT 15;",
+    "explanation": "Compares the calendar month and day components between `birth_date` and `hire_date`."
+  },
+  {
+    "id": 30,
+    "title": "Sanitizing Department Names",
+    "category": "Part 2: String & Date Functions",
+    "problem": "Replace all spaces and hyphens in department names with underscores.",
+    "concepts": "Nested `REPLACE()` calls",
+    "sql": "SELECT dept_no, dept_name, \n       REPLACE(REPLACE(dept_name, ' ', '_'), '-', '_') AS sanitized_name \nFROM departments;",
+    "explanation": "Chains `REPLACE()` calls to sanitize string characters sequentially."
+  },
+  {
+    "id": 31,
+    "title": "Gender Headcount and Percentage",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Find the total count and overall percentage of male and female employees.",
+    "concepts": "`COUNT()`, Subquery for percentage calculation",
+    "sql": "SELECT gender, \n       COUNT(*) AS total_employees, \n       ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM employees), 2) AS percentage \nFROM employees \nGROUP BY gender;",
+    "explanation": "Uses a scalar subquery `(SELECT COUNT(*) FROM employees)` in the expression to compute proportional percentage."
+  },
+  {
+    "id": 32,
+    "title": "Hires Per Calendar Year",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Count the total number of employees hired each year, ordered chronologically.",
+    "concepts": "`YEAR()`, `GROUP BY`, `ORDER BY`",
+    "sql": "SELECT YEAR(hire_date) AS hire_year, \n       COUNT(*) AS hires_count \nFROM employees \nGROUP BY hire_year \nORDER BY hire_year ASC;",
+    "explanation": "Aggregates total hires grouped by the extracted `hire_year`."
+  },
+  {
+    "id": 33,
+    "title": "Current Overall Salary Statistics",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Calculate the overall average, minimum, maximum, and total current compensation across all active employees.",
+    "concepts": "`AVG()`, `MIN()`, `MAX()`, `SUM()`, `ROUND()`",
+    "sql": "SELECT COUNT(*) AS active_payroll_count, \n       MIN(salary) AS min_salary, \n       MAX(salary) AS max_salary, \n       ROUND(AVG(salary), 2) AS avg_salary, \n       SUM(salary) AS total_payroll \nFROM salaries \nWHERE to_date = '9999-01-01';",
+    "explanation": "Calculates foundational descriptive statistics over the active salary population."
+  },
+  {
+    "id": 34,
+    "title": "Headcount by Active Job Title",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Find the total number of employees currently holding each job title.",
+    "concepts": "`GROUP BY`, Active filter",
+    "sql": "SELECT title, \n       COUNT(*) AS active_holders \nFROM titles \nWHERE to_date = '9999-01-01' \nGROUP BY title \nORDER BY active_holders DESC;",
+    "explanation": "Aggregates active employees per title."
+  },
+  {
+    "id": 35,
+    "title": "Departments with Over 15,000 Active Employees",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Find department IDs that currently have more than 15,000 active employees assigned.",
+    "concepts": "`GROUP BY`, `HAVING`",
+    "sql": "SELECT dept_no, \n       COUNT(*) AS active_headcount \nFROM dept_emp \nWHERE to_date = '9999-01-01' \nGROUP BY dept_no \nHAVING active_headcount > 15000 \nORDER BY active_headcount DESC;",
+    "explanation": "`HAVING` filters group-level aggregate counts after `GROUP BY` execution."
+  },
+  {
+    "id": 36,
+    "title": "Average Current Salary by Department",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Calculate the average current salary for each department.",
+    "concepts": "3-table `JOIN`, `GROUP BY`, `AVG()`",
+    "sql": "SELECT d.dept_no, d.dept_name, \n       ROUND(AVG(s.salary), 2) AS average_salary \nFROM departments d \nJOIN dept_emp de ON d.dept_no = de.dept_no \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nGROUP BY d.dept_no, d.dept_name \nORDER BY average_salary DESC;",
+    "explanation": "Joins `departments`, `dept_emp`, and `salaries` filtering both membership and compensation to active terms."
+  },
+  {
+    "id": 37,
+    "title": "Titles with Average Salary Above $75,000",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "List all job titles whose current average salary exceeds $75,000.",
+    "concepts": "`JOIN`, `GROUP BY`, `HAVING`",
+    "sql": "SELECT t.title, \n       ROUND(AVG(s.salary), 2) AS avg_title_salary \nFROM titles t \nJOIN salaries s ON t.emp_no = s.emp_no \nWHERE t.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nGROUP BY t.title \nHAVING avg_title_salary > 75000 \nORDER BY avg_title_salary DESC;",
+    "explanation": "Filters aggregated salary averages using `HAVING avg_title_salary > 75000`."
+  },
+  {
+    "id": 38,
+    "title": "Employees with the Most Salary Raises",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Find employees who have received the highest number of historical salary adjustments.",
+    "concepts": "`COUNT(*) - 1`, `GROUP BY`",
+    "sql": "SELECT emp_no, \n       COUNT(*) - 1 AS raise_count \nFROM salaries \nGROUP BY emp_no \nHAVING raise_count >= 15 \nORDER BY raise_count DESC \nLIMIT 10;",
+    "explanation": "An employee with $N$ salary records has received $N - 1$ salary increases/adjustments."
+  },
+  {
+    "id": 39,
+    "title": "Department Salary Spread (> $50,000)",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Find departments where the spread (max minus min current salary) exceeds $50,000.",
+    "concepts": "`MAX() - MIN()`, `HAVING`",
+    "sql": "SELECT d.dept_name, \n       MIN(s.salary) AS min_sal, \n       MAX(s.salary) AS max_sal, \n       (MAX(s.salary) - MIN(s.salary)) AS salary_spread \nFROM departments d \nJOIN dept_emp de ON d.dept_no = de.dept_no \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nGROUP BY d.dept_name \nHAVING salary_spread > 50000 \nORDER BY salary_spread DESC;",
+    "explanation": "Evaluates the wage disparity within each department."
+  },
+  {
+    "id": 40,
+    "title": "High Volume Hiring Years (> 1,000 Hires)",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Identify the years in which the company hired more than 1,000 employees.",
+    "concepts": "`YEAR()`, `COUNT()`, `HAVING`",
+    "sql": "SELECT YEAR(hire_date) AS hire_year, \n       COUNT(*) AS total_hires \nFROM employees \nGROUP BY hire_year \nHAVING total_hires > 1000 \nORDER BY total_hires DESC;",
+    "explanation": "Filters years based on aggregated recruitment volume."
+  },
+  {
+    "id": 41,
+    "title": "Total Active Payroll by Department",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Calculate the total annualized payroll budget for each department for all active employees.",
+    "concepts": "`SUM()`, `GROUP BY`",
+    "sql": "SELECT d.dept_name, \n       SUM(s.salary) AS total_payroll_expenditure \nFROM departments d \nJOIN dept_emp de ON d.dept_no = de.dept_no \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nGROUP BY d.dept_name \nORDER BY total_payroll_expenditure DESC;",
+    "explanation": "Sums active individual salaries grouped by department name."
+  },
+  {
+    "id": 42,
+    "title": "Employees with 3 or More Distinct Titles",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Identify all employees who have held at least 3 distinct job titles in their career.",
+    "concepts": "`COUNT(DISTINCT title)`, `HAVING`",
+    "sql": "SELECT emp_no, \n       COUNT(DISTINCT title) AS distinct_titles_count \nFROM titles \nGROUP BY emp_no \nHAVING distinct_titles_count >= 3 \nORDER BY distinct_titles_count DESC \nLIMIT 15;",
+    "explanation": "`COUNT(DISTINCT title)` prevents multiple records with the same title from inflating the count."
+  },
+  {
+    "id": 43,
+    "title": "Average Starting Salary by Birth Decade",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Calculate the average initial starting salary for employees grouped by birth decade.",
+    "concepts": "Subquery for initial salary + `GROUP BY`",
+    "sql": "WITH InitialSalaries AS (\n    SELECT emp_no, salary AS starting_salary\n    FROM salaries\n    WHERE (emp_no, from_date) IN (\n        SELECT emp_no, MIN(from_date)\n        FROM salaries\n        GROUP BY emp_no\n    )\n)\nSELECT FLOOR(YEAR(e.birth_date) / 10) * 10 AS birth_decade,\n       ROUND(AVG(i.starting_salary), 2) AS avg_initial_salary\nFROM employees e\nJOIN InitialSalaries i ON e.emp_no = i.emp_no\nGROUP BY birth_decade\nORDER BY birth_decade ASC;",
+    "explanation": "Uses a CTE to isolate each employee's earliest salary record, then computes decade averages."
+  },
+  {
+    "id": 44,
+    "title": "Department with the Highest Turnover of Managers",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Find the department that has had the highest total number of managers across history.",
+    "concepts": "`COUNT(*)`, `ORDER BY DESC`, `LIMIT 1`",
+    "sql": "SELECT d.dept_no, d.dept_name, \n       COUNT(*) AS total_managers_count \nFROM departments d \nJOIN dept_manager dm ON d.dept_no = dm.dept_no \nGROUP BY d.dept_no, d.dept_name \nORDER BY total_managers_count DESC \nLIMIT 1;",
+    "explanation": "Counts historical manager rows per department."
+  },
+  {
+    "id": 45,
+    "title": "Department & Gender Subtotals (WITH ROLLUP)",
+    "category": "Part 3: Aggregations & GROUP BY",
+    "problem": "Compute employee count subtotals and grand totals across department and gender using `WITH ROLLUP`.",
+    "concepts": "`GROUP BY ... WITH ROLLUP`, `IFNULL()`",
+    "sql": "SELECT IFNULL(d.dept_name, '-- COMPANY TOTAL --') AS department, \n       IFNULL(e.gender, '-- ALL GENDERS --') AS gender, \n       COUNT(*) AS employee_count \nFROM employees e \nJOIN dept_emp de ON e.emp_no = de.emp_no \nJOIN departments d ON de.dept_no = d.dept_no \nWHERE de.to_date = '9999-01-01' \nGROUP BY d.dept_name, e.gender WITH ROLLUP;",
+    "explanation": "`WITH ROLLUP` adds hierarchical subtotal and grand total rows to the grouped result."
+  },
+  {
+    "id": 46,
+    "title": "Current Employee Title and Salary",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "List each employee's full name, current job title, and current salary.",
+    "concepts": "Multi-table `INNER JOIN`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       t.title, \n       s.salary \nFROM employees e \nJOIN titles t ON e.emp_no = t.emp_no \nJOIN salaries s ON e.emp_no = s.emp_no \nWHERE t.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nLIMIT 20;",
+    "explanation": "Joins `employees`, `titles`, and `salaries` filtering to active records."
+  },
+  {
+    "id": 47,
+    "title": "Employees and Their Current Department",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Retrieve each employee's name along with the name of the department they currently work in.",
+    "concepts": "3-Table `INNER JOIN`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       d.dept_name \nFROM employees e \nJOIN dept_emp de ON e.emp_no = de.emp_no \nJOIN departments d ON de.dept_no = d.dept_no \nWHERE de.to_date = '9999-01-01' \nLIMIT 20;",
+    "explanation": "Resolves the Many-to-Many bridge table `dept_emp` between `employees` and `departments`."
+  },
+  {
+    "id": 48,
+    "title": "All Current Department Managers",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Display the full name, department name, and start date of all current department managers.",
+    "concepts": "`JOIN` on `dept_manager`",
+    "sql": "SELECT dm.dept_no, d.dept_name, \n       CONCAT(e.first_name, ' ', e.last_name) AS manager_name, \n       dm.from_date AS managing_since \nFROM dept_manager dm \nJOIN departments d ON dm.dept_no = d.dept_no \nJOIN employees e ON dm.emp_no = e.emp_no \nWHERE dm.to_date = '9999-01-01';",
+    "explanation": "Filters `dept_manager` on `to_date = '9999-01-01'` and pulls manager demographic details."
+  },
+  {
+    "id": 49,
+    "title": "Employees Alongside Their Current Manager",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Display each employee alongside the full name of their department's current manager.",
+    "concepts": "Self/Multi-Join involving `dept_emp` and `dept_manager`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS employee_name, \n       d.dept_name, \n       CONCAT(m.first_name, ' ', m.last_name) AS department_manager \nFROM employees e \nJOIN dept_emp de ON e.emp_no = de.emp_no AND de.to_date = '9999-01-01' \nJOIN departments d ON de.dept_no = d.dept_no \nJOIN dept_manager dm ON de.dept_no = dm.dept_no AND dm.to_date = '9999-01-01' \nJOIN employees m ON dm.emp_no = m.emp_no \nLIMIT 20;",
+    "explanation": "Joins the `employees` table twice (once aliased as `e` for the worker, once as `m` for their manager)."
+  },
+  {
+    "id": 50,
+    "title": "Departments Without an Active Manager",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Verify whether any departments currently lack an active manager assignment.",
+    "concepts": "`LEFT JOIN ... WHERE ... IS NULL` (Anti-Join)",
+    "sql": "SELECT d.dept_no, d.dept_name \nFROM departments d \nLEFT JOIN dept_manager dm \n       ON d.dept_no = dm.dept_no \n      AND dm.to_date = '9999-01-01' \nWHERE dm.emp_no IS NULL;",
+    "explanation": "An anti-join pattern that flags any department with no active matching `dept_manager` row."
+  },
+  {
+    "id": 51,
+    "title": "Employees Who Changed Departments",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Find all employees who have worked in more than one department throughout their career.",
+    "concepts": "`GROUP BY`, `HAVING COUNT(dept_no) > 1`",
+    "sql": "SELECT de.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       COUNT(de.dept_no) AS departments_worked \nFROM dept_emp de \nJOIN employees e ON de.emp_no = e.emp_no \nGROUP BY de.emp_no, full_name \nHAVING departments_worked > 1 \nORDER BY departments_worked DESC \nLIMIT 15;",
+    "explanation": "Groups by employee to detect career internal transfers across department boundaries."
+  },
+  {
+    "id": 52,
+    "title": "Senior Engineers Earning Less Than Average Engineers",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Find all 'Senior Engineers' whose current salary is lower than the current average salary of 'Engineers'.",
+    "concepts": "Subquery + Multi-table `JOIN`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       s.salary \nFROM employees e \nJOIN titles t ON e.emp_no = t.emp_no \nJOIN salaries s ON e.emp_no = s.emp_no \nWHERE t.title = 'Senior Engineer' \n  AND t.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \n  AND s.salary < (\n      SELECT AVG(s2.salary) \n      FROM titles t2 \n      JOIN salaries s2 ON t2.emp_no = s2.emp_no \n      WHERE t2.title = 'Engineer' \n        AND t2.to_date = '9999-01-01' \n        AND s2.to_date = '9999-01-01'\n  ) \nLIMIT 20;",
+    "explanation": "Compares individual compensation against a benchmark aggregate computed for a lower title tier."
+  },
+  {
+    "id": 53,
+    "title": "Longest-Serving Manager per Department",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "For each department, find the manager who held the leadership position for the longest duration.",
+    "concepts": "CTE, Window Function `DENSE_RANK()`, `DATEDIFF()`",
+    "sql": "WITH ManagerTenures AS (\n    SELECT dm.dept_no, dm.emp_no,\n           DATEDIFF(IF(dm.to_date = '9999-01-01', CURDATE(), dm.to_date), dm.from_date) AS tenure_days,\n           DENSE_RANK() OVER (\n               PARTITION BY dm.dept_no \n               ORDER BY DATEDIFF(IF(dm.to_date = '9999-01-01', CURDATE(), dm.to_date), dm.from_date) DESC\n           ) AS rank_order\n    FROM dept_manager dm\n)\nSELECT d.dept_name, \n       CONCAT(e.first_name, ' ', e.last_name) AS longest_serving_manager, \n       mt.tenure_days \nFROM ManagerTenures mt \nJOIN departments d ON mt.dept_no = d.dept_no \nJOIN employees e ON mt.emp_no = e.emp_no \nWHERE mt.rank_order = 1;",
+    "explanation": "Calculates tenure in days (substituting `CURDATE()` for active terms) and ranks tenures per department."
+  },
+  {
+    "id": 54,
+    "title": "Employees Earning More Than Their Current Manager",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Find all active employees who earn a higher current salary than their department's current manager.",
+    "concepts": "Double Join on `dept_manager` & `salaries`",
+    "sql": "SELECT e.emp_no AS employee_id, \n       CONCAT(e.first_name, ' ', e.last_name) AS employee_name, \n       s_emp.salary AS employee_salary, \n       CONCAT(m.first_name, ' ', m.last_name) AS manager_name, \n       s_mgr.salary AS manager_salary, \n       d.dept_name \nFROM dept_emp de \nJOIN salaries s_emp ON de.emp_no = s_emp.emp_no AND s_emp.to_date = '9999-01-01' \nJOIN employees e ON de.emp_no = e.emp_no \nJOIN departments d ON de.dept_no = d.dept_no \nJOIN dept_manager dm ON de.dept_no = dm.dept_no AND dm.to_date = '9999-01-01' \nJOIN salaries s_mgr ON dm.emp_no = s_mgr.emp_no AND s_mgr.to_date = '9999-01-01' \nJOIN employees m ON dm.emp_no = m.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s_emp.salary > s_mgr.salary \nLIMIT 20;",
+    "explanation": "Classic organizational interview question comparing staff compensation against management compensation."
+  },
+  {
+    "id": 55,
+    "title": "Empty Departments Check",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Check if any department currently has zero active employee assignments.",
+    "concepts": "`LEFT JOIN ... IS NULL`",
+    "sql": "SELECT d.dept_no, d.dept_name \nFROM departments d \nLEFT JOIN dept_emp de \n       ON d.dept_no = de.dept_no \n      AND de.to_date = '9999-01-01' \nWHERE de.emp_no IS NULL;",
+    "explanation": "Detects dormant or empty departments."
+  },
+  {
+    "id": 56,
+    "title": "Staff with Same Title as Their Department Manager",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Find active employees who hold the exact same job title as their current department manager.",
+    "concepts": "`JOIN` comparing two title rows",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS employee, \n       t_emp.title, \n       d.dept_name \nFROM dept_emp de \nJOIN dept_manager dm ON de.dept_no = dm.dept_no \nJOIN titles t_emp ON de.emp_no = t_emp.emp_no \nJOIN titles t_mgr ON dm.emp_no = t_mgr.emp_no \nJOIN employees e ON de.emp_no = e.emp_no \nJOIN departments d ON de.dept_no = d.dept_no \nWHERE de.to_date = '9999-01-01' \n  AND dm.to_date = '9999-01-01' \n  AND t_emp.to_date = '9999-01-01' \n  AND t_mgr.to_date = '9999-01-01' \n  AND de.emp_no <> dm.emp_no \n  AND t_emp.title = t_mgr.title \nLIMIT 20;",
+    "explanation": "Excludes the manager themselves (`de.emp_no <> dm.emp_no`) and checks for title identity."
+  },
+  {
+    "id": 57,
+    "title": "Department Peers Hired on the Same Day",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Find pairs of employees who work in the same active department and were hired on the exact same date.",
+    "concepts": "Self-Join with Inequality (`e1.emp_no < e2.emp_no`)",
+    "sql": "SELECT e1.emp_no AS employee_1, \n       e2.emp_no AS employee_2, \n       de1.dept_no, \n       e1.hire_date \nFROM employees e1 \nJOIN employees e2 \n  ON e1.hire_date = e2.hire_date \n AND e1.emp_no < e2.emp_no \nJOIN dept_emp de1 \n  ON e1.emp_no = de1.emp_no AND de1.to_date = '9999-01-01' \nJOIN dept_emp de2 \n  ON e2.emp_no = de2.emp_no AND de2.to_date = '9999-01-01' \n AND de1.dept_no = de2.dept_no \nLIMIT 20;",
+    "explanation": "`e1.emp_no < e2.emp_no` prevents pairing an employee with themselves and removes reverse duplicate pairs `(A, B)` vs `(B, A)`."
+  },
+  {
+    "id": 58,
+    "title": "Transfers from Marketing (d001) to Finance (d002)",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Find all employees who transferred directly from Marketing ('d001') to Finance ('d002').",
+    "concepts": "Self-join on `dept_emp` with chronological order",
+    "sql": "SELECT de1.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       de1.from_date AS mkt_start, \n       de2.from_date AS fin_start \nFROM dept_emp de1 \nJOIN dept_emp de2 ON de1.emp_no = de2.emp_no \nJOIN employees e ON de1.emp_no = e.emp_no \nWHERE de1.dept_no = 'd001' \n  AND de2.dept_no = 'd002' \n  AND de1.from_date < de2.from_date;",
+    "explanation": "Matches two department records for the same employee where the marketing tenure preceded the finance tenure."
+  },
+  {
+    "id": 59,
+    "title": "Starting Salary for Each Title Held",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Retrieve each employee's salary when they first obtained each of their historical titles.",
+    "concepts": "`JOIN` on `emp_no` and matching `from_date`",
+    "sql": "SELECT e.emp_no, \n       t.title, \n       s.salary AS initial_title_salary, \n       t.from_date \nFROM employees e \nJOIN titles t ON e.emp_no = t.emp_no \nJOIN salaries s ON e.emp_no = s.emp_no \n               AND t.from_date = s.from_date \nLIMIT 20;",
+    "explanation": "Synchronizes promotion dates with simultaneous compensation updates."
+  },
+  {
+    "id": 60,
+    "title": "Unrepresented Title and Department Combinations",
+    "category": "Part 4: Relational Joins Mastery",
+    "problem": "Generate a Cartesian product of all departments and distinct titles to find combinations with zero active employees.",
+    "concepts": "`CROSS JOIN`, Anti-Join",
+    "sql": "SELECT d.dept_name, t.title \nFROM departments d \nCROSS JOIN (SELECT DISTINCT title FROM titles) t \nLEFT JOIN (\n    SELECT DISTINCT de.dept_no, ti.title \n    FROM dept_emp de \n    JOIN titles ti ON de.emp_no = ti.emp_no \n    WHERE de.to_date = '9999-01-01' \n      AND ti.to_date = '9999-01-01'\n) active_combos \n  ON d.dept_no = active_combos.dept_no \n AND t.title = active_combos.title \nWHERE active_combos.dept_no IS NULL;",
+    "explanation": "Generates all theoretical combinations with `CROSS JOIN` and subtracts active reality using an anti-join."
+  },
+  {
+    "id": 61,
+    "title": "Single Highest Current Earner (No LIMIT)",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find the employee who earns the single highest current salary without using `ORDER BY ... LIMIT`.",
+    "concepts": "Subquery with `MAX()`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       s.salary \nFROM employees e \nJOIN salaries s ON e.emp_no = s.emp_no \nWHERE s.to_date = '9999-01-01' \n  AND s.salary = (\n      SELECT MAX(salary) \n      FROM salaries \n      WHERE to_date = '9999-01-01'\n  );",
+    "explanation": "Standard interview test forbidding `LIMIT` and testing subquery knowledge with `MAX()`."
+  },
+  {
+    "id": 62,
+    "title": "Employees Earning Above Company Average",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find all active employees whose current salary is strictly above the overall company average.",
+    "concepts": "Scalar Subquery in `WHERE`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       s.salary \nFROM employees e \nJOIN salaries s ON e.emp_no = s.emp_no \nWHERE s.to_date = '9999-01-01' \n  AND s.salary > (\n      SELECT AVG(salary) \n      FROM salaries \n      WHERE to_date = '9999-01-01'\n  ) \nLIMIT 20;",
+    "explanation": "Compares individual compensation against a scalar aggregate subquery."
+  },
+  {
+    "id": 63,
+    "title": "Departments with High Earners (> $100k) Using EXISTS",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Using `EXISTS`, list all departments that have at least one active employee earning over $100,000.",
+    "concepts": "Correlated Subquery with `EXISTS`",
+    "sql": "SELECT d.dept_no, d.dept_name \nFROM departments d \nWHERE EXISTS (\n    SELECT 1 \n    FROM dept_emp de \n    JOIN salaries s ON de.emp_no = s.emp_no \n    WHERE de.dept_no = d.dept_no \n      AND de.to_date = '9999-01-01' \n      AND s.to_date = '9999-01-01' \n      AND s.salary > 100000\n);",
+    "explanation": "`EXISTS` terminates as soon as a single matching record is discovered, making it highly efficient."
+  },
+  {
+    "id": 64,
+    "title": "Employees Without a Pay Raise (NOT EXISTS)",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Using `NOT EXISTS`, find all employees who have only ever had exactly 1 salary record (zero raises).",
+    "concepts": "`NOT EXISTS` with Correlation",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       e.hire_date \nFROM employees e \nWHERE NOT EXISTS (\n    SELECT 1 \n    FROM salaries s \n    WHERE s.emp_no = e.emp_no \n      AND s.from_date > e.hire_date\n) \nLIMIT 20;",
+    "explanation": "Finds workers who have never had a subsequent salary update record after their initial hire date."
+  },
+  {
+    "id": 65,
+    "title": "Employees Earning Above Their Department Average",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find all employees who earn more than the average salary of their own respective department.",
+    "concepts": "Correlated Subquery in `WHERE`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       de.dept_no, \n       s.salary \nFROM employees e \nJOIN dept_emp de ON e.emp_no = de.emp_no AND de.to_date = '9999-01-01' \nJOIN salaries s ON e.emp_no = s.emp_no AND s.to_date = '9999-01-01' \nWHERE s.salary > (\n    SELECT AVG(s2.salary) \n    FROM dept_emp de2 \n    JOIN salaries s2 ON de2.emp_no = s2.emp_no \n    WHERE de2.dept_no = de.dept_no \n      AND de2.to_date = '9999-01-01' \n      AND s2.to_date = '9999-01-01'\n) \nLIMIT 20;",
+    "explanation": "Correlates the subquery on `de2.dept_no = de.dept_no` to evaluate averages for each row's department."
+  },
+  {
+    "id": 66,
+    "title": "Second Highest Current Salary",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find the 2nd highest distinct current salary in the company using a subquery.",
+    "concepts": "Subquery with `MAX()`",
+    "sql": "SELECT MAX(salary) AS second_highest_salary \nFROM salaries \nWHERE to_date = '9999-01-01' \n  AND salary < (\n      SELECT MAX(salary) \n      FROM salaries \n      WHERE to_date = '9999-01-01'\n  );",
+    "explanation": "The highest value that is strictly less than the overall maximum is the second highest value."
+  },
+  {
+    "id": 67,
+    "title": "The Nth Highest Salary (Generic Pattern)",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Write a generic correlated subquery to find the Nth highest current salary (e.g. N = 3).",
+    "concepts": "Correlated Subquery counting higher distinct values",
+    "sql": "SELECT DISTINCT s1.salary AS third_highest_salary \nFROM salaries s1 \nWHERE to_date = '9999-01-01' \n  AND 2 = (\n      SELECT COUNT(DISTINCT s2.salary) \n      FROM salaries s2 \n      WHERE s2.to_date = '9999-01-01' \n        AND s2.salary > s1.salary\n  );",
+    "explanation": "The $N$-th highest value has exactly $N-1$ distinct values greater than itself."
+  },
+  {
+    "id": 68,
+    "title": "Employees Holding Both Senior Engineer and Technique Leader",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find employees who have held both 'Senior Engineer' and 'Technique Leader' titles.",
+    "concepts": "`INTERSECT` or `IN` Subquery",
+    "sql": "SELECT emp_no \nFROM titles \nWHERE title = 'Senior Engineer' \n  AND emp_no IN (\n      SELECT emp_no \n      FROM titles \n      WHERE title = 'Technique Leader'\n  ) \nLIMIT 20;",
+    "explanation": "Simulates a set intersection identifying individuals appearing in both title sets."
+  },
+  {
+    "id": 69,
+    "title": "Initial Salary Higher Than Department Average Initial Salary",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find employees whose starting salary was strictly greater than their department's average starting salary.",
+    "concepts": "CTEs with modular aggregation",
+    "sql": "WITH FirstSalaries AS (\n    SELECT emp_no, salary AS start_salary, from_date\n    FROM salaries\n    WHERE (emp_no, from_date) IN (\n        SELECT emp_no, MIN(from_date) FROM salaries GROUP BY emp_no\n    )\n),\nDeptStartAverages AS (\n    SELECT de.dept_no, AVG(fs.start_salary) AS dept_avg_start\n    FROM dept_emp de\n    JOIN FirstSalaries fs ON de.emp_no = fs.emp_no\n    GROUP BY de.dept_no\n)\nSELECT e.emp_no, de.dept_no, fs.start_salary, ROUND(dsa.dept_avg_start, 2) AS dept_avg\nFROM employees e\nJOIN dept_emp de ON e.emp_no = de.emp_no AND de.to_date = '9999-01-01'\nJOIN FirstSalaries fs ON e.emp_no = fs.emp_no\nJOIN DeptStartAverages dsa ON de.dept_no = dsa.dept_no\nWHERE fs.start_salary > dsa.dept_avg_start\nLIMIT 20;",
+    "explanation": "Modularizes starting salary discovery and department benchmark calculations using CTEs."
+  },
+  {
+    "id": 70,
+    "title": "Managers and $120k+ Earners (UNION)",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Combine the distinct list of all current managers and all employees earning over $120,000.",
+    "concepts": "`UNION` (Set Union)",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       'Department Manager' AS qualifying_reason \nFROM dept_manager dm \nJOIN employees e ON dm.emp_no = e.emp_no \nWHERE dm.to_date = '9999-01-01' \n\nUNION \n\nSELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       'High Earner (>120k)' AS qualifying_reason \nFROM salaries s \nJOIN employees e ON s.emp_no = e.emp_no \nWHERE s.to_date = '9999-01-01' \n  AND s.salary > 120000 \nORDER BY emp_no ASC \nLIMIT 25;",
+    "explanation": "`UNION` combines two distinct query sets and eliminates duplicate records."
+  },
+  {
+    "id": 71,
+    "title": "Employees in the Highest-Paying Department",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find all active employees who work in the department that has the highest average salary.",
+    "concepts": "Subquery with `ORDER BY ... LIMIT 1`",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n       de.dept_no \nFROM employees e \nJOIN dept_emp de ON e.emp_no = de.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND de.dept_no = (\n      SELECT de2.dept_no \n      FROM dept_emp de2 \n      JOIN salaries s2 ON de2.emp_no = s2.emp_no \n      WHERE de2.to_date = '9999-01-01' \n        AND s2.to_date = '9999-01-01' \n      GROUP BY de2.dept_no \n      ORDER BY AVG(s2.salary) DESC \n      LIMIT 1\n  ) \nLIMIT 20;",
+    "explanation": "Finds the top department ID via a subquery, then filters active employees by that ID."
+  },
+  {
+    "id": 72,
+    "title": "Salary Delta from Company Average",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Display each active employee's salary alongside the exact numerical difference from the overall company average.",
+    "concepts": "Scalar Subquery in `SELECT`",
+    "sql": "SELECT emp_no, \n       salary, \n       ROUND((SELECT AVG(salary) FROM salaries WHERE to_date = '9999-01-01'), 2) AS company_avg, \n       ROUND(salary - (SELECT AVG(salary) FROM salaries WHERE to_date = '9999-01-01'), 2) AS variance_from_avg \nFROM salaries \nWHERE to_date = '9999-01-01' \nLIMIT 20;",
+    "explanation": "Evaluates a scalar aggregate subquery directly within the `SELECT` column list."
+  },
+  {
+    "id": 73,
+    "title": "Employees Who Experienced a Salary Reduction",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Identify employees who had a salary decrease from one pay record to the next.",
+    "concepts": "Correlated Subquery or Self-Join",
+    "sql": "SELECT DISTINCT s1.emp_no \nFROM salaries s1 \nJOIN salaries s2 \n  ON s1.emp_no = s2.emp_no \n AND s1.to_date = s2.from_date \nWHERE s2.salary < s1.salary \nLIMIT 20;",
+    "explanation": "Matches consecutive salary intervals (`s1.to_date = s2.from_date`) and checks if the new salary `s2` is strictly lower than `s1`."
+  },
+  {
+    "id": 74,
+    "title": "Employees Hired After Their Current Manager",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find active employees who were hired on a date after their department's current manager was hired.",
+    "concepts": "Multi-table comparison",
+    "sql": "SELECT e.emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS employee, \n       e.hire_date AS employee_hired, \n       CONCAT(m.first_name, ' ', m.last_name) AS manager, \n       m.hire_date AS manager_hired \nFROM dept_emp de \nJOIN employees e ON de.emp_no = e.emp_no \nJOIN dept_manager dm ON de.dept_no = dm.dept_no AND dm.to_date = '9999-01-01' \nJOIN employees m ON dm.emp_no = m.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND e.hire_date > m.hire_date \nLIMIT 20;",
+    "explanation": "Compares the `hire_date` attributes between employee and department manager."
+  },
+  {
+    "id": 75,
+    "title": "Departments Where Every Employee Earns Over $40k",
+    "category": "Part 5: Subqueries & CTEs",
+    "problem": "Find all department IDs where every single active employee earns over $40,000 (no one earns <= $40,000).",
+    "concepts": "`NOT EXISTS` Double Negative",
+    "sql": "SELECT d.dept_no, d.dept_name \nFROM departments d \nWHERE NOT EXISTS (\n    SELECT 1 \n    FROM dept_emp de \n    JOIN salaries s ON de.emp_no = s.emp_no \n    WHERE de.dept_no = d.dept_no \n      AND de.to_date = '9999-01-01' \n      AND s.to_date = '9999-01-01' \n      AND s.salary <= 40000\n);",
+    "explanation": "Universal quantification in SQL ('all X satisfy Y') is expressed via universal negative ('there exists no X that violates Y')."
+  },
+  {
+    "id": 76,
+    "title": "Department Salary Ranking (DENSE_RANK)",
+    "category": "Part 6: Window Functions",
+    "problem": "Rank active employees by salary within their respective department without gaps for ties.",
+    "concepts": "`DENSE_RANK() OVER (PARTITION BY ... ORDER BY ...)`",
+    "sql": "SELECT de.dept_no, \n       s.emp_no, \n       s.salary, \n       DENSE_RANK() OVER (\n           PARTITION BY de.dept_no \n           ORDER BY s.salary DESC\n       ) AS department_salary_rank \nFROM dept_emp de \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nLIMIT 25;",
+    "explanation": "`DENSE_RANK()` assigns ranks 1, 2, 2, 3 without skipping rank numbers when ties occur."
+  },
+  {
+    "id": 77,
+    "title": "Top 3 Highest-Paid Employees per Department",
+    "category": "Part 6: Window Functions",
+    "problem": "Retrieve the top 3 highest-earning employees in every department.",
+    "concepts": "CTE + `ROW_NUMBER()` Window Function",
+    "sql": "WITH DepartmentRankings AS (\n    SELECT de.dept_no, \n           d.dept_name, \n           e.emp_no, \n           CONCAT(e.first_name, ' ', e.last_name) AS full_name, \n           s.salary, \n           ROW_NUMBER() OVER (\n               PARTITION BY de.dept_no \n               ORDER BY s.salary DESC\n           ) AS rank_in_dept \n    FROM dept_emp de \n    JOIN departments d ON de.dept_no = d.dept_no \n    JOIN employees e ON de.emp_no = e.emp_no \n    JOIN salaries s ON de.emp_no = s.emp_no \n    WHERE de.to_date = '9999-01-01' \n      AND s.to_date = '9999-01-01'\n)\nSELECT dept_no, dept_name, full_name, salary, rank_in_dept \nFROM DepartmentRankings \nWHERE rank_in_dept <= 3 \nORDER BY dept_no, rank_in_dept;",
+    "explanation": "Classic SQL interview archetype: Partition by group, order by metric, filter `rank <= N` via CTE."
+  },
+  {
+    "id": 78,
+    "title": "Running Total (Cumulative Sum) of Payroll",
+    "category": "Part 6: Window Functions",
+    "problem": "Calculate the running cumulative sum of active payroll ordered by employee ID.",
+    "concepts": "`SUM() OVER (ORDER BY ...)`",
+    "sql": "SELECT emp_no, \n       salary, \n       SUM(salary) OVER (\n           ORDER BY emp_no ASC \n           ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW\n       ) AS cumulative_payroll \nFROM salaries \nWHERE to_date = '9999-01-01' \nLIMIT 20;",
+    "explanation": "Computes cumulative rolling sum across rows from the start of the partition through the current row."
+  },
+  {
+    "id": 79,
+    "title": "Salary Raise Percentage per Employee (LAG)",
+    "category": "Part 6: Window Functions",
+    "problem": "For each employee, display their current salary, previous salary, and the percentage raise received.",
+    "concepts": "`LAG() OVER (PARTITION BY ... ORDER BY ...)`",
+    "sql": "WITH SalaryHistory AS (\n    SELECT emp_no, \n           salary, \n           from_date, \n           LAG(salary, 1) OVER (\n               PARTITION BY emp_no \n               ORDER BY from_date ASC\n           ) AS prev_salary \n    FROM salaries\n)\nSELECT emp_no, \n       from_date, \n       prev_salary, \n       salary AS current_term_salary, \n       ROUND(((salary - prev_salary) / prev_salary) * 100, 2) AS percentage_increase \nFROM SalaryHistory \nWHERE prev_salary IS NOT NULL \nLIMIT 20;",
+    "explanation": "`LAG(col, 1)` accesses data from the previous row within the partition."
+  },
+  {
+    "id": 80,
+    "title": "Look Ahead to Next Salary (LEAD)",
+    "category": "Part 6: Window Functions",
+    "problem": "Using `LEAD()`, compare each historical salary with the next one to flag any pay reductions.",
+    "concepts": "`LEAD() OVER (...)`",
+    "sql": "WITH NextSalaryCTE AS (\n    SELECT emp_no, \n           salary, \n           from_date, \n           LEAD(salary, 1) OVER (\n               PARTITION BY emp_no \n               ORDER BY from_date ASC\n           ) AS next_salary \n    FROM salaries\n)\nSELECT emp_no, from_date, salary, next_salary, \n       (next_salary - salary) AS change_amount \nFROM NextSalaryCTE \nWHERE next_salary IS NOT NULL \n  AND next_salary < salary \nLIMIT 20;",
+    "explanation": "`LEAD(col, 1)` inspects the next sequential row in the window."
+  },
+  {
+    "id": 81,
+    "title": "Salary Quartiles per Department (NTILE)",
+    "category": "Part 6: Window Functions",
+    "problem": "Divide employees into 4 compensation quartiles (1=Lowest, 4=Highest) within their respective department.",
+    "concepts": "`NTILE(4) OVER (PARTITION BY ... ORDER BY ...)`",
+    "sql": "SELECT de.dept_no, \n       s.emp_no, \n       s.salary, \n       NTILE(4) OVER (\n           PARTITION BY de.dept_no \n           ORDER BY s.salary ASC\n       ) AS salary_quartile \nFROM dept_emp de \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nLIMIT 25;",
+    "explanation": "`NTILE(N)` divides rows in each department partition into $N$ equal-sized buckets."
+  },
+  {
+    "id": 82,
+    "title": "Max Department Salary on Every Employee Row",
+    "category": "Part 6: Window Functions",
+    "problem": "Display each active employee's salary alongside their department's maximum salary without using `GROUP BY`.",
+    "concepts": "`MAX() OVER (PARTITION BY ...)`",
+    "sql": "SELECT de.dept_no, \n       s.emp_no, \n       s.salary, \n       MAX(s.salary) OVER (PARTITION BY de.dept_no) AS dept_max_salary, \n       (MAX(s.salary) OVER (PARTITION BY de.dept_no) - s.salary) AS gap_to_top \nFROM dept_emp de \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nLIMIT 25;",
+    "explanation": "Window aggregates compute summary metrics without collapsing individual rows."
+  },
+  {
+    "id": 83,
+    "title": "3-Term Moving Average Salary",
+    "category": "Part 6: Window Functions",
+    "problem": "Calculate the 3-term moving average salary for each employee across their compensation history.",
+    "concepts": "`AVG() OVER (PARTITION BY ... ROWS BETWEEN ...)`",
+    "sql": "SELECT emp_no, \n       from_date, \n       salary, \n       ROUND(AVG(salary) OVER (\n           PARTITION BY emp_no \n           ORDER BY from_date ASC \n           ROWS BETWEEN 2 PRECEDING AND CURRENT ROW\n       ), 2) AS moving_avg_3_terms \nFROM salaries \nLIMIT 25;",
+    "explanation": "`ROWS BETWEEN 2 PRECEDING AND CURRENT ROW` specifies an exact 3-row moving window frame."
+  },
+  {
+    "id": 84,
+    "title": "Gap to Top Earner (FIRST_VALUE)",
+    "category": "Part 6: Window Functions",
+    "problem": "Compute the dollar gap between each employee's salary and the highest earner in their department using `FIRST_VALUE()`.",
+    "concepts": "`FIRST_VALUE() OVER (PARTITION BY ... ORDER BY ...)`",
+    "sql": "SELECT de.dept_no, \n       s.emp_no, \n       s.salary, \n       FIRST_VALUE(s.salary) OVER (\n           PARTITION BY de.dept_no \n           ORDER BY s.salary DESC\n       ) AS top_dept_salary, \n       (FIRST_VALUE(s.salary) OVER (\n           PARTITION BY de.dept_no \n           ORDER BY s.salary DESC\n       ) - s.salary) AS deficit_to_top \nFROM dept_emp de \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nLIMIT 25;",
+    "explanation": "`FIRST_VALUE()` grabs the leading value in the sorted window partition."
+  },
+  {
+    "id": 85,
+    "title": "Top 5th Percentile Earners (PERCENT_RANK)",
+    "category": "Part 6: Window Functions",
+    "problem": "Identify employees who rank in the top 5% of earners in their department (`PERCENT_RANK >= 0.95`).",
+    "concepts": "`PERCENT_RANK() OVER (...)`",
+    "sql": "WITH DepartmentPercentiles AS (\n    SELECT de.dept_no, \n           s.emp_no, \n           s.salary, \n           PERCENT_RANK() OVER (\n               PARTITION BY de.dept_no \n               ORDER BY s.salary ASC\n           ) AS pct_rank \n    FROM dept_emp de \n    JOIN salaries s ON de.emp_no = s.emp_no \n    WHERE de.to_date = '9999-01-01' \n      AND s.to_date = '9999-01-01'\n)\nSELECT dept_no, emp_no, salary, ROUND(pct_rank, 4) AS percentile \nFROM DepartmentPercentiles \nWHERE pct_rank >= 0.95 \nORDER BY dept_no, salary DESC \nLIMIT 20;",
+    "explanation": "`PERCENT_RANK()` calculates the relative rank between 0.0 and 1.0."
+  },
+  {
+    "id": 86,
+    "title": "Date When Peak Historical Salary Was Achieved",
+    "category": "Part 6: Window Functions",
+    "problem": "For each employee, identify the exact date when they achieved their highest career salary.",
+    "concepts": "Window Ranking `ROW_NUMBER()` over partition",
+    "sql": "WITH RankedSalaries AS (\n    SELECT emp_no, salary, from_date, \n           ROW_NUMBER() OVER (\n               PARTITION BY emp_no \n               ORDER BY salary DESC, from_date ASC\n           ) AS rn \n    FROM salaries\n)\nSELECT emp_no, salary AS peak_salary, from_date AS peak_date \nFROM RankedSalaries \nWHERE rn = 1 \nLIMIT 20;",
+    "explanation": "Orders compensation in descending order per employee to isolate their personal career peak."
+  },
+  {
+    "id": 87,
+    "title": "Median Salary Earner per Department",
+    "category": "Part 6: Window Functions",
+    "problem": "Find the employee whose salary represents the exact median within their department.",
+    "concepts": "Window ranking comparison against `COUNT(*) / 2`",
+    "sql": "WITH DeptCounts AS (\n    SELECT de.dept_no, s.emp_no, s.salary, \n           ROW_NUMBER() OVER (PARTITION BY de.dept_no ORDER BY s.salary ASC) AS rnk, \n           COUNT(*) OVER (PARTITION BY de.dept_no) AS total_count \n    FROM dept_emp de \n    JOIN salaries s ON de.emp_no = s.emp_no \n    WHERE de.to_date = '9999-01-01' \n      AND s.to_date = '9999-01-01'\n)\nSELECT dept_no, emp_no, salary AS median_salary \nFROM DeptCounts \nWHERE rnk = FLOOR((total_count + 1) / 2);",
+    "explanation": "Finds the middle row index `FLOOR((total_count + 1) / 2)` in the sorted salary partition."
+  },
+  {
+    "id": 88,
+    "title": "Sequential Career Promotion Numbering",
+    "category": "Part 6: Window Functions",
+    "problem": "Assign a sequential career promotion number (1, 2, 3...) to every title change an employee has experienced.",
+    "concepts": "`ROW_NUMBER() OVER (PARTITION BY ... ORDER BY ...)`",
+    "sql": "SELECT emp_no, \n       title, \n       from_date, \n       to_date, \n       ROW_NUMBER() OVER (\n           PARTITION BY emp_no \n           ORDER BY from_date ASC\n       ) AS career_stage_number \nFROM titles \nLIMIT 25;",
+    "explanation": "Indexes consecutive career progression stages chronologically."
+  },
+  {
+    "id": 89,
+    "title": "Detect Overlapping Date Ranges in Salaries",
+    "category": "Part 6: Window Functions",
+    "problem": "Identify any data anomalies where an employee's salary `from_date` occurs before the previous record's `to_date`.",
+    "concepts": "`LAG()` on date columns",
+    "sql": "WITH ConsecutiveSalaries AS (\n    SELECT emp_no, from_date, to_date, \n           LAG(to_date, 1) OVER (\n               PARTITION BY emp_no \n               ORDER BY from_date ASC\n           ) AS prev_to_date \n    FROM salaries\n)\nSELECT emp_no, from_date, to_date, prev_to_date \nFROM ConsecutiveSalaries \nWHERE prev_to_date IS NOT NULL \n  AND from_date < prev_to_date;",
+    "explanation": "Detects invalid overlapping temporal intervals."
+  },
+  {
+    "id": 90,
+    "title": "Top 75th Percentile Earners Across the Whole Company",
+    "category": "Part 6: Window Functions",
+    "problem": "Identify active employees earning strictly in the top 25% of the overall company (`CUME_DIST > 0.75`).",
+    "concepts": "`CUME_DIST() OVER (...)`",
+    "sql": "WITH OverallPercentiles AS (\n    SELECT emp_no, salary, \n           CUME_DIST() OVER (ORDER BY salary ASC) AS cumulative_dist \n    FROM salaries \n    WHERE to_date = '9999-01-01'\n)\nSELECT emp_no, salary, ROUND(cumulative_dist, 4) AS dist \nFROM OverallPercentiles \nWHERE cumulative_dist > 0.75 \nORDER BY salary ASC \nLIMIT 20;",
+    "explanation": "`CUME_DIST()` evaluates cumulative distribution across the entire enterprise."
+  },
+  {
+    "id": 91,
+    "title": "Department Turnover Rate",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Calculate the employee turnover percentage per department (departed employees vs total ever assigned).",
+    "concepts": "Conditional Aggregation with CTE",
+    "sql": "WITH DepartmentTurnover AS (\n    SELECT dept_no, \n           COUNT(*) AS total_ever_assigned, \n           SUM(CASE WHEN to_date <> '9999-01-01' THEN 1 ELSE 0 END) AS departed_count \n    FROM dept_emp \n    GROUP BY dept_no\n)\nSELECT d.dept_no, d.dept_name, \n       dt.total_ever_assigned, \n       dt.departed_count, \n       ROUND((dt.departed_count * 100.0 / dt.total_ever_assigned), 2) AS turnover_percentage \nFROM DepartmentTurnover dt \nJOIN departments d ON dt.dept_no = d.dept_no \nORDER BY turnover_percentage DESC;",
+    "explanation": "Flags departed personnel (`to_date <> '9999-01-01'`) and computes attrition percentage."
+  },
+  {
+    "id": 92,
+    "title": "Continuous Calendar Series of Hires (Recursive CTE)",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Generate a complete calendar series of years from 1985 to 2000 and count employee hires, showing 0 for empty years.",
+    "concepts": "`WITH RECURSIVE`, `LEFT JOIN`, `COALESCE()`",
+    "sql": "WITH RECURSIVE YearRange AS (\n    SELECT 1985 AS cal_year\n    UNION ALL\n    SELECT cal_year + 1 \n    FROM YearRange \n    WHERE cal_year < 2000\n)\nSELECT yr.cal_year, \n       COUNT(e.emp_no) AS total_hires \nFROM YearRange yr \nLEFT JOIN employees e ON yr.cal_year = YEAR(e.hire_date) \nGROUP BY yr.cal_year \nORDER BY yr.cal_year ASC;",
+    "explanation": "Generates a synthetic timeline table on the fly to avoid omitting missing zero-count periods."
+  },
+  {
+    "id": 93,
+    "title": "Average Promotion Duration: Engineer to Senior Engineer",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Calculate the average duration (in years) it takes for an employee to get promoted from 'Engineer' to 'Senior Engineer'.",
+    "concepts": "Self-join on `titles` with `TIMESTAMPDIFF()`",
+    "sql": "WITH Promotions AS (\n    SELECT t1.emp_no, \n           t1.from_date AS engineer_start, \n           t2.from_date AS senior_start, \n           TIMESTAMPDIFF(MONTH, t1.from_date, t2.from_date) / 12.0 AS years_to_promo \n    FROM titles t1 \n    JOIN titles t2 \n      ON t1.emp_no = t2.emp_no \n     AND t1.title = 'Engineer' \n     AND t2.title = 'Senior Engineer' \n     AND t1.from_date < t2.from_date\n)\nSELECT ROUND(AVG(years_to_promo), 2) AS avg_years_to_promotion, \n       MIN(years_to_promo) AS fastest_promotion_years, \n       MAX(years_to_promo) AS slowest_promotion_years \nFROM Promotions;",
+    "explanation": "Calculates the promotion timeline between two specific sequential job milestones."
+  },
+  {
+    "id": 94,
+    "title": "Manager Presiding Over the Largest Department Payroll",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Identify which manager managed the largest total current department payroll.",
+    "concepts": "Multi-table `JOIN`, `SUM()`, `ORDER BY DESC LIMIT 1`",
+    "sql": "SELECT dm.dept_no, \n       d.dept_name, \n       dm.emp_no AS manager_emp_no, \n       CONCAT(e.first_name, ' ', e.last_name) AS manager_name, \n       SUM(s.salary) AS managed_active_payroll \nFROM dept_manager dm \nJOIN departments d ON dm.dept_no = d.dept_no \nJOIN employees e ON dm.emp_no = e.emp_no \nJOIN dept_emp de ON dm.dept_no = de.dept_no \nJOIN salaries s ON de.emp_no = s.emp_no \nWHERE dm.to_date = '9999-01-01' \n  AND de.to_date = '9999-01-01' \n  AND s.to_date = '9999-01-01' \nGROUP BY dm.dept_no, d.dept_name, dm.emp_no, manager_name \nORDER BY managed_active_payroll DESC \nLIMIT 1;",
+    "explanation": "Aggregates total staff salaries subordinate to each active department manager."
+  },
+  {
+    "id": 95,
+    "title": "Gaps and Islands: Continuous Title Tenures",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Detect distinct continuous islands of consecutive title periods for employees.",
+    "concepts": "`LAG()`, `SUM() OVER ()` Gaps and Islands pattern",
+    "sql": "WITH Step1 AS (\n    SELECT emp_no, title, from_date, to_date,\n           CASE \n               WHEN LAG(to_date) OVER (PARTITION BY emp_no, title ORDER BY from_date) = from_date THEN 0 \n               ELSE 1 \n           END AS is_new_island\n    FROM titles\n),\nStep2 AS (\n    SELECT emp_no, title, from_date, to_date,\n           SUM(is_new_island) OVER (PARTITION BY emp_no, title ORDER BY from_date) AS island_id\n    FROM Step1\n)\nSELECT emp_no, title, \n       MIN(from_date) AS consolidated_start, \n       MAX(to_date) AS consolidated_end \nFROM Step2 \nGROUP BY emp_no, title, island_id \nLIMIT 20;",
+    "explanation": "Standard Gaps & Islands solution: identifies continuity breaks with `LAG` and groups contiguous date blocks with a cumulative sum."
+  },
+  {
+    "id": 96,
+    "title": "Salary Inversion Detection",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Find active employees who earn less than a peer in the same department who was hired after them.",
+    "concepts": "Self-Join comparing tenure vs salary",
+    "sql": "SELECT e1.emp_no AS senior_employee, \n       e1.hire_date AS senior_hire_date, \n       s1.salary AS senior_salary, \n       e2.emp_no AS junior_employee, \n       e2.hire_date AS junior_hire_date, \n       s2.salary AS junior_salary, \n       de1.dept_no \nFROM dept_emp de1 \nJOIN dept_emp de2 ON de1.dept_no = de2.dept_no \nJOIN employees e1 ON de1.emp_no = e1.emp_no \nJOIN employees e2 ON de2.emp_no = e2.emp_no \nJOIN salaries s1 ON e1.emp_no = s1.emp_no \nJOIN salaries s2 ON e2.emp_no = s2.emp_no \nWHERE de1.to_date = '9999-01-01' \n  AND de2.to_date = '9999-01-01' \n  AND s1.to_date = '9999-01-01' \n  AND s2.to_date = '9999-01-01' \n  AND e1.hire_date < e2.hire_date \n  AND s1.salary < s2.salary \nLIMIT 20;",
+    "explanation": "Identifies organizational pay inversion where longer-tenured employees earn less than newer hires in the same department."
+  },
+  {
+    "id": 97,
+    "title": "Department-by-Title Pivot Matrix",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Pivot active employee counts by title across major departments into a cross-tabulated matrix.",
+    "concepts": "Conditional Aggregation (`CASE WHEN ...`)",
+    "sql": "SELECT d.dept_name, \n       SUM(CASE WHEN t.title = 'Senior Engineer' THEN 1 ELSE 0 END) AS sr_engineers, \n       SUM(CASE WHEN t.title = 'Engineer' THEN 1 ELSE 0 END) AS engineers, \n       SUM(CASE WHEN t.title = 'Senior Staff' THEN 1 ELSE 0 END) AS sr_staff, \n       SUM(CASE WHEN t.title = 'Staff' THEN 1 ELSE 0 END) AS staff, \n       SUM(CASE WHEN t.title = 'Technique Leader' THEN 1 ELSE 0 END) AS tech_leads \nFROM departments d \nJOIN dept_emp de ON d.dept_no = de.dept_no \nJOIN titles t ON de.emp_no = t.emp_no \nWHERE de.to_date = '9999-01-01' \n  AND t.to_date = '9999-01-01' \nGROUP BY d.dept_name \nORDER BY d.dept_name ASC;",
+    "explanation": "Standard SQL pivot technique converting row values into dedicated summary columns."
+  },
+  {
+    "id": 98,
+    "title": "Female Representation in Department Leadership",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Calculate the historical percentage of female managers for each department.",
+    "concepts": "Conditional Aggregation on `dept_manager`",
+    "sql": "SELECT d.dept_no, d.dept_name, \n       COUNT(*) AS total_managers_history, \n       SUM(CASE WHEN e.gender = 'F' THEN 1 ELSE 0 END) AS female_managers, \n       ROUND(SUM(CASE WHEN e.gender = 'F' THEN 1 ELSE 0 END) * 100.0 / COUNT(*), 2) AS female_leadership_pct \nFROM departments d \nJOIN dept_manager dm ON d.dept_no = dm.dept_no \nJOIN employees e ON dm.emp_no = e.emp_no \nGROUP BY d.dept_no, d.dept_name \nORDER BY female_leadership_pct DESC;",
+    "explanation": "Analyzes gender representation in departmental leadership appointments."
+  },
+  {
+    "id": 99,
+    "title": "Year-over-Year (YoY) Total Payroll Growth",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Calculate the Year-over-Year (YoY) percentage growth in total annual payroll expenditure.",
+    "concepts": "`LAG()`, Window Function on Aggregated Annual Data",
+    "sql": "WITH AnnualPayroll AS (\n    SELECT YEAR(from_date) AS payroll_year, \n           SUM(salary) AS total_payroll \n    FROM salaries \n    WHERE YEAR(from_date) BETWEEN 1986 AND 2000 \n    GROUP BY payroll_year\n),\nPayrollGrowth AS (\n    SELECT payroll_year, \n           total_payroll, \n           LAG(total_payroll, 1) OVER (ORDER BY payroll_year ASC) AS prior_year_payroll \n    FROM AnnualPayroll\n)\nSELECT payroll_year, \n       total_payroll, \n       prior_year_payroll, \n       ROUND(((total_payroll - prior_year_payroll) / prior_year_payroll) * 100, 2) AS yoy_growth_percentage \nFROM PayrollGrowth \nWHERE prior_year_payroll IS NOT NULL \nORDER BY payroll_year ASC;",
+    "explanation": "Computes consecutive annual financial deltas and YoY percentage expansion."
+  },
+  {
+    "id": 100,
+    "title": "Detect Overlapping Department Tenures",
+    "category": "Part 7: Advanced Business Logic",
+    "problem": "Write an audit query to detect any employee who has simultaneous overlapping `from_date` and `to_date` intervals in `dept_emp`.",
+    "concepts": "Self-Join Interval Intersection",
+    "sql": "SELECT de1.emp_no, \n       de1.dept_no AS dept_1, \n       de1.from_date AS start_1, \n       de1.to_date AS end_1, \n       de2.dept_no AS dept_2, \n       de2.from_date AS start_2, \n       de2.to_date AS end_2 \nFROM dept_emp de1 \nJOIN dept_emp de2 \n  ON de1.emp_no = de2.emp_no \n AND de1.from_date < de2.from_date \nWHERE de1.to_date > de2.from_date \nLIMIT 20;",
+    "explanation": "Essential data engineering and QA query that flags conflicting temporal assignments (`start_1 < start_2 AND end_1 > start_2`)."
+  }
+]

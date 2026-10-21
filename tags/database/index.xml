@@ -15,32 +15,17 @@
       <description>&lt;h1 id=&#34;100-mysql-practice-questions--answers&#34;&gt;100 MySQL Practice Questions &amp;amp; Answers&lt;/h1&gt;
 &lt;p&gt;A comprehensive, production-grade collection of &lt;strong&gt;100 real-world SQL interview questions and battle-tested solutions&lt;/strong&gt; built directly on the official MySQL &lt;code&gt;employees&lt;/code&gt; relational database.&lt;/p&gt;
 &lt;blockquote&gt;
-&lt;p&gt;[!info] Quick Navigation&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/#part-1-basic-select-filtering--sorting&#34;&gt;Part 1: Basic SELECT, Filtering &amp;amp; Sorting (Q1 – Q15)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/#part-2-string--date-functions&#34;&gt;Part 2: String &amp;amp; Date Functions (Q16 – Q30)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/#part-3-aggregations-group-by--having&#34;&gt;Part 3: Aggregations, GROUP BY &amp;amp; HAVING (Q31 – Q45)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/#part-4-relational-joins-mastery&#34;&gt;Part 4: Relational Joins Mastery (Q46 – Q60)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/#part-5-subqueries-ctes--set-operations&#34;&gt;Part 5: Subqueries, CTEs &amp;amp; Set Operations (Q61 – Q75)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/#part-6-window-functions--analytical-sql&#34;&gt;Part 6: Window Functions &amp;amp; Analytical SQL (Q76 – Q90)&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/posts/my-sql-joins/#part-7-advanced-business-logic--edge-cases&#34;&gt;Part 7: Advanced Business Logic &amp;amp; Edge Cases (Q91 – Q100)&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;&lt;/blockquote&gt;
-&lt;hr&gt;
-&lt;h2 id=&#34;-schema-relationship-cheat-sheet&#34;&gt;🛠️ Schema Relationship Cheat Sheet&lt;/h2&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-text&#34; data-lang=&#34;text&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;  employees (emp_no)
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      │
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      ├──&amp;lt; dept_emp (emp_no, dept_no) &amp;gt;── departments (dept_no)
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      │
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      ├──&amp;lt; dept_manager (emp_no, dept_no) &amp;gt;── departments (dept_no)
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      │
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      ├──&amp;lt; salaries (emp_no, salary, from_date, to_date)
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      │
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;      └──&amp;lt; titles (emp_no, title, from_date, to_date)
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;blockquote&gt;
-&lt;p&gt;[!tip] Active Records Rule in Employees Dataset
-Active department assignments, titles, and salaries are marked by &lt;code&gt;to_date = &#39;9999-01-01&#39;&lt;/code&gt;.&lt;/p&gt;</description>
+&lt;p&gt;[!tip] 🚀 Practice Online in Your Browser (No Setup / Installation Required)
+Practicing on a work/restricted laptop without MySQL installed?
+You can run and practice all these queries live with the preloaded dataset right in your browser:
+👉 &lt;strong&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/sql-playground/&#34;&gt;Open the Web SQL Playground&lt;/a&gt;&lt;/strong&gt; &lt;em&gt;(Runs 100% in-browser, preloaded with Employees &amp;amp; ClassicModels data)&lt;/em&gt;.&lt;/p&gt;</description>
       <content>&lt;h1 id=&#34;100-mysql-practice-questions--answers&#34;&gt;100 MySQL Practice Questions &amp;amp; Answers&lt;/h1&gt;
 &lt;p&gt;A comprehensive, production-grade collection of &lt;strong&gt;100 real-world SQL interview questions and battle-tested solutions&lt;/strong&gt; built directly on the official MySQL &lt;code&gt;employees&lt;/code&gt; relational database.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;[!tip] 🚀 Practice Online in Your Browser (No Setup / Installation Required)
+Practicing on a work/restricted laptop without MySQL installed?
+You can run and practice all these queries live with the preloaded dataset right in your browser:
+👉 &lt;strong&gt;&lt;a href=&#34;https://its-rawat.github.io/bigbits.github.io/sql-playground/&#34;&gt;Open the Web SQL Playground&lt;/a&gt;&lt;/strong&gt; &lt;em&gt;(Runs 100% in-browser, preloaded with Employees &amp;amp; ClassicModels data)&lt;/em&gt;.&lt;/p&gt;&lt;/blockquote&gt;
 &lt;blockquote&gt;
 &lt;p&gt;[!info] Quick Navigation&lt;/p&gt;
 &lt;ul&gt;
