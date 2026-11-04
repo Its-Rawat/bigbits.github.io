@@ -183,6 +183,62 @@
     
       <article class="post on-list">
         <h1 class="post-title">
+          <a href="https://its-rawat.github.io/bigbits.github.io/posts/bq-command-line/">BQ CLI notes</a>
+        </h1>
+        <div class="post-meta"></div>
+
+        
+          <span class="post-tags">
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/post/">post</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/gcp/">GCP</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/tcs/">TCS</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/commands/">Commands</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/bq/">bq</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/hands_on/">Hands_On</a>&nbsp;
+            
+          </span>
+        
+
+        
+
+
+
+        <div class="post-content">
+          
+            <p>General Format of BQ Query</p>
+<pre tabindex="0"><code>bq [GLOBAL_FLAGS] COMMAND [COMMAND_FLAGS] [ARGUMENTS]
+</code></pre><pre tabindex="0"><code>| Component       | Description |
+|---|---||---|---||---|---||---|---||---|---||---|---||---|---|
+| `bq`           | Invokes BigQuery CLI |
+| `GLOBAL_FLAGS` | Common settings applicable across commands |
+| `COMMAND`      | Operation to perform (`ls`, `query`, `mk`, etc.) |
+| `COMMAND_FLAGS`| Options specific to a command |
+| `ARGUMENTS`    | Val
+</code></pre><p><strong>Example:</strong></p>
+<pre tabindex="0"><code>bq --location=US query --use_legacy_sql=false &#39;SELECT 1+1&#39;
+</code></pre><hr>
+<h1 id="create-database">Create Database</h1>
+<h2 id="basic-query-1">Basic Query 1</h2>
+<pre tabindex="0"><code>bq mk --location=DB-location projectID:dataset_name
+</code></pre><p><code>Note</code> if you want to set your project as core project then you don&rsquo;t need to mention projectID in above query.</p>
+          
+        </div>
+
+        
+          <div>
+            <a class="read-more button" href="/bigbits.github.io/posts/bq-command-line/">Read more →</a>
+          </div>
+        
+      </article>
+    
+      <article class="post on-list">
+        <h1 class="post-title">
           <a href="https://its-rawat.github.io/bigbits.github.io/posts/docker/">Docker Full Notes</a>
         </h1>
         <div class="post-meta"></div>
@@ -470,6 +526,8 @@ Via network name</li>
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/blog/">blog</a>&nbsp;
             
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/bq/">bq</a>&nbsp;
+            
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/c/">C</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/cheatsheet/">cheatsheet</a>&nbsp;
@@ -479,6 +537,8 @@ Via network name</li>
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/coa/">COA</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/code/">Code</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/commands/">Commands</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/course/">COURSE</a>&nbsp;
             
@@ -493,6 +553,8 @@ Via network name</li>
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/elite_tech_park/">Elite_Tech_Park</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/gate/">GATE</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/gcp/">GCP</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/hands/">Hands</a>&nbsp;
             
@@ -582,7 +644,7 @@ Via network name</li>
 <h2 id="easy-access">Easy Access</h2>
 <p>To Easily navigate through my notes use tags&hellip;..</p>
 <h3 id="-quick-tag-index">📌 Quick Tag Index</h3>
-<p><a href="/bigbits.github.io/tags/agile/">#Agile</a> <code>(6)</code> • <a href="/bigbits.github.io/tags/blender/">#blender</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/blog/">#blog</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/c/">#C</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/cheatsheet/">#cheatsheet</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/chennai/">#Chennai</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/coa/">#COA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/code/">#Code</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/course/">#COURSE</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/custom/">#custom</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/database/">#database</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/dbms/">#DBMS</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/devops/">#devops</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/elite_tech_park/">#Elite_Tech_Park</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/gate/">#GATE</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/hands/">#Hands</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hands_on/">#Hands_On</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hibernate/">#hibernate</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/incubator/">#incubator</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/interview-prep/">#interview-prep</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/java/">#java</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/joins/">#joins</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/js/">#js</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/linkedin/">#linkedin</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/loadtesting/">#loadtesting</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mca/">#MCA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mysql/">#mysql</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/on/">#On</a> <code>(1)</code> • <a href="/tags/plsql/">#PL/SQL</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/post/">#post</a> <code>(9)</code> • <a href="/bigbits.github.io/tags/practical/">#Practical</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/python/">#python</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/react/">#react</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/sastra/">#SASTRA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/security/">#security</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/selenium/">#selenium</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/shortcuts/">#shortcuts</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/spring/">#spring</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/springboot/">#springboot</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/sql/">#SQL</a> <code>(4)</code> • <a href="/bigbits.github.io/tags/subqueries/">#subqueries</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/tcs/">#TCS</a> <code>(8)</code> • <a href="/bigbits.github.io/tags/testing/">#testing</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/theory/">#Theory</a> <code>(7)</code> • <a href="/tags/theorycode/">#Theory/code</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/tricks/">#tricks</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/udemy/">#UDEMY</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/visit/">#Visit</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/webtech/">#webtech</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/welcome/">#welcome</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/window-functions/">#window-functions</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/zoho/">#Zoho</a> <code>(1)</code></p>
+<p><a href="/bigbits.github.io/tags/agile/">#Agile</a> <code>(6)</code> • <a href="/bigbits.github.io/tags/blender/">#blender</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/blog/">#blog</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/bq/">#bq</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/c/">#C</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/cheatsheet/">#cheatsheet</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/chennai/">#Chennai</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/coa/">#COA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/code/">#Code</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/commands/">#Commands</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/course/">#COURSE</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/custom/">#custom</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/database/">#database</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/dbms/">#DBMS</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/devops/">#devops</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/elite_tech_park/">#Elite_Tech_Park</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/gate/">#GATE</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/gcp/">#GCP</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hands/">#Hands</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hands_on/">#Hands_On</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/hibernate/">#hibernate</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/incubator/">#incubator</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/interview-prep/">#interview-prep</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/java/">#java</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/joins/">#joins</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/js/">#js</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/linkedin/">#linkedin</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/loadtesting/">#loadtesting</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mca/">#MCA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mysql/">#mysql</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/on/">#On</a> <code>(1)</code> • <a href="/tags/plsql/">#PL/SQL</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/post/">#post</a> <code>(10)</code> • <a href="/bigbits.github.io/tags/practical/">#Practical</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/python/">#python</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/react/">#react</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/sastra/">#SASTRA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/security/">#security</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/selenium/">#selenium</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/shortcuts/">#shortcuts</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/spring/">#spring</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/springboot/">#springboot</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/sql/">#SQL</a> <code>(4)</code> • <a href="/bigbits.github.io/tags/subqueries/">#subqueries</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/tcs/">#TCS</a> <code>(9)</code> • <a href="/bigbits.github.io/tags/testing/">#testing</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/theory/">#Theory</a> <code>(7)</code> • <a href="/tags/theorycode/">#Theory/code</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/tricks/">#tricks</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/udemy/">#UDEMY</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/visit/">#Visit</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/webtech/">#webtech</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/welcome/">#welcome</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/window-functions/">#window-functions</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/zoho/">#Zoho</a> <code>(1)</code></p>
           
         </div>
 
@@ -608,6 +670,8 @@ Via network name</li>
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/blog/">blog</a>&nbsp;
             
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/bq/">bq</a>&nbsp;
+            
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/c/">C</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/cheatsheet/">cheatsheet</a>&nbsp;
@@ -617,6 +681,8 @@ Via network name</li>
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/coa/">COA</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/code/">Code</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/commands/">Commands</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/course/">COURSE</a>&nbsp;
             
@@ -631,6 +697,8 @@ Via network name</li>
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/elite_tech_park/">Elite_Tech_Park</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/gate/">GATE</a>&nbsp;
+            
+            #<a href="https://its-rawat.github.io/bigbits.github.io/tags/gcp/">GCP</a>&nbsp;
             
             #<a href="https://its-rawat.github.io/bigbits.github.io/tags/hands/">Hands</a>&nbsp;
             
@@ -720,7 +788,7 @@ Via network name</li>
 <h2 id="easy-access">Easy Access</h2>
 <p>To Easily navigate through my notes use tags&hellip;..</p>
 <h3 id="-quick-tag-index">📌 Quick Tag Index</h3>
-<p><a href="/bigbits.github.io/tags/agile/">#Agile</a> <code>(6)</code> • <a href="/bigbits.github.io/tags/blender/">#blender</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/blog/">#blog</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/c/">#C</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/cheatsheet/">#cheatsheet</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/chennai/">#Chennai</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/coa/">#COA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/code/">#Code</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/course/">#COURSE</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/custom/">#custom</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/database/">#database</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/dbms/">#DBMS</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/devops/">#devops</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/elite_tech_park/">#Elite_Tech_Park</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/gate/">#GATE</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/hands/">#Hands</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hands_on/">#Hands_On</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hibernate/">#hibernate</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/incubator/">#incubator</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/interview-prep/">#interview-prep</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/java/">#java</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/joins/">#joins</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/js/">#js</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/linkedin/">#linkedin</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/loadtesting/">#loadtesting</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mca/">#MCA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mysql/">#mysql</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/on/">#On</a> <code>(1)</code> • <a href="/tags/plsql/">#PL/SQL</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/post/">#post</a> <code>(9)</code> • <a href="/bigbits.github.io/tags/practical/">#Practical</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/python/">#python</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/react/">#react</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/sastra/">#SASTRA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/security/">#security</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/selenium/">#selenium</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/shortcuts/">#shortcuts</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/spring/">#spring</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/springboot/">#springboot</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/sql/">#SQL</a> <code>(4)</code> • <a href="/bigbits.github.io/tags/subqueries/">#subqueries</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/tcs/">#TCS</a> <code>(8)</code> • <a href="/bigbits.github.io/tags/testing/">#testing</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/theory/">#Theory</a> <code>(7)</code> • <a href="/tags/theorycode/">#Theory/code</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/tricks/">#tricks</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/udemy/">#UDEMY</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/visit/">#Visit</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/webtech/">#webtech</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/welcome/">#welcome</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/window-functions/">#window-functions</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/zoho/">#Zoho</a> <code>(1)</code></p>
+<p><a href="/bigbits.github.io/tags/agile/">#Agile</a> <code>(6)</code> • <a href="/bigbits.github.io/tags/blender/">#blender</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/blog/">#blog</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/bq/">#bq</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/c/">#C</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/cheatsheet/">#cheatsheet</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/chennai/">#Chennai</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/coa/">#COA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/code/">#Code</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/commands/">#Commands</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/course/">#COURSE</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/custom/">#custom</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/database/">#database</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/dbms/">#DBMS</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/devops/">#devops</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/elite_tech_park/">#Elite_Tech_Park</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/gate/">#GATE</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/gcp/">#GCP</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hands/">#Hands</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/hands_on/">#Hands_On</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/hibernate/">#hibernate</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/incubator/">#incubator</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/interview-prep/">#interview-prep</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/java/">#java</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/joins/">#joins</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/js/">#js</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/linkedin/">#linkedin</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/loadtesting/">#loadtesting</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mca/">#MCA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/mysql/">#mysql</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/on/">#On</a> <code>(1)</code> • <a href="/tags/plsql/">#PL/SQL</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/post/">#post</a> <code>(10)</code> • <a href="/bigbits.github.io/tags/practical/">#Practical</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/python/">#python</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/react/">#react</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/sastra/">#SASTRA</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/security/">#security</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/selenium/">#selenium</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/shortcuts/">#shortcuts</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/spring/">#spring</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/springboot/">#springboot</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/sql/">#SQL</a> <code>(4)</code> • <a href="/bigbits.github.io/tags/subqueries/">#subqueries</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/tcs/">#TCS</a> <code>(9)</code> • <a href="/bigbits.github.io/tags/testing/">#testing</a> <code>(2)</code> • <a href="/bigbits.github.io/tags/theory/">#Theory</a> <code>(7)</code> • <a href="/tags/theorycode/">#Theory/code</a> <code>(3)</code> • <a href="/bigbits.github.io/tags/tricks/">#tricks</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/udemy/">#UDEMY</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/visit/">#Visit</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/webtech/">#webtech</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/welcome/">#welcome</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/window-functions/">#window-functions</a> <code>(1)</code> • <a href="/bigbits.github.io/tags/zoho/">#Zoho</a> <code>(1)</code></p>
           
         </div>
 

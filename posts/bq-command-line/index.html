@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+    <title>BQ CLI notes :: </title>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="General Format of BQ Query
+bq [GLOBAL_FLAGS] COMMAND [COMMAND_FLAGS] [ARGUMENTS] | Component | Description ||---|---||---|---||---|---||---|---||---|---||---|---||---|---|| `bq` | Invokes BigQuery CLI || `GLOBAL_FLAGS` | Common settings applicable across commands || `COMMAND` | Operation to perform (`ls`, `query`, `mk`, etc.) || `COMMAND_FLAGS`| Options specific to a command || `ARGUMENTS` | Val Example:
+bq --location=US query --use_legacy_sql=false &#39;SELECT 1&#43;1&#39; Create Database Basic Query 1 bq mk --location=DB-location projectID:dataset_name Note if you want to set your project as core project then you don&rsquo;t need to mention projectID in above query.
+" />
+<meta name="keywords" content="" />
+
+  <meta name="robots" content="noodp" />
+
+<link rel="canonical" href="https://its-rawat.github.io/bigbits.github.io/posts/bq-command-line/" />
+
+
+
+
+
+
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="https://its-rawat.github.io/bigbits.github.io/styles.css">
+
+
+
+
+
+
+
+  <link rel="shortcut icon" href="https://its-rawat.github.io/bigbits.github.io/img/theme-colors/orange.png">
+  <link rel="apple-touch-icon" href="https://its-rawat.github.io/bigbits.github.io/img/theme-colors/orange.png">
+
+
+
+<meta name="twitter:card" content="summary" />
+
+
+
+<meta property="og:locale" content="en" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="BQ CLI notes">
+<meta property="og:description" content="General Format of BQ Query
+bq [GLOBAL_FLAGS] COMMAND [COMMAND_FLAGS] [ARGUMENTS] | Component | Description ||---|---||---|---||---|---||---|---||---|---||---|---||---|---|| `bq` | Invokes BigQuery CLI || `GLOBAL_FLAGS` | Common settings applicable across commands || `COMMAND` | Operation to perform (`ls`, `query`, `mk`, etc.) || `COMMAND_FLAGS`| Options specific to a command || `ARGUMENTS` | Val Example:
+bq --location=US query --use_legacy_sql=false &#39;SELECT 1&#43;1&#39; Create Database Basic Query 1 bq mk --location=DB-location projectID:dataset_name Note if you want to set your project as core project then you don&rsquo;t need to mention projectID in above query.
+" />
+<meta property="og:url" content="https://its-rawat.github.io/bigbits.github.io/posts/bq-command-line/" />
+<meta property="og:site_name" content="" />
+
+  
+    <meta property="og:image" content="https://its-rawat.github.io/bigbits.github.io/img/favicon/orange.png">
+  
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+</head>
+<body class="orange">
+
+  
+    <div id="banner">
+      <span>
+        
+          <a href="https://github.com/Its-Rawat">Also Check My GitHub</a>
+        
+      </span>
+      
+        <button type="button">x</button>
+      
+    </div>
+  
+
+
+
+
+<div class="container center headings--one-size">
+
+  <header class="header">
+  <div class="header__inner">
+    <div class="header__logo">
+      <a href="https://its-rawat.github.io/bigbits.github.io/">
+  <div class="logo">
+    re-Terminal
+  </div>
+</a>
+
+    </div>
+    
+      <ul class="menu menu--mobile">
+  <li class="menu__trigger">Menu&nbsp;▾</li>
+  <li>
+    <ul class="menu__dropdown">
+      
+        
+          <li><a href="https://its-rawat.github.io/Rawat-Portfolio/">About</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/RESUME_PROJECTS/">Showcase</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/bigbits.github.io/sql-playground/">SQL Playground</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/">Topics</a></li>
+        
+      
+      
+    </ul>
+  </li>
+</ul>
+
+    
+    
+  </div>
+  
+    <nav class="navigation-menu">
+  <ul class="navigation-menu__inner menu--desktop">
+    
+      
+      
+        
+          <li><a href="https://its-rawat.github.io/Rawat-Portfolio/" >About</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/RESUME_PROJECTS/" >Showcase</a></li>
+        
+      
+        
+          <li><a href="https://its-rawat.github.io/bigbits.github.io/sql-playground/" >SQL Playground</a></li>
+        
+      
+      
+        <li>
+          <ul class="menu">
+            <li class="menu__trigger">Show more&nbsp;▾</li>
+            <li>
+              <ul class="menu__dropdown">
+                
+                  
+                    <li><a href="https://its-rawat.github.io/bigbits.github.io/posts/topic-tags/" >Topics</a></li>
+                  
+                
+              </ul>
+            </li>
+          </ul>
+        </li>
+      
+    
+  </ul>
+</nav>
+
+  
+</header>
+
+
+  <div class="content">
+    
+<article class="post">
+  <h1 class="post-title">
+    <a href="https://its-rawat.github.io/bigbits.github.io/posts/bq-command-line/">BQ CLI notes</a>
+  </h1>
+  <div class="post-meta">
+    
+<span class="post-reading-time">2 min read (381 words)</span></div>
+
+  
+    <span class="post-tags">
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/post/">post</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/gcp/">GCP</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/tcs/">TCS</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/commands/">Commands</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/bq/">bq</a>&nbsp;
+      
+      #<a href="https://its-rawat.github.io/bigbits.github.io/tags/hands_on/">Hands_On</a>&nbsp;
+      
+    </span>
+  
+  
+
+
+
+  
+    <div class="table-of-contents">
+      <h2>
+        Table of Contents
+      </h2>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#basic-query-1">Basic Query 1</a></li>
+    <li><a href="#production-dataset-creation-query">production Dataset Creation Query</a></li>
+    <li><a href="#inspecting-updating--deleting-the-dataset">Inspecting, Updating &amp; Deleting the Dataset</a>
+      <ul>
+        <li><a href="#list-all-datasets-in-project">List all datasets in project</a></li>
+        <li><a href="#inspect-dataset-metadata">Inspect dataset metadata</a></li>
+        <li><a href="#update-description-and-add-compliance-metadata-labels">Update description and add compliance metadata labels</a></li>
+        <li><a href="#remove-an-empty-dataset">Remove an empty dataset</a></li>
+        <li><a href="#forcibly-remove-a-dataset-and-all-staging-tables-within-it">Forcibly remove a dataset and all staging tables within it</a></li>
+      </ul>
+    </li>
+    <li><a href="#table-creation">Table Creation</a></li>
+    <li><a href="#load-data-into-table">Load Data Into Table</a>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
+    <li><a href="#create-dataset-using-python">Create Dataset using Python</a></li>
+    <li><a href="#creating-table-using-python">Creating Table using Python</a></li>
+  </ul>
+</nav>
+    </div>
+  
+
+  <div class="post-content"><div>
+        <p>General Format of BQ Query</p>
+<pre tabindex="0"><code>bq [GLOBAL_FLAGS] COMMAND [COMMAND_FLAGS] [ARGUMENTS]
+</code></pre><pre tabindex="0"><code>| Component       | Description |
+|---|---||---|---||---|---||---|---||---|---||---|---||---|---|
+| `bq`           | Invokes BigQuery CLI |
+| `GLOBAL_FLAGS` | Common settings applicable across commands |
+| `COMMAND`      | Operation to perform (`ls`, `query`, `mk`, etc.) |
+| `COMMAND_FLAGS`| Options specific to a command |
+| `ARGUMENTS`    | Val
+</code></pre><p><strong>Example:</strong></p>
+<pre tabindex="0"><code>bq --location=US query --use_legacy_sql=false &#39;SELECT 1+1&#39;
+</code></pre><hr>
+<h1 id="create-database">Create Database<a href="#create-database" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h1>
+<h2 id="basic-query-1">Basic Query 1<a href="#basic-query-1" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+<pre tabindex="0"><code>bq mk --location=DB-location projectID:dataset_name
+</code></pre><p><code>Note</code> if you want to set your project as core project then you don&rsquo;t need to mention projectID in above query.</p>
+<pre tabindex="0"><code class="language-Example" data-lang="Example">gcloud config set project projectID
+
+bq mk --location=asia-south2 dataset_name
+</code></pre><hr>
+<h2 id="production-dataset-creation-query">production Dataset Creation Query<a href="#production-dataset-creation-query" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+<pre tabindex="0"><code class="language-Copy" data-lang="Copy">bq mk \
+--location=asia-south2 \
+--description=&#34;This is dummy description&#34; \
+--default_table_expiration=2592000 \
+--default_partition_expiration=5184000 \
+--label env:production \
+--label business_unit:merchant_payments \
+--label data_classification:restricted_financial \
+project_id:gem
+</code></pre><hr>
+<h2 id="inspecting-updating--deleting-the-dataset">Inspecting, Updating &amp; Deleting the Dataset<a href="#inspecting-updating--deleting-the-dataset" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+<h3 id="list-all-datasets-in-project">List all datasets in project<a href="#list-all-datasets-in-project" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<pre tabindex="0"><code>bq ls --project_id=my_project_id --max results=10
+</code></pre><h3 id="inspect-dataset-metadata">Inspect dataset metadata<a href="#inspect-dataset-metadata" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<pre tabindex="0"><code>bq show --format=prettyjson project_id:dataset_name
+</code></pre><h3 id="update-description-and-add-compliance-metadata-labels">Update description and add compliance metadata labels<a href="#update-description-and-add-compliance-metadata-labels" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<pre tabindex="0"><code>bq update \
+--description=&#34;Updated: Retains staging raw payment events for 30 days&#34; \
+--set_label aduit_compliance:pci_dss_v4 \
+my_project_id:dataset_name
+</code></pre><h3 id="remove-an-empty-dataset">Remove an empty dataset<a href="#remove-an-empty-dataset" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<pre tabindex="0"><code>bq rm my_project_id:dataset_name
+</code></pre><h3 id="forcibly-remove-a-dataset-and-all-staging-tables-within-it">Forcibly remove a dataset and all staging tables within it<a href="#forcibly-remove-a-dataset-and-all-staging-tables-within-it" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h3>
+<pre tabindex="0"><code>bq rm -r -f my_project_id:dataset_name
+</code></pre><h2 id="table-creation">Table Creation<a href="#table-creation" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+<pre tabindex="0"><code>bq mk --table --expiration 3000 --description &#34;table from editor&#34; --label dummy_key1:value1 --label dummy_key2:value2 --require_partition_filter --time_partitioning_type DAY --time_partitioning_expiration 4000 --clustering_fields name  --schema /home/adi2002rawat/BQ_json_schema.txt gem.demo_table1
+</code></pre><pre tabindex="0"><code class="language-json_file" data-lang="json_file">[
+  {
+    &#34;description&#34;: &#34;name&#34;,
+    &#34;mode&#34;: &#34;REQUIRED&#34;,
+    &#34;name&#34;: &#34;name&#34;,
+    &#34;type&#34;: &#34;STRING&#34;
+  },
+  {
+    &#34;description&#34;: &#34;name&#39;s gender&#34;,
+    &#34;mode&#34;: &#34;NULLABLE&#34;,
+    &#34;name&#34;: &#34;gender&#34;,
+    &#34;type&#34;: &#34;STRING&#34;
+  },
+  {
+    &#34;description&#34;: &#34;total count of that name&#34;,
+    &#34;mode&#34;: &#34;NULLABLE&#34;,
+    &#34;name&#34;: &#34;count&#34;,
+    &#34;type&#34;: &#34;INTEGER&#34;
+  }
+]
+</code></pre><h2 id="load-data-into-table">Load Data Into Table<a href="#load-data-into-table" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+<pre tabindex="0"><code>bq load --source_format=FORMAT dataset.table source_path
+</code></pre><ul>
+<li>If csv has headers</li>
+</ul>
+<pre tabindex="0"><code class="language-Example" data-lang="Example">bq load --source_format=CSV --skip_leading_rows=1 gem.demo_table
+1 /home/adi2002rawat/datasets/names.csv
+</code></pre><ul>
+<li>Show table content</li>
+</ul>
+<pre tabindex="0"><code>bq query --use_legacy_sql=false &#39;select * from `gem.demo_table1`&#39;
+</code></pre><hr>
+<h4 id="schema-update-options">Schema Update Options<a href="#schema-update-options" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h4>
+<ol>
+<li>ALLOW_FIELD_RELAXATION &ndash;&gt; bq load &ndash;schema_update_option ALLOW_FIELD_RELAXATION bigquery-demo-285417:dataset1.tab_req C:\Users\MyUser\Desktop\names.txt name:string,gender:string,count:integer</li>
+</ol>
+<pre tabindex="0"><code class="language-Example" data-lang="Example">In real-world scenarios, `ALLOW_FIELD_RELAXATION` is useful when your incoming data may have missing values for columns that were previously required.
+</code></pre><h2 id="create-dataset-using-python">Create Dataset using Python<a href="#create-dataset-using-python" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+<pre tabindex="0"><code>  
+
+from google.cloud import bigquery
+
+  
+
+# Connect using your Google account (no JSON file)
+
+client = bigquery.Client(project=&#34;project-3147d532-ac7f-41d0-8e5&#34;)
+
+  
+
+# Dataset ID
+
+dataset_id = &#34;project-3147d532-ac7f-41d0-8e5.demo_dataset&#34;
+
+  
+
+# Create dataset object
+
+dataset = bigquery.Dataset(dataset_id)
+
+  
+
+dataset.location = &#34;asia-south2&#34;
+
+dataset.description = &#34;Dataset created using Python&#34;
+
+  
+
+# Create the dataset
+
+dataset_ref = client.create_dataset(dataset, timeout=30)
+
+  
+
+print(
+
+    f&#34;Created dataset {client.project}.{dataset_ref.dataset_id}&#34;
+
+)
+</code></pre><hr>
+<h2 id="creating-table-using-python">Creating Table using Python<a href="#creating-table-using-python" class="hanchor" ariaLabel="Anchor">&#8983;</a> </h2>
+
+      </div></div>
+
+  
+    
+<div class="pagination">
+    <div class="pagination__title">
+        <span class="pagination__title-h">Read other posts</span>
+        <hr />
+    </div>
+    <div class="pagination__buttons">
+        
+        <span class="button previous">
+            <a href="https://its-rawat.github.io/bigbits.github.io/posts/blender-shortcuts/">
+                <span class="button__icon">←</span>
+                <span class="button__text">Blender Keymappings</span>
+            </a>
+        </span>
+        
+        
+        <span class="button next">
+            <a href="https://its-rawat.github.io/bigbits.github.io/posts/c-programming/">
+                <span class="button__text">C-Programming (Full Notes For GATE)</span>
+                <span class="button__icon">→</span>
+            </a>
+        </span>
+        
+    </div>
+</div>
+
+  
+
+  
+    
+
+  
+</article>
+
+  </div>
+
+  
+    <footer class="footer">
+  <div class="footer__inner">
+    
+      <div class="copyright">
+        <span>© 2026 Powered by <a href="https://gohugo.io">Hugo</a></span>
+    
+      <span>:: <a href="https://github.com/Its-Rawat" target="_blank">Theme</a> made by <a href="https://github.com/Its-Rawat" target="_blank">Its_Rawat</a></span>
+      </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<script type="text/javascript" src="/bigbits.github.io/bundle.min.js"></script>
+
+
+
+  
+
+  <script type="text/javascript" src="/bigbits.github.io/js/banner.min.js"></script>
+
+
+
+
+
+
+  
+</div>
+
+</body>
+</html>
