@@ -3758,6 +3758,516 @@ print(
 )
 &lt;/code&gt;&lt;/pre&gt;&lt;hr&gt;
 &lt;h2 id=&#34;creating-table-using-python&#34;&gt;Creating Table using Python&lt;/h2&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;from google.cloud import bigquery
+
+  
+
+# Uses default credentials (gcloud auth application-default login)
+
+client = bigquery.Client(project=&amp;#34;project-3147d532-ac7f-41d0-8e5&amp;#34;)
+
+  
+
+table_id = &amp;#34;project-3147d532-ac7f-41d0-8e5.demo_dataset.table_one&amp;#34;
+
+  
+
+job_config = bigquery.LoadJobConfig(
+
+    schema=[
+
+        bigquery.SchemaField(&amp;#34;name&amp;#34;, &amp;#34;STRING&amp;#34;),
+
+        bigquery.SchemaField(&amp;#34;gender&amp;#34;, &amp;#34;STRING&amp;#34;),
+
+        bigquery.SchemaField(&amp;#34;count&amp;#34;, &amp;#34;INTEGER&amp;#34;),
+
+    ],
+
+    source_format=bigquery.SourceFormat.CSV,
+
+    skip_leading_rows=1,
+
+    autodetect=True,
+
+)
+
+  
+
+file_path = r&amp;#34;E:\GCP\dataset\names\yob1880.txt&amp;#34;
+
+source_file = open(file_path, &amp;#34;rb&amp;#34;)
+
+job = client.load_table_from_file(source_file, table_id, job_config=job_config)
+
+  
+
+job.result()
+
+  
+
+table = client.get_table(table_id)
+
+print(
+
+    &amp;#34;Loaded {} rows and {} columns to {}&amp;#34;.format(
+
+        table.num_rows, len(table.schema), table_id
+
+    )
+
+)
+&lt;/code&gt;&lt;/pre&gt;&lt;hr&gt;
+&lt;h4 id=&#34;pros-and-cons-of-using-python-in-bq-to-execute-sql&#34;&gt;Pros and Cons of using Python in BQ to execute SQL&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;Pros:&lt;/strong&gt; Automation, dynamic queries, pipeline integration, results as Pandas DataFrames.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Cons:&lt;/strong&gt; Setup overhead, slower for quick tasks, debugging harder, buggy loops can cost money.&lt;/p&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-example&#34; data-lang=&#34;example&#34;&gt;query = &amp;#34;SELECT name, gender, count FROM `demo_dataset.table_one` WHERE count &amp;gt; 100 LIMIT 5&amp;#34;
+
+results = client.query(query)
+
+# Print results
+
+for row in results:
+
+print(f&amp;#34;{row.name} | {row.gender} | {row.count}&amp;#34;)
+&lt;/code&gt;&lt;/pre&gt;&lt;hr&gt;
+&lt;h2 id=&#34;apache-beam&#34;&gt;Apache Beam&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Apache Beam is an open-source programming model used to process large amounts of data, either in batches or continuously in real time.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;In simple terms, Apache Beam helps you &lt;strong&gt;read data, transform it, process it, and send the processed data somewhere else.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://its-rawat.github.io/bigbits.github.io/images/Pasted%20image%2020261124122300.png&#34; alt=&#34;Image Description&#34;&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;h3 id=&#34;beam-pipeline-setup&#34;&gt;Beam Pipeline setup&lt;/h3&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-Beam&#34; data-lang=&#34;Beam&#34;&gt;# Import Apache Beam library for building data-processing pipelines
+
+import apache_beam as beam
+
+  
+
+# Import classes to configure pipeline execution options
+
+from apache_beam.options.pipeline_options import PipelineOptions, StandardOptions
+
+  
+
+# Import argparse to accept command-line arguments
+
+import argparse
+
+  
+  
+
+# Create an argument parser to read inputs provided when running the script
+
+parser = argparse.ArgumentParser()
+
+  
+  
+
+# Define a required command-line argument named --input
+
+parser.add_argument(
+
+    &amp;#39;--input&amp;#39;,                 # Argument name supplied when running the script
+
+    dest=&amp;#39;input&amp;#39;,              # Store the argument value in a variable named input
+
+    required=True,             # Make this argument mandatory
+
+    help=&amp;#39;Input file to process.&amp;#39;  # Description shown in help instructions
+
+)
+
+  
+  
+
+# Parse known arguments separately from other pipeline arguments
+
+path_args, pipeline_args = parser.parse_known_args()
+
+  
+
+# Store the input file path provided through --input
+
+inputs_pattern = path_args.input
+
+  
+
+# Create pipeline configuration using the remaining command-line arguments
+
+options = PipelineOptions(pipeline_args)
+
+  
+
+# Create an Apache Beam pipeline using the specified configuration
+
+p = beam.Pipeline(options=options)
+&lt;/code&gt;&lt;/pre&gt;&lt;hr&gt;
+&lt;h2 id=&#34;whole-beam-pipeline-running-setup&#34;&gt;Whole Beam Pipeline Running Setup&lt;/h2&gt;
+&lt;h3 id=&#34;end-to-end-steps-to-run-the-pipeline&#34;&gt;End-to-End Steps to Run the Pipeline&lt;/h3&gt;
+&lt;h4 id=&#34;1-set-the-active-gcp-project&#34;&gt;1. Set the Active GCP Project&lt;/h4&gt;
+&lt;p&gt;Make sure your Cloud Shell project and the GCP Console top bar point to the same project:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gcloud config set project project-3147d532-ac7f-41d0-8e5
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h4 id=&#34;2-create-cloud-storage-buckets--upload-the-csv&#34;&gt;2. Create Cloud Storage Buckets &amp;amp; Upload the CSV&lt;/h4&gt;
+&lt;ol&gt;
+&lt;li&gt;Open &lt;strong&gt;Cloud Storage → Buckets&lt;/strong&gt; in the GCP Console (with &lt;code&gt;project-3147d532-ac7f-41d0-8e5&lt;/code&gt; selected).&lt;/li&gt;
+&lt;li&gt;Create an input bucket (e.g. &lt;code&gt;gs://batch_pipeline_practice&lt;/code&gt;) and a temp/staging bucket (e.g. &lt;code&gt;gs://temp_bucket_one&lt;/code&gt; or a &lt;code&gt;temp/&lt;/code&gt; folder inside your bucket).&lt;/li&gt;
+&lt;li&gt;Upload &lt;code&gt;food_daily.csv&lt;/code&gt; into &lt;code&gt;gs://batch_pipeline_practice/food_daily.csv&lt;/code&gt; via &lt;strong&gt;Upload files&lt;/strong&gt; (or CLI):
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gcloud storage buckets create gs://batch_pipeline_practice --location&lt;span style=&#34;color:#f92672&#34;&gt;=&lt;/span&gt;US
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;gcloud storage cp food_daily.csv gs://batch_pipeline_practice/
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr&gt;
+&lt;h4 id=&#34;3-add-the-etl-script-in-cloud-shell&#34;&gt;3. Add the ETL Script in Cloud Shell&lt;/h4&gt;
+&lt;p&gt;Open Cloud Shell (&lt;strong&gt;Open Editor&lt;/strong&gt; or &lt;code&gt;nano pipeline_creation_one.py&lt;/code&gt;) and save the Python code &lt;em&gt;(below under &lt;code&gt;### Python Code for ETL&lt;/code&gt;)&lt;/em&gt; into&lt;/p&gt;
+&lt;h5 id=&#34;python-code-for-etl&#34;&gt;Python Code for ETL&lt;/h5&gt;
+&lt;pre tabindex=&#34;0&#34;&gt;&lt;code class=&#34;language-pipeline&#34; data-lang=&#34;pipeline&#34;&gt;delivered_table_spec = &amp;#39;project-3147d532-ac7f-41d0-8e5:dataset_batch.delivered_orders&amp;#39;
+
+other_spec = &amp;#39;project-3147d532-ac7f-41d0-8e5:dataset_batch.other_orders&amp;#39;
+
+  
+
+import apache_beam as beam
+
+from apache_beam.options.pipeline_options import PipelineOptions, StandardOptions
+
+from apache_beam.runners.runner import PipelineState
+
+import argparse
+
+from google.cloud import bigquery
+
+  
+
+parser = argparse.ArgumentParser()
+
+parser.add_argument(
+
+    &amp;#39;--input&amp;#39;,
+
+    dest=&amp;#39;input&amp;#39;,
+
+    required=True,
+
+    help=&amp;#39;Input file to process.&amp;#39;
+
+)
+
+  
+
+path_args, pipeline_args = parser.parse_known_args()
+
+inputs_pattern = path_args.input
+
+options = PipelineOptions(pipeline_args)
+
+p = beam.Pipeline(options=options)
+
+  
+  
+
+def remove_last_colon(row):
+
+    cols = row.split(&amp;#39;,&amp;#39;)
+
+    item = str(cols[4])
+
+    if item.endswith(&amp;#39;:&amp;#39;):
+
+        cols[4] = item[:-1]
+
+    return &amp;#39;,&amp;#39;.join(cols)
+
+  
+  
+
+def remove_special_characters(row):
+
+    import re
+
+    cols = row.split(&amp;#39;,&amp;#39;)
+
+    ret = &amp;#39;&amp;#39;
+
+    for col in cols:
+
+        clean_col = re.sub(r&amp;#39;[?%&amp;amp;]&amp;#39;, &amp;#39;&amp;#39;, col)
+
+        ret = ret + clean_col + &amp;#39;,&amp;#39;
+
+    ret = ret[:-1]
+
+    return ret
+
+  
+  
+
+def print_row(row):
+
+    print(row)
+
+  
+  
+
+cleaned_data = (
+
+    p
+
+    | beam.io.ReadFromText(inputs_pattern, skip_header_lines=1)
+
+    | beam.Map(remove_last_colon)
+
+    | beam.Map(lambda row: row.lower())
+
+    | beam.Map(remove_special_characters)
+
+    | beam.Map(lambda row: row + &amp;#39;,1&amp;#39;)
+
+)
+
+  
+
+delivered_orders = (
+
+    cleaned_data
+
+    | &amp;#39;delivered filter&amp;#39; &amp;gt;&amp;gt; beam.Filter(lambda row: row.split(&amp;#39;,&amp;#39;)[8].lower() == &amp;#39;delivered&amp;#39;)
+
+)
+
+  
+
+other_orders = (
+
+    cleaned_data
+
+    | &amp;#39;undelivered filter&amp;#39; &amp;gt;&amp;gt; beam.Filter(lambda row: row.split(&amp;#39;,&amp;#39;)[8].lower() != &amp;#39;delivered&amp;#39;)
+
+)
+
+  
+
+(cleaned_data
+
+ | &amp;#39;count total&amp;#39; &amp;gt;&amp;gt; beam.combiners.Count.Globally()
+
+ | &amp;#39;total map&amp;#39; &amp;gt;&amp;gt; beam.Map(lambda x: &amp;#39;Total Count:&amp;#39; + str(x))
+
+ | &amp;#39;print total&amp;#39; &amp;gt;&amp;gt; beam.Map(print_row)
+
+)
+
+  
+
+(delivered_orders
+
+ | &amp;#39;count delivered&amp;#39; &amp;gt;&amp;gt; beam.combiners.Count.Globally()
+
+ | &amp;#39;delivered map&amp;#39; &amp;gt;&amp;gt; beam.Map(lambda x: &amp;#39;Delivered Count:&amp;#39; + str(x))
+
+ | &amp;#39;print delivered count&amp;#39; &amp;gt;&amp;gt; beam.Map(print_row)
+
+)
+
+  
+
+(other_orders
+
+ | &amp;#39;count others&amp;#39; &amp;gt;&amp;gt; beam.combiners.Count.Globally()
+
+ | &amp;#39;other map&amp;#39; &amp;gt;&amp;gt; beam.Map(lambda x: &amp;#39;Others Count:&amp;#39; + str(x))
+
+ | &amp;#39;print undelivered&amp;#39; &amp;gt;&amp;gt; beam.Map(print_row)
+
+)
+
+  
+
+# BigQuery
+
+client = bigquery.Client()
+
+dataset_id = &amp;#34;{}.dataset_batch&amp;#34;.format(client.project)
+
+  
+
+try:
+
+    client.get_dataset(dataset_id)
+
+except Exception:
+
+    dataset = bigquery.Dataset(dataset_id)
+
+    dataset.location = &amp;#34;US&amp;#34;
+
+    dataset.description = &amp;#34;dataset for food orders&amp;#34;
+
+    dataset_ref = client.create_dataset(dataset, timeout=30)
+
+  
+  
+
+def to_json(csv_str):
+
+    fields = csv_str.split(&amp;#39;,&amp;#39;)
+
+    json_str = {
+
+        &amp;#34;customer_id&amp;#34;: fields[0],
+
+        &amp;#34;date&amp;#34;: fields[1],
+
+        &amp;#34;timestamp&amp;#34;: fields[2],
+
+        &amp;#34;order_id&amp;#34;: fields[3],
+
+        &amp;#34;items&amp;#34;: fields[4],
+
+        &amp;#34;amount&amp;#34;: fields[5],
+
+        &amp;#34;mode&amp;#34;: fields[6],
+
+        &amp;#34;restaurant&amp;#34;: fields[7],
+
+        &amp;#34;status&amp;#34;: fields[8],
+
+        &amp;#34;ratings&amp;#34;: fields[9],
+
+        &amp;#34;feedback&amp;#34;: fields[10],
+
+        &amp;#34;new_col&amp;#34;: fields[11]
+
+    }
+
+    return json_str
+
+  
+  
+
+table_schema = &amp;#39;customer_id:STRING,date:STRING,timestamp:STRING,order_id:STRING,items:STRING,amount:STRING,mode:STRING,restaurant:STRING,status:STRING,ratings:STRING,feedback:STRING,new_col:STRING&amp;#39;
+
+  
+
+(delivered_orders
+
+ | &amp;#39;delivered to json&amp;#39; &amp;gt;&amp;gt; beam.Map(to_json)
+
+ | &amp;#39;write delivered&amp;#39; &amp;gt;&amp;gt; beam.io.WriteToBigQuery(
+
+     delivered_table_spec,
+
+     schema=table_schema,
+
+     create_disposition=beam.io.BigQueryDisposition.CREATE_IF_NEEDED,
+
+     write_disposition=beam.io.BigQueryDisposition.WRITE_APPEND,
+
+     additional_bq_parameters={&amp;#39;timePartitioning&amp;#39;: {&amp;#39;type&amp;#39;: &amp;#39;DAY&amp;#39;}}
+
+ )
+
+)
+
+  
+
+(other_orders
+
+ | &amp;#39;others to json&amp;#39; &amp;gt;&amp;gt; beam.Map(to_json)
+
+ | &amp;#39;write other_orders&amp;#39; &amp;gt;&amp;gt; beam.io.WriteToBigQuery(
+
+     other_spec,
+
+     schema=table_schema,
+
+     create_disposition=beam.io.BigQueryDisposition.CREATE_IF_NEEDED,
+
+     write_disposition=beam.io.BigQueryDisposition.WRITE_APPEND,
+
+     additional_bq_parameters={&amp;#39;timePartitioning&amp;#39;: {&amp;#39;type&amp;#39;: &amp;#39;DAY&amp;#39;}}
+
+ )
+
+)
+
+  
+
+ret = p.run()
+
+ret.wait_until_finish()
+
+if ret.state == PipelineState.DONE:
+
+    print(&amp;#34;success&amp;#34;)
+
+else:
+
+    print(&amp;#34;error running beam pipeline&amp;#34;)
+
+  
+
+view_name = &amp;#39;daily_food_orders&amp;#39;
+
+dataset_ref = client.dataset(&amp;#39;dataset_batch&amp;#39;)
+
+view_ref = dataset_ref.table(view_name)
+
+view_to_create = bigquery.Table(view_ref)
+
+  
+
+view_to_create.view_query = &amp;#39;SELECT * FROM `project-3147d532-ac7f-41d0-8e5.dataset_batch.delivered_orders` WHERE _PARTITIONDATE = DATE(current_date())&amp;#39;
+
+view_to_create.view_use_legacy_sql = False
+
+  
+
+try:
+
+    client.create_table(view_to_create)
+
+except Exception as e:
+
+    print(&amp;#34;View error (or already exists):&amp;#34;, e)
+&lt;/code&gt;&lt;/pre&gt;&lt;hr&gt;
+&lt;p&gt;&lt;strong&gt;What the pipeline does:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Extract:&lt;/strong&gt; Reads CSV rows from GCS with &lt;code&gt;ReadFromText(..., skip_header_lines=1)&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Transform:&lt;/strong&gt; Cleans colons/special characters, lowercases text, appends &lt;code&gt;,1&lt;/code&gt; (&lt;code&gt;new_col&lt;/code&gt;), splits into &lt;code&gt;delivered_orders&lt;/code&gt; vs. &lt;code&gt;other_orders&lt;/code&gt; using &lt;code&gt;beam.Filter&lt;/code&gt;, counts rows, and converts rows to dicts (&lt;code&gt;to_json&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Load:&lt;/strong&gt; Creates dataset &lt;code&gt;dataset_batch&lt;/code&gt; (if missing) and writes both branches to daily-partitioned BigQuery tables (&lt;code&gt;WRITE_APPEND&lt;/code&gt;, &lt;code&gt;CREATE_IF_NEEDED&lt;/code&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Finalize:&lt;/strong&gt; Calls &lt;code&gt;ret.wait_until_finish()&lt;/code&gt;, checks &lt;code&gt;PipelineState.DONE&lt;/code&gt;, and creates the &lt;code&gt;daily_food_orders&lt;/code&gt; SQL view.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
+&lt;h4 id=&#34;4-install-apache-beam-gcp-dependencies-in-cloud-shell&#34;&gt;4. Install Apache Beam GCP Dependencies in Cloud Shell&lt;/h4&gt;
+&lt;p&gt;Install &lt;code&gt;apache-beam&lt;/code&gt; &lt;strong&gt;with &lt;code&gt;[gcp]&lt;/code&gt; extras&lt;/strong&gt; and align &lt;code&gt;pyopenssl&lt;/code&gt; / &lt;code&gt;cryptography&lt;/code&gt;:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;pip install --upgrade &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;apache-beam[gcp]&amp;#34;&lt;/span&gt; pyopenssl cryptography
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;blockquote&gt;
+&lt;p&gt;[!tip] Virtual Environment (Optional)
+To avoid conflicts with Cloud Shell&amp;rsquo;s preinstalled packages, use a &lt;code&gt;venv&lt;/code&gt;:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;python -m venv beam_env
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;source beam_env/bin/activate
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;pip install --upgrade pip &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;apache-beam[gcp]&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;/blockquote&gt;
+&lt;hr&gt;
+&lt;h4 id=&#34;5-run-the-pipeline&#34;&gt;5. Run the Pipeline&lt;/h4&gt;
+&lt;p&gt;Execute the script from Cloud Shell:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;python pipeline_creation_one.py &lt;span style=&#34;color:#ae81ff&#34;&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;&lt;/span&gt;  --input gs://food_delivery_input_bucket/food_daily.csv &lt;span style=&#34;color:#ae81ff&#34;&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;&lt;/span&gt;  --temp_location gs://food_delivery_temp_staging_bucket &lt;span style=&#34;color:#ae81ff&#34;&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#ae81ff&#34;&gt;&lt;/span&gt;  --project food-delivery-analytics-batch
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;hr&gt;
+&lt;h4 id=&#34;6-verify-output-in-bigquery&#34;&gt;6. Verify Output in BigQuery&lt;/h4&gt;
+&lt;p&gt;Check the created dataset, tables, and view via &lt;code&gt;bq&lt;/code&gt; CLI or in &lt;strong&gt;BigQuery Studio&lt;/strong&gt; (under &lt;code&gt;project-3147d532-ac7f-41d0-8e5&lt;/code&gt;):&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;bq ls dataset_batch
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;bq head -n &lt;span style=&#34;color:#ae81ff&#34;&gt;5&lt;/span&gt; dataset_batch.delivered_orders
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;Expected objects inside &lt;code&gt;dataset_batch&lt;/code&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;code&gt;delivered_orders&lt;/code&gt; (&lt;code&gt;TABLE&lt;/code&gt;, partitioned by &lt;code&gt;DAY&lt;/code&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;other_orders&lt;/code&gt; (&lt;code&gt;TABLE&lt;/code&gt;, partitioned by &lt;code&gt;DAY&lt;/code&gt;)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;daily_food_orders&lt;/code&gt; (&lt;code&gt;VIEW&lt;/code&gt;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr&gt;
 </content>
     </item>
     
